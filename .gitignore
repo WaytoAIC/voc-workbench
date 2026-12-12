@@ -1,0 +1,49 @@
+# === Git协作规范 v1 标准模板(按需微调,别删安全段) ===
+
+# 密钥与凭证:永不入库(宪法铁律三)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+
+# 依赖与缓存
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 运行产出与快照(贵重数据走各自归档机制,不走 git)
+runs/
+
+# 浏览器/自动化残留
+.playwright-cli/
+.playwright-mcp/
+chrome-profile/
+
+# 系统与临时
+.DS_Store
+~$*
+*.tmp
+
+# === VOC 工作台（亚马逊 + TK）微调 ===
+# 原始拉取（含评论人昵称等，不进仓）、取数日志
+品线/*/数据/*/_raw/
+品线/*/_log/
+# 本机状态
+工作台/sent.log
+品线/*/数据/runs.jsonl
+品线/*/数据/weekly_draft.md
+*.manifest.json
+工作台/serve.log
+现场分析/_eval/bad/
+品线/*/数据/_content/_raw/
+# 原视频是别人的作品：只放本机，不进仓
+品线/*/数据/_content/videos/
+
+# skill 跑出来的结果只放本机
+skills/评论闭环/结果/*
+!skills/评论闭环/结果/放这里.txt

@@ -1,0 +1,108 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><title>VOC Agent（亚马逊 + TikTok）岗位卡</title>
+<style>
+:root{--ink:#0F2027;--muted:#586A70;--line:#D6DEDC;--bg:#F2F5F4;--water:#0A7772;--soft:#DDF0EE;--good:#1A8052;--bad:#C93B2B;--warn:#9A5B00}
+body{font:15px/1.65 "PingFang SC",-apple-system,sans-serif;color:var(--ink);background:var(--bg);margin:0;padding:28px}
+.card{max-width:1040px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 32px;display:grid;gap:20px}
+h1{font-size:26px;margin:6px 0 4px}h2{font-size:15px;margin:0 0 8px}p{margin:0}.sub{color:var(--muted);max-width:62ch}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.box{border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.tag{display:inline-block;border-radius:999px;padding:1px 10px;font-size:12.5px;font-weight:600;background:var(--soft);color:var(--water);margin-right:6px}
+.do h2{color:var(--good)}.ask h2{color:var(--warn)}.no h2{color:var(--bad)}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-top:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}th{color:var(--muted);font-weight:600;border-top:0}
+code{font:13px ui-monospace,Menlo,monospace;background:var(--bg);padding:1px 5px;border-radius:4px}
+ol{margin:0;padding-left:20px;display:grid;gap:4px}
+@media(max-width:820px){.grid,.g3{grid-template-columns:1fr}}
+.arch{display:block;width:100%;height:auto;margin-top:6px}
+.arch text{font-family:"PingFang SC",-apple-system,sans-serif;fill:var(--ink)}
+.arch .col{font-size:12.5px;font-weight:600;fill:var(--muted)}
+.arch .n rect{fill:#fff;stroke:var(--line);stroke-width:1.2}
+.arch .n .t{font-size:13.5px;font-weight:600}
+.arch .n.sm .t{font-size:12.5px}
+.arch .n.sm .s{font-size:10px}
+.arch .s{font-size:11.5px;fill:var(--muted)}
+.arch .s2{font-size:11.5px;font-weight:600}
+.arch .s .b{font-weight:600;fill:var(--ink)}
+.arch .s.c{text-anchor:middle}
+.arch .h{font-size:17px;font-weight:600}
+.arch .m{font-size:13px}
+.arch .k{font-size:12.5px;font-weight:600;fill:var(--water)}
+.arch .core{fill:#fff;stroke:var(--ink);stroke-width:1.6}
+.arch .in{fill:var(--bg)}
+.arch .sep{stroke:var(--line);stroke-width:1}
+.arch .ok{fill:var(--good)}
+.arch .f{fill:none;stroke:var(--water);stroke-width:1.5}
+.arch .p{fill:none;stroke:#8A9A9E;stroke-width:1.3;stroke-dasharray:5 4}
+.arch .pend rect{stroke:#8A9A9E;stroke-dasharray:5 4;fill:#FAFBFB}
+.arch .pend .t,.arch .pd{fill:var(--muted)}
+.arch .who rect{stroke:var(--ink);stroke-width:1.2}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.notes div{background:var(--bg);border-radius:10px;padding:12px 14px;font-size:13.5px;color:var(--muted)}
+.notes b{display:block;color:var(--ink);margin-bottom:2px}
+@media(max-width:820px){.notes{grid-template-columns:1fr}}
+</style></head><body><div class="card">
+<div><span class="tag">岗位卡 VOC-TK-001</span><span class="tag">v0.5.0　2026-12-10</span><span class="tag">本机 Hermes，profile voctk</span>
+<h1>VOC Agent（亚马逊 + TikTok）</h1>
+<p class="sub">把买家的声音接成行动，并盯着行动走完闭环。和亚马逊版的 VOC Agent 是两个 Agent，各管各的工作台，互不读写。</p></div>
+
+<div class="box"><h2>它是怎么干活的</h2><p class="sub" style="max-width:none">问题从工作台或飞书进来；从工作台来的，带着你正在看的页面。它先照岗位规则和工作手册拆步骤，再读本机数据、让脚本算数，交出回答和草稿。做不做、怎么做、有没有效，由负责人定。拍板在「行动」页或飞书的「行动卡」表里，两边会对上。</p><svg class="arch" viewBox="0 0 980 592" role="img" aria-label="VOC Agent 架构图：问题从工作台、飞书私聊或群里进来，Agent 按岗位规则和工作手册拆步骤，读本机数据、让脚本算数，交出回答和草稿，由负责人拍板；人的决定留在本机，成为它下次的记忆。拍板在飞书行动卡表里。"><defs><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0A7772"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A9A9E"/></marker></defs><text class="col" x="0" y="18">入口</text><text class="col" x="668" y="18">交出来的东西</text><text class="col" x="838" y="18">谁拍板</text><g class="n"><rect x="0" y="40" width="168" height="64" rx="10"/><text class="t" x="12" y="64">工作台「问 Agent」</text><circle class="ok" cx="154" cy="60" r="4"/><text class="s" x="12" y="83">带着正在看的页面和行动卡</text></g><g class="n"><rect x="0" y="118" width="168" height="64" rx="10"/><text class="t" x="12" y="142">飞书私聊</text><text class="s" x="12" y="161">只回扫码建它的人</text><circle class="ok" cx="154" cy="138" r="4"/></g><g class="n"><rect x="0" y="196" width="168" height="64" rx="10"/><text class="t" x="12" y="220">飞书群里 @它</text><text class="s" x="12" y="239">VOC专项群（TikTok）</text><circle class="ok" cx="154" cy="216" r="4"/></g><path class="f" d="M168 72H208" marker-end="url(#aw)"/><path class="f" d="M168 150H182V72M168 228H182V150"/><rect class="core" x="208" y="28" width="420" height="372" rx="16"/><text class="h" x="228" y="58">VOC Agent</text><text class="s" x="334" y="58">Hermes · profile voctk · 本机网关 /p/voctk/v1</text><text class="m" x="228" y="88">读原话 → 归纳 → 给结论；先说结论，再给条数和原话</text><rect class="in" x="224" y="104" width="388" height="108" rx="10"/><text class="k" x="236" y="125">记忆</text><text class="s2" x="236" y="150">短期</text><text class="s" x="236" y="168">当前这段对话</text><text class="s" x="236" y="184">正在看的页面和行动卡</text><line class="sep" x1="418" y1="134" x2="418" y2="200"/><text class="s2" x="430" y="150">长期</text><text class="s" x="430" y="168">岗位规则 SOUL.md、工作手册</text><text class="s" x="430" y="184">本机数据文件</text><text class="s" x="430" y="200">人对行动卡的决定和复盘</text><rect class="in" x="224" y="222" width="388" height="76" rx="10"/><text class="k" x="236" y="243">规划：照工作手册拆步骤</text><text class="s" x="236" y="266">数字交给脚本，不手算</text><text class="s" x="236" y="284">两种声音分开说，不相加</text><text class="s" x="430" y="266">评测没过线，只给原话和条数</text><text class="s" x="430" y="284">要花钱的事，先报次数</text><rect class="in" x="224" y="308" width="388" height="78" rx="10"/><text class="k" x="236" y="329">工具</text><text class="s" x="236" y="352"><tspan class="b">直接用</tspan>　读本机文件和工作台接口</text><text class="s" x="236" y="370"><tspan class="b">先说清再用</tspan>　voc2 calc · weekly · eval，给行动卡留言</text><g class="n sm"><rect x="208" y="430" width="96" height="100" rx="10"/><text class="t" x="220" y="454">数据平台</text><text class="s" x="220" y="472">FastMoss</text><text class="s" x="220" y="486">TikHub、卖家精灵</text><text class="s" x="220" y="512">花钱，只有人跑</text></g><g class="n sm"><rect x="316" y="430" width="96" height="100" rx="10"/><text class="t" x="328" y="454">本机脚本</text><text class="s" x="328" y="473">打标 · 归类</text><text class="s" x="328" y="489">算规则 · 评测</text></g><g class="n sm"><rect x="424" y="430" width="96" height="100" rx="10"/><text class="t" x="436" y="454">复刻工作台</text><text class="s" x="436" y="473">接「视频复刻」</text><text class="s" x="436" y="489">这种做法</text></g><g class="n sm"><rect x="532" y="430" width="96" height="100" rx="10"/><text class="t" x="544" y="454">飞书行动卡</text><text class="s" x="544" y="473">脚本写依据、读数</text><text class="s" x="544" y="489">人填决定、复盘</text><text class="s" x="544" y="512">点同步两边对上</text></g><path class="f" d="M304 498H316" marker-end="url(#aw)"/><path class="f" d="M364 430V400" marker-end="url(#aw)"/><path class="f" d="M472 400V430" marker-end="url(#aw)"/><path class="f" d="M580 400V430" marker-start="url(#aw)" marker-end="url(#aw)"/><g class="n"><rect x="668" y="40" width="140" height="64" rx="10"/><text class="t" x="680" y="64">回答</text><text class="s" x="680" y="83">结论 + 条数 + 原话</text></g><g class="n"><rect x="668" y="116" width="140" height="64" rx="10"/><text class="t" x="680" y="140">起草</text><text class="s" x="680" y="159">开头、镜头脚本</text><text class="s" x="680" y="175">给达人的要求</text></g><g class="n"><rect x="668" y="192" width="140" height="64" rx="10"/><text class="t" x="680" y="216">盯闭环</text><text class="s" x="680" y="235">哪张卡住、哪张到期</text><text class="s" x="680" y="251">快圈慢圈说明什么</text></g><g class="n"><rect x="668" y="268" width="140" height="64" rx="10"/><text class="t" x="680" y="292">周报草稿</text><text class="s" x="680" y="311">改好点按钮，才发群</text></g><path class="f" d="M628 72H668" marker-end="url(#aw)"/><path class="f" d="M808 72H838" marker-end="url(#aw)"/><path class="f" d="M628 148H668" marker-end="url(#aw)"/><path class="f" d="M808 148H838" marker-end="url(#aw)"/><path class="f" d="M628 224H668" marker-end="url(#aw)"/><path class="f" d="M808 224H838" marker-end="url(#aw)"/><path class="f" d="M628 300H668" marker-end="url(#aw)"/><path class="f" d="M808 300H838" marker-end="url(#aw)"/><g class="n who"><rect x="838" y="40" width="142" height="292" rx="10"/><text class="t" x="850" y="64">负责人</text><text class="s" x="850" y="92">在页面或飞书表拍板：</text><text class="s" x="850" y="108">采纳，或写明不做</text><text class="s" x="850" y="128">选哪种做法：</text><text class="s" x="850" y="144">自己拍 / 达人 / 复刻</text><text class="s" x="850" y="166">标发出，贴视频链接</text><text class="s" x="850" y="186">到期写复盘</text><line class="sep" x1="850" y1="212" x2="968" y2="212"/><text class="s" x="850" y="234">花钱的取数，也是</text><text class="s" x="850" y="250">人来跑</text><text class="s" x="850" y="304">点了按钮才发群</text></g><path class="f loop" d="M909 332V566H196V158H224" marker-end="url(#aw)"/><rect x="402" y="555" width="356" height="22" fill="#fff"/><text class="s c" x="580" y="570">人的决定和复盘留在本机，下次提问时它读到的就是这些</text></svg><div class="notes"><div><b>闭环</b>人的决定和复盘留在本机。下一次提问，这些就是它的长期记忆。</div><div><b>数字不靠模型</b>条数、占比、对比都由脚本算。它只读原话、归纳、写结论。</div><div><b>人在关口</b>花钱的取数、采纳、发出、复盘都是人做。它不替人拍板，也不对外发消息。</div></div></div>
+
+<div class="box"><h2>日常工作</h2><table>
+<tr><th style="width:22%">什么时候</th><th>它做什么</th><th style="width:30%">交出来的东西</th></tr>
+<tr><td>有人问</td><td>回答评论、带货视频、评论区、行动卡、两个平台对比的问题</td><td>结论 + 条数占比 + 原话</td></tr>
+<tr><td>看到一个声音</td><td>讲清规则为什么判成这种行动；证据和口径对不上时指出来</td><td>判定的依据，或改口径的建议</td></tr>
+<tr><td>要拍一条视频</td><td>按行动卡起草开头、镜头脚本、给达人的英文要求、回复评论的脚本</td><td>能直接交给拍摄的人的文字</td></tr>
+<tr><td>行动卡在走</td><td>说哪张卡住了、哪张到期、快圈和慢圈说明什么</td><td>差谁的什么动作</td></tr>
+<tr><td>每周一次</td><td>人跑完 <code>voc2 weekly</code> 后，读周报草稿给三句话的结论</td><td>这周最该处理的一件事</td></tr></table></div>
+
+<div class="grid">
+<div class="box"><h2>在哪找它</h2><ul>
+<li>飞书私聊它，或在「VOC专项群（TikTok）」里 @它</li>
+<li>工作台页面右上角「问 Agent」，它知道你当前在看哪一页、哪张卡</li>
+<li>声音详情、行动卡、视频弹层里都有带好问题的按钮</li>
+<li>本机 Hermes 网关：<code>127.0.0.1:8642/p/voctk/v1</code></li></ul></div>
+<div class="box"><h2>技能</h2><ul>
+<li><b>voc-workbench-tk</b>：这套工作台的工作手册，十节：文件地图、回答的规矩、十条判定规则、行动卡闭环、起草内容、十五种常见追问、评测、每周运转、权限三档、测试</li>
+<li>其余技能是从 Hermes 默认带的，这个岗位用不到</li></ul></div></div>
+
+<div class="box"><h2>它读哪些数据（都在本机；行动卡的决定从飞书表同步下来）</h2><table>
+<tr><th style="width:30%">数据</th><th>内容</th><th style="width:22%">谁写的</th></tr>
+<tr><td>每个商品的 data.json</td><td>评论、标签、算好的占比、旅程每段的满意度；每条评论带来源（亚马逊 / TikTok 商品卡）</td><td>脚本</td></tr>
+<tr><td>content.json</td><td>对标品和竞品的带货视频：播放、成交、讲了什么、评论区</td><td>脚本</td></tr>
+<tr><td>hot.json</td><td>品类视频：什么形式火、评论区在问什么、火的是不是卖的</td><td>脚本</td></tr>
+<tr><td>loop.json</td><td>声音 → 用哪种行动接，行动卡，评论区选题</td><td>脚本，每次重算覆盖</td></tr>
+<tr><td>loop_state.json</td><td>人对行动卡做的决定和留痕</td><td>人，在飞书表或页面上</td></tr>
+<tr><td>_eval/sets.json</td><td>五项模型归类的评测集和复核结果</td><td>脚本抽样，人复核</td></tr>
+<tr><td>weekly_draft.md、runs.jsonl</td><td>周报草稿和每次运转的记录</td><td>脚本</td></tr>
+<tr><td>voc.config.json</td><td>口径：标签、旅程、问题的性质、判定阈值、验证规则、评测验收线</td><td>人</td></tr></table></div>
+
+<div class="grid g3">
+<div class="box do"><h2>直接做</h2><ul>
+<li>读这套工作台的文件和接口</li><li>回答问题</li><li>在对话里起草开头、脚本、给达人的要求、周报的结论段</li></ul></div>
+<div class="box ask"><h2>先说清，等人说可以再做</h2><ul>
+<li>重算：<code>voc2 calc</code></li><li>每周运转（不拉数据）：<code>voc2 weekly</code></li><li>看评测进度：<code>voc2 eval</code></li><li>给行动卡记一句备注</li><li>行动卡和飞书表同步：<code>voc2 feishu</code></li></ul></div>
+<div class="box no"><h2>不做</h2><ul>
+<li>任何花钱的取数（FastMoss、TikHub、卖家精灵）</li><li>替人采纳、标发出、写复盘</li><li>改口径文件</li><li>替人发群消息</li><li>改飞书表里人填的格子</li><li>读写亚马逊版 VOC 工作台</li><li>把原视频发到任何地方</li></ul></div></div>
+
+<div class="grid">
+<div class="box"><h2>它守的规矩</h2><ul>
+<li>数字只引用脚本算好的，不重算、不估</li>
+<li>两种声音分开说：商品卡评论和视频评论不加在一起</li>
+<li>样本不到 5 条不下结论</li>
+<li>评测没过线的归类，只给原话和条数，不给推出来的结论</li>
+<li>真缺陷不能靠内容盖过去</li>
+<li>采不采纳、有效无效，由人定</li></ul></div>
+<div class="box"><h2>要知道的边界</h2><ul>
+<li>权限靠人设和技能里的规定约束，不是系统级的硬隔离</li>
+<li>编号 D 开头的行动卡是造的演示数据，它引用时会说明</li>
+<li>对标品不是自家产品，它说「对标品」，不说「我们的产品」</li>
+<li>行动卡上的开头和脚本是订阅内的模型在重算时起草的，不是它实时写的；让它改写要在对话里问</li>
+<li>没有装每周定时任务，每周运转要人跑一条命令</li></ul></div></div>
+
+<div class="box"><h2>数据怎么到它手里</h2><ol>
+<li>取数脚本把评论、带货视频、品类视频、视频评论拉到本机（花钱，只有人能跑）</li>
+<li>打标和归类：订阅内的模型给评论打标签、给视频和评论归类；评测集抽样给人复核</li>
+<li>规则脚本照口径算：每个声音该用哪种行动接，出行动卡，起草开头和脚本</li>
+<li>人在「行动」页的卡片里，或飞书「行动卡」表里，采纳、标发出、复盘；两边自动对上，存在 loop_state.json</li>
+<li>Agent 读上面这些，回答、起草、盯闭环</li></ol></div>
+</div></body></html>

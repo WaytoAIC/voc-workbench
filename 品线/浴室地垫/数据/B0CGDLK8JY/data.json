@@ -1,0 +1,7441 @@
+{
+ "role": "竞品",
+ "product": {
+  "asin": "B0CGDLK8JY",
+  "parent": "B0CGDL97ZQ",
+  "brand": "Bosap",
+  "seller": "Bosap Direct",
+  "title": "Bath Mat,Ultra Thin Bathroom Rugs,Rubber Bath Mats for Bathroom,No Slip Bath Rugs,Quick Dry,Machine Washable,Low Pile,Absorbent,Shower Outside,Sink,Home Decor Accessories.Grey,1'5\"x2'3\"(17x27Inch)",
+  "price": 8.89,
+  "rating": 4.4,
+  "ratings": 6633,
+  "bsr": "Bath Rugs 第 4 名",
+  "launched": "2023-08-27",
+  "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51vASFRseBL._AC_US600_.jpg",
+  "name": "Bosap · 超薄橡胶底地垫",
+  "platform": "amazon"
+ },
+ "pulled": {
+  "at": "2026-12-10 00:36",
+  "source": "卖家精灵",
+  "calls": 5,
+  "units": 16,
+  "total": 300,
+  "vine": 0,
+  "analyzed": 300,
+  "lastPull": {
+   "at": "2026-12-10 00:36",
+   "new": 200,
+   "upgraded": 0,
+   "calls": 3,
+   "units": 10,
+   "pages": 3,
+   "stopped": "拉完",
+   "status": null,
+   "skipped": 0
+  }
+ },
+ "stars": {
+  "5": 174,
+  "3": 29,
+  "4": 32,
+  "1": 48,
+  "2": 17
+ },
+ "reviews": [
+  {
+   "star": 5,
+   "t": 1788969600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Super easy to wash and dry",
+   "en": "Very nice",
+   "zh": "标题说超好洗好干，很好清洗。",
+   "tags": [
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788883200000,
+   "sku": "Blue · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "it’s",
+   "en": "very nice rug very absorbent slip proof it’s a nice rug",
+   "zh": "很不错的垫子，吸水防滑都好。",
+   "tags": [
+    "吸水快干",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788796800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Cost efficient and neat.",
+   "en": "Nothing fancy but a nice small mat for a small bathroom. It is absorbent without being too thick, and it lies flat so you aren’t tripping over it.",
+   "zh": "经济实惠又整洁，小浴室合适的小垫，吸水但不太厚，铺得平整不会绊脚。",
+   "tags": [
+    "便宜划算",
+    "吸水快干",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788796800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Rug",
+   "en": "Nice",
+   "zh": "说垫子不错。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788710400000,
+   "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Good rug",
+   "en": "This was exactly what I was looking for, a low pile rug for my hall bathroom. Looks like it is a good quality, looks good and is very stable.",
+   "zh": "正是想要的走廊浴室低绒垫，看起来质量好、好看又很稳。",
+   "tags": [
+    "和描述一致",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788624000000,
+   "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Non-skid for sure. Excellent.",
+   "en": "Great. My husband is now homebound and is perfect for the bathroom and shower. This mat does not budge. It's low-key and easy to wash.",
+   "zh": "给居家不便的丈夫用，垫子完全不移动，低调好洗。",
+   "tags": [
+    "防滑不跑",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788624000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Bath mat",
+   "en": "Love these thin bath mats",
+   "zh": "喜欢这种薄款浴室垫。",
+   "tags": [
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788624000000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Perfect",
+   "en": "Perfect",
+   "zh": "说很完美。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788537600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Good quality",
+   "en": "Quality rug. Wash as well and doesn't budge when you put it on the floor.",
+   "zh": "质量好的垫子，可以洗，放地上不会移动。",
+   "tags": [
+    "好清洗",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788537600000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Resistente",
+   "en": "Muy resistente al agua , me gusta, tengo en cada baño de casa",
+   "zh": "很防水耐用，喜欢，家里每个浴室都放了一块。",
+   "tags": [
+    "吸水快干",
+    "耐用"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788537600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "BUYING AGAIN!!",
+   "en": "No mess and doesn’t hold dirt",
+   "zh": "没有弄湿地面也不藏污垢，还要再买。",
+   "tags": [
+    "吸水快干",
+    "容易脏、粘毛",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788451200000,
+   "sku": "Dark Grey · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Toilet Rug",
+   "en": "Great color -  water resistance and perfect fit!",
+   "zh": "颜色好看、防水、尺寸正合适。",
+   "tags": [
+    "好看、配浴室",
+    "吸水快干",
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788451200000,
+   "sku": "Grey · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Keeps floor dry",
+   "en": "Like it, wish I'd bought two.",
+   "zh": "喜欢，能让地面保持干燥，后悔没多买一块。",
+   "tags": [
+    "吸水快干",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1788364800000,
+   "sku": "Beige · 1'5\" X 2'3\" (2 Pack)",
+   "vine": false,
+   "verified": true,
+   "title": "Not super absorbent",
+   "en": "Bath Mat, Ultra Thin Bathroom Rugs… this is absorbent, but so thin that it doesn’t do the job I wanted. Lots of water leaves the mat with my feet. Great for someone who has already dried off.",
+   "zh": "垫子太薄，吸水不够，脚上的水会带出垫子，只适合已经擦干身体的人用。",
+   "tags": [
+    "太薄、没脚感",
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1788278400000,
+   "sku": "Dark Grey · 1'5\" X 2'3\" (2 Pack)",
+   "vine": false,
+   "verified": true,
+   "title": "Looks a bit business or commercial in appearance",
+   "en": "As described for thickness. The pattern looks a bit less residential and more commercial.",
+   "zh": "厚度和描述一致，但图案偏商业风、不像家用。",
+   "tags": [
+    "和描述一致"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788278400000,
+   "sku": "Blue · 3' X 4' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Perfect",
+   "en": "This is perfect for my father - he needed a grippy floor mat for the bathroom that his walker could drive easily over without tripping and also be easy for him to step from the mat into the shower - this mat was ideal.",
+   "zh": "给用助行器的父亲买的，防滑、薄到助行器能轻松碾过不绊脚，下垫进淋浴也方便，很理想。",
+   "tags": [
+    "防滑不跑",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788278400000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Pefect!",
+   "en": "Just what I was looking for! It comes rolled in a box, so this one had zero wrinkles/creases. Love it!",
+   "zh": "正是想要的，盒装卷着发货所以一点折痕都没有。",
+   "tags": [
+    "和描述一致"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1788192000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Does not keep dry",
+   "en": "Horrible, does not stay dry at all. Quite the opposite it has my floor soak and wet after a shower.",
+   "zh": "很差，完全不保持干燥，淋浴后反而把地面弄得又湿又泡水。",
+   "tags": [
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788192000000,
+   "sku": "Cream · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Stays flat, no tripping.",
+   "en": "Great!  Thin but substantial enough to stay in place, non slip, slightly textured, very easy to clean and seems to be very durable!",
+   "zh": "薄但有分量，不移位防滑，略有纹理，很好清洁且看起来很耐用。",
+   "tags": [
+    "防滑不跑",
+    "好清洗",
+    "耐用"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788192000000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Great rugs",
+   "en": "I’ve bought a set of two and a single rug and I’m very pleased with my purchases, I will definitely be buying more, you will be happy with your purchase",
+   "zh": "买过两件套和单片都很满意，以后肯定还会再买。",
+   "tags": [
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788105600000,
+   "sku": "Black · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Black nice mat",
+   "en": "It works. My toilet has a square base and it fits. I think it looks nice.",
+   "zh": "马桶是方形底座也能铺，很好用，样子好看。",
+   "tags": [
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788105600000,
+   "sku": "Brown · 1'8\"x2\"u+1'5\"x2'3\"(set)",
+   "vine": false,
+   "verified": true,
+   "title": "Handicap special",
+   "en": "Great bath set for handicap bathroom.  Stay put and flat so no tripping!",
+   "zh": "适合无障碍浴室，垫得平整不移位，不会绊倒人。",
+   "tags": [
+    "防滑不跑",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788105600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Good bath mat",
+   "en": "Very absorbent and thin! I am impressed with it",
+   "zh": "很能吸水又薄，很满意。",
+   "tags": [
+    "吸水快干",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1788019200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Good if you need door clearance",
+   "en": "My brother liked how thin it was but unfortunately I ordered too small. If you have a door that presents clearance issues, this will work. Just know that for a larger size it will be 2-3x the price of other thicker mats.",
+   "zh": "弟弟喜欢它的薄，但我买小了；门有间隙问题可用，但大尺寸比别的厚垫贵两三倍。",
+   "tags": [
+    "薄、不挡门",
+    "尺寸比想的小",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788019200000,
+   "sku": "Black · 1'8\"x2\"u+1'5\"x2'3\"(set)",
+   "vine": false,
+   "verified": true,
+   "title": "Good quality mats.. I recommend",
+   "en": "These are durable, don't slide around which is a bonus in the middle of the night, they look sharp and are a good size. They cost a little more than others but it's worth it for the good quality..",
+   "zh": "耐用不滑动，半夜也不会跑，好看尺寸好，贵一点但值得，推荐。",
+   "tags": [
+    "耐用",
+    "防滑不跑",
+    "好看、配浴室",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1788019200000,
+   "sku": "Blue · 1'8\"x2\"u+1'5\"x2'3\"(set)",
+   "vine": false,
+   "verified": true,
+   "title": "Bonaparte Bath Mat Set 2 Pieces",
+   "en": "The mat set was very nice, but didn't fit in my half bathroom. Therefore, I had to return it.",
+   "zh": "垫子不错，但小卫生间放不下，只能退了。",
+   "tags": [
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787932800000,
+   "sku": "Blue · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Great for my bathroom",
+   "en": "Very nice. Don’t last that long though. Nice and thin.",
+   "zh": "很好很薄，但不耐用，用不长。",
+   "tags": [
+    "薄、不挡门",
+    "不耐用、开裂掉渣"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787932800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Quality",
+   "en": "Excellent quality, size is perfect under sink or shower",
+   "zh": "质量很好，尺寸放洗手台或淋浴间正合适。",
+   "tags": [
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787932800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "PLEASED WITH PURCHASE!  Good quality",
+   "en": "PLEASED WITH PURCHASE!  Good quality",
+   "zh": "对这次购买很满意，质量好。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787846400000,
+   "sku": "Dark Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Check the size as mine was a bit smaller than I expected",
+   "en": "Great for people who might trip.",
+   "zh": "适合怕绊倒的人用，但我收到的尺寸比预期小，买前注意看尺寸。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1787760000000,
+   "sku": "Pink · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Terrible rubber smell",
+   "en": "Beautiful color they don’t sweat but they smell awful. The rubber is not permitted at my house. Terrible.!!",
+   "zh": "颜色好看不渗水，但橡胶味太难闻，家里根本不允许这种味道。",
+   "tags": [
+    "有异味"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1787760000000,
+   "sku": "Beige · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Confused",
+   "en": "In all fairness, perhaps I need a lesson in toilet shapes, but this was nowhere near the base of my toilet. The quality was fine.",
+   "zh": "可能是我没搞清马桶形状，垫子根本盖不到马桶底座附近，不过质量还行。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1787760000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "not what i thought",
+   "en": "be careful moves under wet feet",
+   "zh": "和想的不一样，脚湿踩上去垫子会打滑移动，要小心。",
+   "tags": [
+    "和视频或图片不一样",
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787760000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Good purchase",
+   "en": "Just as described. Should be perfect for me. Good price.",
+   "zh": "和描述一致，价格也划算，应该很适合我。",
+   "tags": [
+    "和描述一致",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787760000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "good",
+   "en": "Ultra-thin bath mat works ok.",
+   "zh": "超薄浴室垫用起来还行。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787673600000,
+   "sku": "Cream · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Repels moisture somewhat better than other mats",
+   "en": "I had been looking for a mat or mats to repel moisture and finally found it in this product!!",
+   "zh": "一直在找能挡水汽的垫子，终于在这款产品上找到了。",
+   "tags": [
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787673600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Keeps floor dry",
+   "en": "It stays in place. Should have gotten larger size. Too small Absorbs moisture.",
+   "zh": "不移位、吸水好，但买小了，应该买大一号的。",
+   "tags": [
+    "防滑不跑",
+    "吸水快干",
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787673600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Quality bath mat",
+   "en": "It's exactly as a bath mat should be. No complaints.",
+   "zh": "就是浴室垫该有的样子，没什么可抱怨的。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787673600000,
+   "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "As advertised",
+   "en": "As advertised",
+   "zh": "和广告说的一样。",
+   "tags": [
+    "和描述一致"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1787587200000,
+   "sku": "Cream · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Doesn’t work.",
+   "en": "This doesn’t absorb anything and there was a puddle of water underneath the mat when picked up. Do not buy.",
+   "zh": "完全不吸水，掀起来下面一滩水，别买。",
+   "tags": [
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787587200000,
+   "sku": "Red · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Bath matt",
+   "en": "Feet like.😋",
+   "zh": "买家说脚踩上去很喜欢这张浴室垫。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787500800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Thin, Comfortable, and Perfect for the Bathroom",
+   "en": "really like this bath mat! It’s ultra-thin, so it fits nicely under the bathroom door without getting in the way. The rubber backing helps keep it in place, and it feels comfortable under my feet. It’s simple, practical, and looks great in my bathroom.",
+   "zh": "超薄垫能塞进浴室门下不挡门，橡胶底防移位，脚感舒服，也好看。",
+   "tags": [
+    "薄、不挡门",
+    "防滑不跑",
+    "脚感软舒服",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787500800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Good traction, and easy to maintain.",
+   "en": "Excellent traction on tile floor. I feel no tendency for it to slip, so it improves safety.After washing, mat air dries overnight draped across shower curtain rod (avoid drying in a hot dryer).Much nicer in winter than stepping on cold tile!",
+   "zh": "在瓷砖地上抓地力很好不打滑更安全，洗后挂晾一夜就干，冬天踩着比冷瓷砖舒服。",
+   "tags": [
+    "防滑不跑",
+    "好清洗",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787500800000,
+   "sku": "Cream · 1'8\" X 2'8\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Stays where you put it",
+   "en": "I'm using this in my small bathroom because my bathroom door will open over it so I won't have to stand on a cold linoleum floor, it stays in place due to the rubber backing, very satisfied with this mat.",
+   "zh": "小浴室门能从垫子上方开合，橡胶底让它不移位，不用踩冷地板，很满意。",
+   "tags": [
+    "薄、不挡门",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787500800000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Thin and perfect bath mat",
+   "en": "Probably one of the best bath mats I have ever gotten. It is very easy to clean and the is nice and thin. Not very soft but it works for what it is needed for.",
+   "zh": "很好清洗，又很薄，虽然不够软但够用，是最好的浴室垫之一。",
+   "tags": [
+    "好清洗",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787500800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Does the job!",
+   "en": "The rug feel good and does the kid at keeping my floor dry! Seems of good quality.",
+   "zh": "脚感不错，能保持地面干燥，看着质量好。",
+   "tags": [
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1787414400000,
+   "sku": "Dark Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Poor quality bath mats",
+   "en": "Rug and backing separated in the first washing-not a good product!!!!",
+   "zh": "第一次机洗后垫面和橡胶底就分开了，质量太差。",
+   "tags": [
+    "洗后变形、掉毛"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1787414400000,
+   "sku": "",
+   "vine": false,
+   "verified": true,
+   "title": "Didn’t like",
+   "en": "Did like the color and pile height wasn’t what I expected.",
+   "zh": "不喜欢，绒毛高度不是自己期望的样子。",
+   "tags": [
+    "总体不满"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1787414400000,
+   "sku": "Brown · 1'5\" X 2'11\" (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Doesn’t dry fast",
+   "en": "It’s thin and it sticks to the floor so  you won’t trip over it . Color is nice it’s well made but once it gets any type of water on this mat it does take a very long time to dry .( even hanging it up to dry ) I use as a rug and use shower mats on top and still it gets very damp and takes so long to dry. The photo was the mat that was hanging for about 4-5 hours and still very damp wet in areas.",
+   "zh": "薄、贴地不绊脚、颜色好看做工好，但沾水后很久都干不了，挂晾4-5小时还湿。",
+   "tags": [
+    "薄、不挡门",
+    "好看、配浴室",
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1787414400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Decent quality. Perfect for our needs!",
+   "en": "Decent little rug.  It is indeed \"ultra thin\" which is exactly what we needed to clear the bottom of the bathroom door.Recommend ✔️",
+   "zh": "确实超薄，正好能让浴室门底关上，质量不错，推荐。",
+   "tags": [
+    "薄、不挡门",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787414400000,
+   "sku": "Grey · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Perfect for low profile needs and dries quickly!",
+   "en": "These rugs are great! We neededa low profile rug to fit under the swing of our bathroom door so decided to try these. They're perfect. They dry so quickly and you don't need to worry about them holding or showing dirt like the fluffy rugs. They're easy to clean by throwing them in the washing machine. Highly recommend for anyone looking for simplicity and functionality over the look of the rug.",
+   "zh": "超薄垫能塞进门下，干得快、不显脏，可机洗，追求实用的话强烈推荐。",
+   "tags": [
+    "薄、不挡门",
+    "吸水快干",
+    "好清洗",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787414400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Good quality",
+   "en": "I really like this bathroom rug because it does a great job of absorbing moisture. It feels soft and comfortable under your feet, and it helps keep the bathroom floor from getting wet after showers.",
+   "zh": "吸水性好，脚感柔软舒服，洗完澡能保持浴室地面干燥。",
+   "tags": [
+    "吸水快干",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787414400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Fits under a low door!",
+   "en": "I needed something really thin so my door could close over it.  Though it's not cushion-y since it's so thin, it does give me a space to stand on versus cold tile.",
+   "zh": "薄到门能从上面关上，虽然没缓冲但至少不用踩冷瓷砖。",
+   "tags": [
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787414400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Love that it stays put",
+   "en": "I have ceramic tile and there's two steps up to the shower. I'm so happy with this rug! It stays put, lays flat, and dries out quickly so I feel safe going in/out of the shower!",
+   "zh": "瓷砖地上不移位、平整、干得快，进出淋浴很安全，很满意。",
+   "tags": [
+    "防滑不跑",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787414400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Quick drying",
+   "en": "Wonderful mats, absorbent, quick drying, don’t slip, work well with a walker",
+   "zh": "垫子吸水、快干、不打滑，配合助行器使用很好。",
+   "tags": [
+    "吸水快干",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787414400000,
+   "sku": "Grey · 1'5\" X 4'11\" (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Great idea!",
+   "en": "Ideal for fitting under my shower door. Safety against slipping. Very good.",
+   "zh": "正好能塞进淋浴门下，防滑很安全，很好。",
+   "tags": [
+    "薄、不挡门",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787414400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Super thin and great",
+   "en": "Fantastic for low profile doors! High quality and look very polished.",
+   "zh": "超薄适合低门槛门，质量好，看着精致。",
+   "tags": [
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787414400000,
+   "sku": "Blue · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Ultra thin bath mat",
+   "en": "Very soft; stays in place; easy wash n dry.",
+   "zh": "很软、不移位、好洗好干。",
+   "tags": [
+    "脚感软舒服",
+    "防滑不跑",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1787328000000,
+   "sku": "Grey · 1'9\" X 3'11\" (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "FOLDED in the packaging, creases!",
+   "en": "The other mats were rolled and are great.  The long bath one was folded and 2 weeks later still looks awful",
+   "zh": "其他垫是卷着发的都很好，长的浴缸垫被折叠发货，两周后折痕还是很明显。",
+   "tags": [
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1787328000000,
+   "sku": "Grey · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Bathroom rug",
+   "en": "Very thin material… cheaply made",
+   "zh": "材料很薄，做工廉价。",
+   "tags": [
+    "太薄、没脚感",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1787328000000,
+   "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Good mat.  Came in wrong color",
+   "en": "good mat but came in grey when I had ordered beige",
+   "zh": "垫子本身不错，但订的是米色，寄来的却是灰色，颜色发错了。",
+   "tags": [
+    "颜色不对"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1787328000000,
+   "sku": "Brown · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Matt",
+   "en": "not as thick as expected",
+   "zh": "垫子没有想象中那么厚，比预期的薄。",
+   "tags": [
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1787328000000,
+   "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "As described",
+   "en": "As described",
+   "zh": "和描述一致，就是自己订的那个样子。",
+   "tags": [
+    "和描述一致"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787328000000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Seems well made, but a little thin.",
+   "en": "I’m giving these a 5 because I searched “thin” rugs and that’s what I received! I needed thinner rugs so the bathroom door would swing over them. But I have to note that after having them several weeks, I feel they are too thin for my taste.",
+   "zh": "专门搜薄垫给浴室门能开合，收到确实够薄所以给了五星，但用了几周后觉得还是太薄了不合口味。",
+   "tags": [
+    "薄、不挡门",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787328000000,
+   "sku": "Grey · 1'8\" X 2' (U-shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Love these",
+   "en": "It is very flat but feels great on your feel and very absorbent.",
+   "zh": "垫子很薄很平，但踩上去脚感很好，吸水也很强。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787328000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Bathroom mat",
+   "en": "Great for the bathroom",
+   "zh": "放浴室用很棒。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787241600000,
+   "sku": "Brown · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Goes perfect with towels just bought.",
+   "en": "Just what my husband wanted...Soft, flat and light weight.  Absorbs moisture well and non-slip.",
+   "zh": "正是老公想要的：软、轻薄，吸水好还防滑，和刚买的毛巾很配。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1787155200000,
+   "sku": "Black · 1'5\" X 2'3\" (2 Pack)",
+   "vine": false,
+   "verified": true,
+   "title": "Not Roomba friendly",
+   "en": "Not Roomba friendly. I would otherwise leave a great review, but since they imply Roomba compatibility, and that's what I was really looking for, the feedback is appropriate.",
+   "zh": "和扫地机器人不兼容，宣传说兼容才买的，所以只能差评，不然本来想给好评。",
+   "tags": [
+    "总体不满"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787155200000,
+   "sku": "Brown · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Great buy!",
+   "en": "I love this carpet.  I needed a rug thin enough that didn't block my kids' bathroom door.  This rug is perfect!  It is super soft and fits perfectly under the door.  Definitely recommend.  I even bought an additional one for my master bathroom.",
+   "zh": "需要薄到不挡孩子浴室门的垫子，这款超软又刚好能塞进门下，又回购了一块放主卧浴室，强烈推荐。",
+   "tags": [
+    "薄、不挡门",
+    "脚感软舒服",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787155200000,
+   "sku": "Cream · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Sturdy non slip bath mat at a good price.",
+   "en": "I was pleasantly surprised by this bathmat.  Sturdy non slip. Low height to allow the shower door to pass over it.  Good quality and washed well",
+   "zh": "价格实惠让人惊喜，结实防滑，高度低让淋浴门能顺利划过，质量好洗后也好。",
+   "tags": [
+    "防滑不跑",
+    "薄、不挡门",
+    "便宜划算",
+    "洗了不变形"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787155200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Thin bath as described.",
+   "en": "It is as described.",
+   "zh": "薄款浴垫，和描述一致。",
+   "tags": [
+    "和描述一致"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1787068800000,
+   "sku": "",
+   "vine": false,
+   "verified": true,
+   "title": "Pink Color Not Accurate",
+   "en": "The color was not at all like the pink in the photos, but the thinness and quality is good. I’m just upset it’s not the right color so I can’t keep it",
+   "zh": "粉色和图片完全不符，虽然薄度和质量都不错，但颜色不对只能退掉。",
+   "tags": [
+    "颜色不对"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1787068800000,
+   "sku": "Blue · 1'8\" X 2'8\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Wrinkles",
+   "en": "After 6 weeks it is still very wrinkled. Washing, drying, laying out in the sun did not help.",
+   "zh": "用了六周还是皱巴巴的，洗、烘干、晒太阳都压不平折痕。",
+   "tags": [
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787068800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Great Quality",
+   "en": "Simply love the design, quality and feel of this product. Highly recommend will order more.",
+   "zh": "非常喜欢这款的设计、质量和脚感，强烈推荐还会再买。",
+   "tags": [
+    "好看、配浴室",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1787068800000,
+   "sku": "Pink · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "very good",
+   "en": "dries fast and is soft",
+   "zh": "干得快又柔软，很好。",
+   "tags": [
+    "吸水快干",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1786982400000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Small",
+   "en": "Much smaller than expected",
+   "zh": "比预期小了太多。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786982400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Perfect Kitchen and Bathroom Rugs",
+   "en": "Bought several of these after using and loving the first one. They are thin so doors open easily over it. Very absorbant, have one at the bathroom sink and one at the shower door. Dry fast once wet. Non slip backing keeps them in place. Easy to shake or vacuum clean. Haven't machine washed it yet but they are not heavy so I think it will do fine in the washer. Getting rid of the old thick rubber backed rugs that age has them falling apart. Really like these rugs.",
+   "zh": "用了一块很喜欢又买了好几块：薄不挡门、吸水强干得快、防滑不移位，抖一抖或吸尘就好洗，换掉旧厚垫。",
+   "tags": [
+    "薄、不挡门",
+    "吸水快干",
+    "防滑不跑",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786982400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Love this mat",
+   "en": "It is machine washable and I use it in my doorway. My door opens and fits over it.",
+   "zh": "可以机洗，用在门口，门打开刚好能从垫子上越过。",
+   "tags": [
+    "好清洗",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786982400000,
+   "sku": "Blue · 2' X 5' (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Perfect",
+   "en": "Good Product and washes well",
+   "zh": "产品不错，洗后效果也好。",
+   "tags": [
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1786896000000,
+   "sku": "Blue · 1'5\" X 2'11\" (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Damaged",
+   "en": "The bathroom rug came with some damage in the stitching, not sure how long it will hold up!",
+   "zh": "浴室垫到手缝线处就有破损，担心用不了多久。",
+   "tags": [
+    "到手有破损"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786723200000,
+   "sku": "Dark Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "The best cause it is so thin",
+   "en": "It is great reassures me from slipping and it is so thin that it feels like it’s glued to the floor",
+   "zh": "垫子很薄像贴在地上一样，防滑让人安心，很好用。",
+   "tags": [
+    "防滑不跑",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786723200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "6 stars",
+   "en": "I would happily buy this item again. Absorbant, thin, stays in place, soft.",
+   "zh": "吸水、薄、不移位又柔软，愿意再买一次。",
+   "tags": [
+    "吸水快干",
+    "薄、不挡门",
+    "防滑不跑",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786636800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Just what my dad needed",
+   "en": "Low profile, great grip on linoleum flooring. Perfect for my elder father while getting in and out of the shower.",
+   "zh": "很薄贴合地面，在油毡地板上抓地力好，适合年迈父亲进出浴室防滑。",
+   "tags": [
+    "防滑不跑",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1786550400000,
+   "sku": "Beige · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Thin to fit under door",
+   "en": "It’s very thin so it goes under our low door. It’s been in our children’s bathroom and absorbs the water they leave. It dries in a reasonable enough time that I don’t notice it still being wet later. The larger mat stays put. The contour mat slides around, but my children shuffle their feet so it may be because of their actions.",
+   "zh": "够薄能塞进矮门下，放儿童浴室吸水且干得快，大垫不移位，但异形那块会滑，可能是孩子拖着脚走导致。",
+   "tags": [
+    "薄、不挡门",
+    "吸水快干",
+    "防滑不跑",
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786377600000,
+   "sku": "Brown · 1'8\" X 2' (U-shape)",
+   "vine": false,
+   "verified": true,
+   "title": "good product",
+   "en": "Good product.  Good product description.",
+   "zh": "产品不错，商品描述也准确。",
+   "tags": [
+    "和描述一致"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786377600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Good product",
+   "en": "Finally found the right one.",
+   "zh": "终于找到了想要的那一款。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786377600000,
+   "sku": "Blue · 1'5\" X 2'3\" (2 Pack)",
+   "vine": false,
+   "verified": true,
+   "title": "Doesn’t slip",
+   "en": "Good for bathrooms",
+   "zh": "不滑，适合浴室用。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786291200000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "They don't slip",
+   "en": "Best bath mat I have bought. These are excellent; they do not slip, they stay put and are low pile and soft on the feet.",
+   "zh": "买过最好的浴室垫，不打滑不移位，绒面矮又软，脚感舒服。",
+   "tags": [
+    "防滑不跑",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786291200000,
+   "sku": "Dark Grey · 1'8\" X 2' (U-shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Unknown",
+   "en": "Working great ….",
+   "zh": "用着很好。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786291200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "tapete de baño",
+   "en": "me encantó mucho",
+   "zh": "非常喜欢这块浴室垫。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1786204800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Rug is too thin and has no absorbing value which is sort of the point for à bath matt",
+   "en": "Too thin, very little absorption ability and no padding",
+   "zh": "垫子太薄，几乎不吸水也没有缓冲脚感，完全不合格。",
+   "tags": [
+    "太薄、没脚感",
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786204800000,
+   "sku": "Grey · 2' X 5' (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "roll them up backward overnight to relax virtually all creasing",
+   "en": "excellent mat.  stays put, lays flat.  planning on purchasing another.",
+   "zh": "很棒的垫子，不移位、铺得平整，打算再买一块。",
+   "tags": [
+    "防滑不跑",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1786204800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Don’t buy",
+   "en": "Doesn’t soak any water, low quality stuff",
+   "zh": "完全不吸水，东西质量低劣，劝大家别买。",
+   "tags": [
+    "不吸水、干得慢",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1786118400000,
+   "sku": "Purple · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Child's leg in photo? Check measurements.",
+   "en": "Smaller than pictured (as usual!)",
+   "zh": "实物比图片小，图片里有小孩腿对比显得大。",
+   "tags": [
+    "和视频或图片不一样",
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1786032000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Small and thin",
+   "en": "Too small",
+   "zh": "太小了，比预期小很多。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1786032000000,
+   "sku": "Blue · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Just what I wanted",
+   "en": "I needed a low pile rug so I will not trip on it. This is it.",
+   "zh": "需要低绒垫防止绊倒，这款正好符合需求。",
+   "tags": [
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1785945600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "NA",
+   "en": "To tiny I expected bigger",
+   "zh": "太小了，本来期待更大一些。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1785945600000,
+   "sku": "Beige · 1'8\" X 2'8\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Nice for an elderly person",
+   "en": "Nice but bit thinner than expected but thinner works fine being it for my elderly parents bathroom",
+   "zh": "比预期薄一些，但给年迈父母浴室用，薄点也正好。",
+   "tags": [
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785945600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Doesn't slip!",
+   "en": "Very well made and looks so nice! Lays flat and stays in place.",
+   "zh": "做工很好，样子漂亮，铺得平也不移位。",
+   "tags": [
+    "好看、配浴室",
+    "防滑不跑",
+    "耐用"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785945600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Very impressed",
+   "en": "I have to say I am quite impressed. The size is perfect and it does not seem as if this mat is going anywhere. I will feel much safer getting out of the shower now. Time will tell how it holds up but the care and the packaging, the quickness of delivery, and the quality and durability tells me this is going to be stable for a long time. The color is perfect and it looks very crisp and neat. It is soft to the feet not scratchy. Highly recommend.",
+   "zh": "尺寸合适颜色好看，不移位防滑，脚感软不扎脚，包装和发货都好，强烈推荐。",
+   "tags": [
+    "尺寸合适",
+    "好看、配浴室",
+    "防滑不跑",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1785859200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Bathroom rug",
+   "en": "Don’t order this it’s terrible thin and really looks cheap. I’m so disappointed.",
+   "zh": "买家劝大家别买，垫子非常薄，看起来很廉价，非常失望。",
+   "tags": [
+    "太薄、没脚感",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785859200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Life saver",
+   "en": "This shower mat is a good buy and works great. Doesn't slip or slide on the floor stays in one place",
+   "zh": "淋浴垫很值，防滑效果很好，在地板上不会打滑移位。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785859200000,
+   "sku": "Grey · 1'9\" X 3'11\" (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Product was exactly what we expected.",
+   "en": "The product was exactly what we had expected.  Works perfect for our bathroom!",
+   "zh": "产品和预期完全一致，在浴室用得很完美。",
+   "tags": [
+    "和描述一致"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1785772800000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "It’s ok, not worth the money tho",
+   "en": "Collects so much pet hair.. but otherwise very absorbing",
+   "zh": "垫子很粘宠物毛，吸水性不错，但整体不值这个价。",
+   "tags": [
+    "容易脏、粘毛",
+    "吸水快干",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785772800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Glad I got them",
+   "en": "So far so good I used two of these right outside my shower. I have no shower curtains and the rugs catch what little water comes out they are durable and are soft but thin and they dry fast. Color is nice",
+   "zh": "铺在淋浴房外接水，耐用又软，虽然薄但干得快，颜色也好看。",
+   "tags": [
+    "吸水快干",
+    "耐用",
+    "好看、配浴室",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785772800000,
+   "sku": "Red · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Works great",
+   "en": "Came quick. Works great. Sizes are correct but seem smaller.",
+   "zh": "到货快，用着不错，尺寸正确但看起来偏小。",
+   "tags": [
+    "到货快",
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785772800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Thin fits under the door",
+   "en": "Thin fits under the door",
+   "zh": "垫子够薄，门下面能关上。",
+   "tags": [
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1785686400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Slips",
+   "en": "This rug is poorly made and does slip!",
+   "zh": "垫子做工差，而且会打滑。",
+   "tags": [
+    "看着廉价、做工差",
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785600000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Flat, absorbent, stays put!",
+   "en": "This is the best bath mat I’ve ever had. Very flat, stays put, absorbs tons of water! I’ve had the for a few months now and am very pleased. I needed a mat that was less of a trip hazard and this is working for us.",
+   "zh": "用过最棒的浴垫，很平整不跑位，吸水很强，用了几个月很满意，之前想要个不绊脚的垫子，这个很合适。",
+   "tags": [
+    "防滑不跑",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1785513600000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Fell apart",
+   "en": "This rug fell apart after less than year's use.",
+   "zh": "垫子用了不到一年就散架了。",
+   "tags": [
+    "不耐用、开裂掉渣"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785513600000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Definitely worth buying",
+   "en": "This is the best bathroom mat ever, especially when you have small children around. It absorbs a lot of water and it's fast drying",
+   "zh": "最好的浴室垫，家里有小孩很合适，吸水多而且干得快。",
+   "tags": [
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1785427200000,
+   "sku": "Dark Grey · 1'9\" X 3'11\" (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Not as presented online.",
+   "en": "Nice quality rug, if only you didn’t fold it!!  This could have been avoided if you rolled it instead, for shipping. I cannot use a rug that I most likely will be tripping over.  Creases are still there after several days",
+   "zh": "质量不错，但发货时折叠导致折痕好几天都压不平，垫着容易被绊倒没法用，希望改成卷起来发货。",
+   "tags": [
+    "和视频或图片不一样",
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1785427200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Super short",
+   "en": "Super short I ordered the long and the short one and got to short rugs",
+   "zh": "买了长款和短款各一件，结果收到两个都是短款。",
+   "tags": [
+    "少发、发错"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1785427200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Not for bathroom",
+   "en": "This is a small, flat mat. I wouldn’t recommend for bathroom but I’m using it in my laundry room, in front of the door",
+   "zh": "垫子小而且薄，不推荐放浴室，改放在洗衣房门口用了。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1785340800000,
+   "sku": "",
+   "vine": false,
+   "verified": true,
+   "title": "Nice mats wrong color",
+   "en": "They are good mats for bathroom.  Just not the color I ordered.  I'll keep them though.  They'll do the job. As you can see by the picture  they're green.  The ones I received were dark Grey. I hope you have better luck.",
+   "zh": "垫子本身不错，但发的颜色不对，订的绿色却收到深灰色，将就留下用。",
+   "tags": [
+    "颜色不对"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785340800000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Great buy",
+   "en": "Finally a bathmat that can be cleaned and reused like new. This is an easy buy",
+   "zh": "终于有能清洗后像新的一样重复用的浴垫，买得值。",
+   "tags": [
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785254400000,
+   "sku": "Brown · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Perfect in front of our stand up shower!",
+   "en": "This rug is perfect for the area we need it for. We had a memory foam rug but it kept moving everytime we opened or closed the door even though it was supposed to be non slip. This rug stays in place very well and the quality seems good so far.",
+   "zh": "垫子非常适合放在站立淋浴房外，之前的记忆棉垫开门就跑，这个牢牢不动，质量目前也好。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785254400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Safy for elderly",
+   "en": "Easy to clean, durable, safe it's stays on the floor well.  I like the color",
+   "zh": "适合老人，好清洗、耐用、牢牢贴在地上，颜色也喜欢。",
+   "tags": [
+    "好清洗",
+    "耐用",
+    "防滑不跑",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1785168000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "No slip",
+   "en": "Feels good to step on when getting out of shower.",
+   "zh": "出淋浴踩上去脚感很舒服，不滑。",
+   "tags": [
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785081600000,
+   "sku": "Green · 1'5\" X 2'11\" (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Well made",
+   "en": "This is nice and flat, not the trip hazard like my last one was. It hugs the floor on every part. Thin, hugs floor, absorbs the water. One thing I would change is the color, it's not a very pleasant green for a bathmat, a sage color would be perfect.",
+   "zh": "垫子平整贴地、薄、吸水好，不像旧的那样绊脚；唯一想改的是颜色，绿色不好看，鼠尾草色更好。",
+   "tags": [
+    "吸水快干",
+    "薄、不挡门",
+    "颜色不对"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1785081600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Alfonbra baño",
+   "en": "Buena calidad pero se moja",
+   "zh": "质量不错，但垫子会湿。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1784995200000,
+   "sku": "Grey · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": true,
+   "title": "comfort not good",
+   "en": "not very soft appearance was not a good fit around toilet",
+   "zh": "不够软，脚感不舒服，而且放在马桶周围尺寸形状不合适。",
+   "tags": [
+    "尺寸比想的小",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1784908800000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "STAINED MY TILE",
+   "en": "We loved this mat... til we moved it.It completely stained our bathroom tile in the two weeks we had it. I have scrubbed my floors with any possible cleaning product and it won't go away.DO NOT BUY",
+   "zh": "原本很喜欢，但用了两周搬开后把浴室瓷砖染了色，怎么刷都刷不掉。",
+   "tags": [
+    "总体不满"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784908800000,
+   "sku": "Dark Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Does not slip",
+   "en": "Got this for outside of my shower after my hip surgery to make sure I had a safe, nonslip surface to get out on. Does its job and didn't slip at all.",
+   "zh": "髋部手术后放淋浴房外防滑用，完全不滑，很好用。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784908800000,
+   "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "It’s good",
+   "en": "This was a good buy. It’s just big enough for where we needed to put it. Good stability it doesn’t slide around too much. Soft enough but sturdy enough. Appears good. Love the color. Clean. Recommend!",
+   "zh": "尺寸刚好够，不怎么滑动，软又结实，颜色好看，推荐。",
+   "tags": [
+    "尺寸合适",
+    "防滑不跑",
+    "好看、配浴室",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784908800000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Excellent product",
+   "en": "Excellent product very easy to clean",
+   "zh": "产品很好，很容易清洗。",
+   "tags": [
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1784736000000,
+   "sku": "Black · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Terrible fit around the toilet",
+   "en": "This has about 2\" gap on each side of the toilet. It does not fit at all. Very very thin and cheaply made. Something you would find at the dollar store. I threw them away. Terrible fit and quality.",
+   "zh": "马桶两侧各差两英寸根本不合尺寸，非常薄又廉价，像一元店货，直接扔了。",
+   "tags": [
+    "尺寸比想的小",
+    "太薄、没脚感",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1784736000000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Dirty and wet",
+   "en": "Gets dirty and wet quickly",
+   "zh": "很快就又湿又脏。",
+   "tags": [
+    "不吸水、干得慢",
+    "容易脏、粘毛"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784736000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "As stated and sent  quickly.",
+   "en": "This bath mat is nice, scoot proof and good quality .  Recommend it for your safety.",
+   "zh": "和描述一致，发货快，防滑质量好，为安全推荐。",
+   "tags": [
+    "和描述一致",
+    "到货快",
+    "防滑不跑",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784649600000,
+   "sku": "Grey · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Thin and secure",
+   "en": "These are the absolute best bath mats for elderly individuals. They’re thin (no tripping- and walkers roll right over them smoothly) and they stay in place well.",
+   "zh": "最适合老人，够薄不绊脚、助行器能顺利推过，而且不移位。",
+   "tags": [
+    "薄、不挡门",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784649600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Bath Mat Works.",
+   "en": "Keeps my feet warm when I'm using the loo. Seems to dry very fast. Like the bath rug.",
+   "zh": "上厕所时脚保暖，干得很快，喜欢这个垫。",
+   "tags": [
+    "吸水快干",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784649600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "2 too switch with NEEDED",
+   "en": "one to roll up with the towels and other to use then throw in laundry perfect 😉",
+   "zh": "买两片换着用，一片卷进毛巾收起，一片用完直接扔洗衣机，很方便。",
+   "tags": [
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784649600000,
+   "sku": "",
+   "vine": false,
+   "verified": true,
+   "title": "Great product",
+   "en": "good product",
+   "zh": "不错的产品。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1784563200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Disappointed",
+   "en": "Doesn't keep water off floor",
+   "zh": "不能把水挡在地板外，很失望。",
+   "tags": [
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1784563200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Small and thin",
+   "en": "It keeps slipping up",
+   "zh": "又小又薄，还会往上滑移。",
+   "tags": [
+    "尺寸比想的小",
+    "太薄、没脚感",
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1784563200000,
+   "sku": "Beige · 1'8\"x2\"u+1'5\"x2'3\"(set)",
+   "vine": false,
+   "verified": true,
+   "title": "Rugs are good but unhappy with the so called “beige” I ordered. It’s brown.",
+   "en": "I ordered beige and it’s not like the photo at all. It’s brown….dont like it.  But I guess I’ll keep it.",
+   "zh": "垫子本身还行，但订的米色和图片完全不符，实际是棕色，不喜欢但留下了。",
+   "tags": [
+    "颜色不对",
+    "和视频或图片不一样"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1784563200000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Decent rug.",
+   "en": "Very thin but it works. It does tend to slightly move on the floor though, not a lot but after a few days I have to adjust it back by an inch or two. Would be 5 stars if it didn’t do this.",
+   "zh": "很薄但能用，会在地板上稍微移位，几天就得挪回去一两英寸，不滑就给五星了。",
+   "tags": [
+    "薄、不挡门",
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784563200000,
+   "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Functional",
+   "en": "This mat appears to be well made and durable.  So far we have had no issues with slipping when placed on porcelain tile.  Mat holds well yet thin enough to clear shower door.",
+   "zh": "做工好耐用，放瓷砖上不滑抓得牢，又薄到能不挡淋浴门。",
+   "tags": [
+    "耐用",
+    "防滑不跑",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784563200000,
+   "sku": "Green · 1'8\" X 2' (U-shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Doesn’t buckle under feet?",
+   "en": "Fits base of high toilet for seniorsDoesn’t buckleLight enough to wash with bath towels",
+   "zh": "适合老人高马桶底部，不拱起，够轻能和浴巾一起洗。",
+   "tags": [
+    "好清洗",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784563200000,
+   "sku": "Dark Grey · 2' X 6' (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Exactly as described",
+   "en": "Stays in place, solid rubber grip backing, low pile prevents tripping",
+   "zh": "和描述完全一致，不移位，橡胶底抓得牢，低绒面防绊倒。",
+   "tags": [
+    "和描述一致",
+    "防滑不跑",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784563200000,
+   "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Came  quickly",
+   "en": "Good looks",
+   "zh": "到货很快，外观好看。",
+   "tags": [
+    "到货快",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1784476800000,
+   "sku": "Blue · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Decent",
+   "en": "Decent quality and fulfills it's function.  Holds up well to a machine wash.  Doesn't exactly fit my toilet shape;  otherwise I would give it 5 stars.",
+   "zh": "质量不错功能正常，机洗后依然完好，但形状和马桶不太贴合，否则会给五星。",
+   "tags": [
+    "好清洗",
+    "洗了不变形"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784476800000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Nice little carpet for outside shower",
+   "en": "This is a great little carpet. Our frameless shower door glides right over it. No bunching up. Which is what I was hoping for and it’s a true black.",
+   "zh": "无框淋浴门能直接滑过垫子不起皱，是真正的黑色，正合期望。",
+   "tags": [
+    "薄、不挡门",
+    "和描述一致",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784476800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Bath mat",
+   "en": "Excellent bath mat. Highly recommend it",
+   "zh": "很好的浴室垫，强烈推荐。",
+   "tags": [
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784476800000,
+   "sku": "Green · 1'8\"x2\"u+1'5\"x2'3\"(set)",
+   "vine": false,
+   "verified": true,
+   "title": "satisfecha, feliz.",
+   "en": "bonitos y practicos",
+   "zh": "西班牙语：满意又开心，又漂亮又实用。",
+   "tags": [
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1784390400000,
+   "sku": "Grey · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "okay",
+   "en": "It works.",
+   "zh": "还行，能用。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1784304000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Single great family awful",
+   "en": "Size is odd and too small on their standard size... mat is very very thin... the mat works great if you are a single person and the only one taking a shower but back to back showers if you have a family it is not good at all. The mat does NOT SLIP EVER though! It's just smaller than it should be and it's so thin after the first use it's gross to step on again for almost 12 hours (and I live in 110+ degree temps on the summer)",
+   "zh": "尺寸比标准偏小又太薄，一个人洗澡够用，家里人连续洗澡就脏得踩不下去，干得很慢，但从不打滑。",
+   "tags": [
+    "尺寸比想的小",
+    "太薄、没脚感",
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1784304000000,
+   "sku": "Blue · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Skid proof mat",
+   "en": "This item is useless on tile floors. It slides under your feet.",
+   "zh": "在瓷砖地面上完全没用，踩上去会滑动。",
+   "tags": [
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784304000000,
+   "sku": "Blue · 1'9\" X 3'11\" (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Helps prevent falls from our bathroom congoleum flooring.",
+   "en": "This is an excellent bathroom rug for in front of our bathtub/shower to prevent falls on our congoleum bathroom floor. I measured the width of the tub to purchase one that whoever takes a shower can step out on this rug no matter which end they exit the tub and purchased the rug deep enough to prevent big feet from standing on the congoleum. Absorbs water and prevents slipping. Decent price >>> less expensive than a trip to the hospital from a fall. . Have had this being used daily in our bathroom for about 2 years without any sign of wear.",
+   "zh": "垫子防滑防摔很有效，吸水好，价格划算，每天用两年了没有磨损迹象。",
+   "tags": [
+    "防滑不跑",
+    "吸水快干",
+    "便宜划算",
+    "耐用"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784304000000,
+   "sku": "Cream · 1'8\" X 2' (U-shape)",
+   "vine": false,
+   "verified": true,
+   "title": "If you need a nice looking/low profile, low pile, nice quality rug, this fits the bill!",
+   "en": "Low pile, soft, nice quality, looks good - perfect for the entryway bathroom.",
+   "zh": "低绒软面、质量好又好看，适合玄关浴室。",
+   "tags": [
+    "脚感软舒服",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784304000000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Quality product",
+   "en": "Good product",
+   "zh": "质量不错的好产品。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1784217600000,
+   "sku": "Grey · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Works well",
+   "en": "works well",
+   "zh": "用着不错。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1784217600000,
+   "sku": "Purple · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Good value",
+   "en": "Great rug",
+   "zh": "物有所值，很好的垫子。",
+   "tags": [
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1784131200000,
+   "sku": "Red · 1'5\" X 2'3\" (2 Pack)",
+   "vine": false,
+   "verified": true,
+   "title": "Great for low doorways",
+   "en": "I like these rugs,  it definitely absorbs water but takes forever to dry even when just getting out the shower. Im not sure a long it takes to dry but its been 3 hours already and no difference. I got the burgundy color to match my shower curtain. Comfort is nice, smooth not rough. Our door is very close to the bathroom floor so this was perfect size.",
+   "zh": "酒红色和浴帘很配，吸水但干得很慢，脚感顺滑不硌脚，薄度刚好适合离地很近的门。",
+   "tags": [
+    "好看、配浴室",
+    "不吸水、干得慢",
+    "脚感软舒服",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784131200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Good Quality",
+   "en": "Good quiality! And doesn’t slides.",
+   "zh": "质量好，而且不打滑。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784044800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "A Great Mat!",
+   "en": "This bath mat is wonderful! So much better than my last. It is thin, soft, and absorbent. I hang my mats after use and this hangs so well and dries quickly. A very good value.",
+   "zh": "薄软吸水，挂起来干得快，比上一块好很多，性价比高。",
+   "tags": [
+    "吸水快干",
+    "脚感软舒服",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1784044800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Satisfied",
+   "en": "These mats are great for the bathroom. You  can step out of the shower and not slip on the tile floor as they have a rubber like backing and are not too thick to make you stumble.",
+   "zh": "有橡胶防滑底，出淋浴不会滑倒，厚度合适不绊脚。",
+   "tags": [
+    "防滑不跑",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1783958400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Adhesive stick to the floor",
+   "en": "After 1 and half year this happen .. stick to may tile floor hard to scrip i have to use chemical to take it out..",
+   "zh": "用了一年半后垫子粘死在瓷砖地上，得用化学品才能弄掉。",
+   "tags": [
+    "不好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1783958400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Very nice",
+   "en": "Very nice",
+   "zh": "非常好。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1783872000000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "WTH!",
+   "en": "I tried to return this item because the size was wrong for my space.  Be aware, they charge you $6.99 to return the item!  I have NEVER been charged to return any item on Amazon before, and I buy ALOT! and I am a Prime member....I will not be ordering from this brand again",
+   "zh": "尺寸不合适想退货，却被收了6.99美元退货费，不会再买这个牌子。",
+   "tags": [
+    "退货退款麻烦"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1783785600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Does soak up water quickly",
+   "en": "Thought this would soak up water fast but it indeed does not",
+   "zh": "以为这款垫吸水会很快，结果实际根本不吸水。",
+   "tags": [
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1783785600000,
+   "sku": "Beige · 1'8\" X 2' (U-shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Non slip, good quality on both sides.",
+   "en": "Exactly as described, heavy, washable, good quality, not flimsy.  Have washed in the washing machine several times and then hang outside to dry. I bought 2 so there’s always one in use while other is being laundered.",
+   "zh": "和描述完全一致，厚实可机洗、质量好，洗几次挂外面晾干都没问题，买了两条轮换用。",
+   "tags": [
+    "和描述一致",
+    "好清洗",
+    "耐用",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1783785600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Excelente alfombras de baño",
+   "en": "Excelentes, muy buena calidad y con el espesor justo para no trabar la puerta del baño. Absorben muy bien el agua al salir de la ducha.",
+   "zh": "很好，质量好，厚度刚好不会卡浴室门，淋浴后吸水很好。",
+   "tags": [
+    "薄、不挡门",
+    "吸水快干",
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1783785600000,
+   "sku": "Brown · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "it works great",
+   "en": "has a good grip on floor",
+   "zh": "垫子抓地很好，用起来很棒。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1783699200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Good non-slip mat",
+   "en": "Works well as advertised, we have a very low door in our toilet, and you can still close the door. bottom is a non-slip grip; you can't move it with your foot. you have to pick one end up to slide it into position.  On the downside it is not plush.",
+   "zh": "和广告说的一样好用，马桶门很低也能关上，底部防滑踩不动只能提起来挪；缺点是不够蓬松。",
+   "tags": [
+    "和描述一致",
+    "薄、不挡门",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1783526400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Mat",
+   "en": "Very soft and durable.  The mat doesn’t absorb as well as I thought it would.",
+   "zh": "很软很耐用，但吸水没想象中好。",
+   "tags": [
+    "脚感软舒服",
+    "耐用",
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1783526400000,
+   "sku": "Brown · 1'5\" X 4'11\" (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Although not pretty impressive in functionality",
+   "en": "I am not using this conventionally as a bathroom runner.  I am using this as a non slip surface for my elderly father on a hardwood floor.  His bare feet slip in the process of sitting on, getting in and getting out of bed.  I needed something that would not slide out from under him and would offer the proper grip for both his feet as well as the floor and NOT be yet another trip hazard.  This rug was unimpressive out of the box.  it is narrow, it is not \"pretty\"  however it is thankfully sturdily gripping the floor, lays flat and thin.  His feet are secure on the rug as well.  Overall I am gratefully impressed with the functionality of the rug.  I do wish it had come on the day Amazon had originally said it would which prompted me to order it.  But we had to wait two days as the delivery date was updated upon ordering (I guess I did not have the adequate amount for overnight delivery despite my Amazon addiction).  I will most likely end up buying a second so we can rotate it needed or even just as back up.  It was inexpensive enough that having a second for complete peace of mind is a win.",
+   "zh": "给年迈父亲垫在木地板床边防滑用，垫子窄不好看但抓地牢、平而薄，很实用；送货比原定晚两天，价格便宜准备再买一条备用。",
+   "tags": [
+    "防滑不跑",
+    "便宜划算",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1783526400000,
+   "sku": "Brown · 1'5\" X 2'3\" (2 Pack)",
+   "vine": false,
+   "verified": true,
+   "title": "Looks nice",
+   "en": "It matches my bathroom perfectly. And it looks like good quality. And Great price too.",
+   "zh": "完美搭配浴室，看着质量好，价格也很划算。",
+   "tags": [
+    "好看、配浴室",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1783353600000,
+   "sku": "Grey · 2' X 5' (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Rugs do exactly what they are meant to do.  NON SKID!",
+   "en": "These rugs are not so beautiful, but they are terrific as a non skid element in our Master Bath. Function well as our room is over 11' long over a hard stone surface. No awards for beauty, but now we can be confident in walking.  Dry very fast also",
+   "zh": "垫子不算好看，但在主浴室硬石地板上防滑效果很好，走路放心，干得也快。",
+   "tags": [
+    "防滑不跑",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1783353600000,
+   "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Works better than expected.",
+   "en": "It does what a bathmat is supposed to do just better. It is thin enough to fit under door and not block its swing. Lightweight. Stays in place. It is worth the price. I plan to buy another for my other bathroom.",
+   "zh": "比预期好用，够薄不挡门摆动，轻且不移位，值这个价，准备再买一条。",
+   "tags": [
+    "薄、不挡门",
+    "防滑不跑",
+    "便宜划算",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1783353600000,
+   "sku": "Dark Grey · 1'5\" X 2'3\" (2 Pack)",
+   "vine": false,
+   "verified": true,
+   "title": "Minimalist, non-slide rug.",
+   "en": "Functional. Safe, does not slide on ceramic floor at shower door.",
+   "zh": "实用安全，在淋浴房门口的瓷砖地上一动不动。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1783267200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Great",
+   "en": "Great",
+   "zh": "很好。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1783180800000,
+   "sku": "Beige · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": true,
+   "title": "A lot of special washing instructions for something you put on the floor.",
+   "en": "The rug feels nice and very low pile, but absorbs well.  I gave it 3 stars because the washing instructions are a little ridiculous.  They say wash alone and use laundry net bag and use mild mood.  I think mild mood means delicate cycle.  It’s not fine lingerie, so odd washing instructions.  I will not follow the instructions and if it doesn’t hold up well I will add to my review.  I will wash with other bathroom rugs.",
+   "zh": "垫子脚感好、低绒但吸水好；扣星是因为洗护说明太繁琐，要求单独洗、用洗衣袋、轻柔模式，我打算和其他浴室垫一起洗。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干",
+    "不好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1783008000000,
+   "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Stays wet",
+   "en": "Bought to use when getting in and out of shower. Received yesterday, used for the first time yesterday evening, and it's still wet almost 24hrs later. The mat is super thin would not expect it to hold water like this. Went to try for a refund and there was a message that since it's used I could have fee deducted from refund. Just save your money and try something else if you're planning to use it near water.",
+   "zh": "洗完澡用完垫子近24小时还是湿的，垫子超薄还存水；想退款却提示已使用会被扣费，建议别买。",
+   "tags": [
+    "不吸水、干得慢",
+    "太薄、没脚感",
+    "退货退款麻烦"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1783008000000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "exactly as sdvertided",
+   "en": "it’s perfect and solves the problem of a slippery floor outside the shower… does not move; very happy i bought it while visiting someone’s house.",
+   "zh": "和广告描述一致，完美解决了淋浴外地板打滑问题，完全不移位，很满意。",
+   "tags": [
+    "和描述一致",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1782921600000,
+   "sku": "Blue · 1'8\" X 2' (U-shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Great rug",
+   "en": "This rug is great.  Thin enough to let the door and robot vacuum move over it, no curl on the edges after washing it, and stays in place.  This is the best one for me from the ones I've tried.",
+   "zh": "垫子够薄，门和扫地机器人都能通过，洗后边缘不卷、不移位，是试过几款里最好的。",
+   "tags": [
+    "薄、不挡门",
+    "洗了不变形",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1782835200000,
+   "sku": "Green · 2' X 5' (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Permanent ugly wrinkles",
+   "en": "This rug came folded up and has bad wrinkles. I tried heating it, washing it, rolling it, hanging it in the sun- wrinkles won't come out. If it were a cheap rug I could understand, but for the price charged it is completely unacceptable.  Really bad value!!",
+   "zh": "垫子折叠发货折痕严重，加热、水洗、晾晒都压不平，这个价位完全不能接受，性价比差。",
+   "tags": [
+    "折痕压不平",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1782835200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "great product",
+   "en": "great",
+   "zh": "很棒的产品。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1782748800000,
+   "sku": "Cream · 1'8\" X 2'8\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Do not buy this rug!  The creases are permanent!",
+   "en": "Do not buy this rug!  I tried for over 30 days to get rid of the creases. I followed the instructions - washing it and letting it dry, setting it down for over 2 weeks, putting it in the sun to warm up the rubber backing and then putting it down. Nothing worked. See the photo. I passed the 30 day return window, so I am using it in front of the work bench in the garage to cushion the concrete floor a bit.",
+   "zh": "折痕是永久的，按说明洗、平放两周、晒太阳都弄不掉，超30天退货期只能拿去车库垫地。",
+   "tags": [
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1782748800000,
+   "sku": "Grey · 2' X 6' (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "More than 4 Stars",
+   "en": "I have a longer and narrow bathroom (think shotgun kitchen or house) and I needed a considerably long mat that was absorptive and spanned from the door past the toilet to the tub with enough clearance that would still allow you to close the bathroom door fully without interference.  The price was a little more than I wanted to pay but the dimension and color were exactly what I was looking for.  My only complaint is that the plastic/rubber nonslip backing has a certain smell that has yet to go away completely (but I did not/have not [machine] washed yet).",
+   "zh": "窄长浴室需要长垫，尺寸颜色正是想要的，价格略贵；唯一不满是橡胶防滑底有味道还没散掉。",
+   "tags": [
+    "尺寸合适",
+    "偏贵、不值",
+    "有异味"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1782662400000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Bath mat",
+   "en": "Small and thin",
+   "zh": "买家觉得垫子偏小且偏薄。",
+   "tags": [
+    "尺寸比想的小",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1782662400000,
+   "sku": "Cream · 1'5\" X 2'11\" (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Staying Power",
+   "en": "Really like, fits where it needs to, an the color is good. One issue is that the water marks from feet and drops stay on the color after drying, so it looks dirty after one use. Not a fan, but it doesn't move and isn't thick enough to trip over and I feel safer getting out of the bathtub.",
+   "zh": "喜欢尺寸和颜色，不移位、够薄防绊倒，但水渍干了会留在上面看着脏。",
+   "tags": [
+    "尺寸合适",
+    "好看、配浴室",
+    "防滑不跑",
+    "容易脏、粘毛"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1782576000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Quality thin bath mat.",
+   "en": "Extremely low profile mat that a majority of doors will go over with ease.",
+   "zh": "超薄的地垫，大部分门都能轻松压过去关上。",
+   "tags": [
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1782576000000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Surprisingly Great Quality",
+   "en": "These are way better quality than I expected for such a cheap price. No regrets.",
+   "zh": "价格便宜但质量比预期好很多，买了不后悔。",
+   "tags": [
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1782489600000,
+   "sku": "Blue · 1'8\" X 2'8\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Avoid the 1.8' x 2.8' mat - comes folded, creased, can't get it to lay flat",
+   "en": "The larger size bath mat (1.8' x 2.8') is packaged folded, and the resulting creases are impossible to get out. I tried every trick out there on the internet, none of them worked (heavy weights, reverse rolling, low heat + moisture, etc.). The rug is a trip hazard, and the creases also defeat the purpose of a thin mat to avoid it getting caught by the door. The creases stick up enough that the rug does get caught. I had previously gotten the smaller size mat (1.5'x 2.3'), and that one comes rolled - no problems there, the mat is just fine and works as intended. I  kept the smaller size mat, but returned the larger one.  Update: I got a different thin mat from a different company, same size, also arrived folded - and the creases came out very quickly, without any extra effort on my part. So unless you like unattractive creases and trip hazards, stay away from the 1.8' x 2.8' version of this mat. There are other options out there!",
+   "zh": "大尺寸的折叠发货折痕怎么都压不平，还会绊倒卡门，小尺寸卷着发货没问题留下了。",
+   "tags": [
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1782489600000,
+   "sku": "Black · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Well made.",
+   "en": "Well made with a good fit,",
+   "zh": "做工不错，尺寸合适。",
+   "tags": [
+    "和描述一致",
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1782489600000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Bath mat",
+   "en": "Very nice mat, keeps me from slipping",
+   "zh": "很好的垫子，踩上去不会打滑。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1782403200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Wetness",
+   "en": "They say they dry quick but the ones I have are the worse thing I've bought. From the time you step on this mat it becomes wet and stayswet most the day. Later I wore socks and walked on the mat and socks got socked.I bought because of all the good reviews .I can't send them back because thinking they were so good I didnt keep the boxes. So beware. Even if there are so many good reviews. I JUST DONT KNOW WHY.  SO BE!! AWARE",
+   "zh": "宣称快干但踩湿后整天都湿，穿袜子踩过去袜子全湿，没法退因为没留包装盒。",
+   "tags": [
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1782403200000,
+   "sku": "Grey · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Rug manufacturer says it should not be machine dried, contrary to the product info on this site.",
+   "en": "While the product information says that the rug can be machine washed and machine dried, the care information attached to the rug on arrival clearly says that is should not be machine dried.",
+   "zh": "网页说可以机洗烘干，但随附洗标说不能机烘，信息矛盾。",
+   "tags": [
+    "不好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1782403200000,
+   "sku": "Brown · 1'8\" X 2' (U-shape)",
+   "vine": false,
+   "verified": true,
+   "title": "Perfect",
+   "en": "Exactly what I wanted. Fits perfectly in front of the bathroom throne. Perfect.",
+   "zh": "正是想要的，尺寸正好铺在马桶前，很完美。",
+   "tags": [
+    "和描述一致",
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1782316800000,
+   "sku": "",
+   "vine": false,
+   "verified": true,
+   "title": "Smell is so awful. Nothing but a thin piece of rubber.",
+   "en": "If I could give this a 0 I would. These smell so terrible they are unusable..  they are ugly but the main problem is the smell",
+   "zh": "味道太难闻没法用，就是一片薄橡胶，还很难看。",
+   "tags": [
+    "有异味",
+    "太薄、没脚感",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1782230400000,
+   "sku": "Green · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Nice rug wrong color",
+   "en": "Really like the rug.  The only problem was they sent the wrong color.  Ordered green got white.",
+   "zh": "很喜欢这垫子，但发错颜色，订了绿色收到白色。",
+   "tags": [
+    "颜色不对"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1782144000000,
+   "sku": "Black · 1'5\" X 2'3\" (2 Pack)",
+   "vine": false,
+   "verified": true,
+   "title": "As described",
+   "en": "The smell of burned rubber is horrible, but after washing them they smell fine. They washed well in the wash, not thick at all where it knocks the washer off line. Seems the rubber grip holds them in place. They are thin, but soft.",
+   "zh": "刚到有烧橡胶味很难闻，洗过就没味了，洗得不错、薄但软、防滑不移位。",
+   "tags": [
+    "有异味",
+    "好清洗",
+    "薄、不挡门",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1782144000000,
+   "sku": "Green · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "I like the small green rug but...",
+   "en": "I got the small size which arrived rolled in a box. I'd like to buy a larger matching rug, but so many reviews about permanent  creases due to being packed folded. Too bad since Id like a larger rug but don't want a crease.",
+   "zh": "小尺寸卷着发货很好，想买大尺寸但看到很多折痕压不平的评论不敢买。",
+   "tags": [
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1782144000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "La calidad de material muy buena",
+   "en": "Buen material",
+   "zh": "材质质量很好。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1782057600000,
+   "sku": "Beige · 1'8\" X 2'8\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Rug Ripples",
+   "en": "Despite being washed …… air dried……and reversed rolled for hours and multiple times….this rug continues to have creases and does not lie flat. Instructions on attached tag do not recommend dryer. Do not purchase",
+   "zh": "洗过、晾干、反向卷了很多次折痕还是去不掉、铺不平，洗标也不让烘干。",
+   "tags": [
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1781884800000,
+   "sku": "Cream · 1'8\" X 2'8\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Nothing like the photos and terrible quality",
+   "en": "Absolutely terrible. Looks nothing like the photo. Comes folded with large creases that stick up and do not smooth out, so it catches when my bathroom door opens or closes over it. Useless",
+   "zh": "和图片完全不一样，折叠发货折痕翘起压不平，开关门会卡住，没法用。",
+   "tags": [
+    "和视频或图片不一样",
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1781798400000,
+   "sku": "Purple · 1'9\" X 3'11\" (Runner)",
+   "vine": false,
+   "verified": true,
+   "title": "Great buy",
+   "en": "Beautiful color and length was perfect for getting out of the shower",
+   "zh": "颜色好看，长度正好适合淋浴出来踩。",
+   "tags": [
+    "好看、配浴室",
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1781712000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Sloppy dog protection",
+   "en": "Bought this so my sloppy dogs’ spilled water won’t mess up my new floor.  I’m not sure I would like it as a bathroom rug but it is perfect for my purpose.",
+   "zh": "买来接狗狗溅出的水保护新地板，用得很合适。",
+   "tags": [
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1781625600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": true,
+   "title": "Don’t waste your money!.",
+   "en": "Sucks!. it doesn’t absorb water when getting out the shower. Do not waste your money unless you want to dry off in the shower.",
+   "zh": "根本不吸水，出淋浴踩上去水都不干，劝大家别买浪费钱。",
+   "tags": [
+    "不吸水、干得慢",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795104000000,
+   "sku": "Black · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": false,
+   "title": "Bath mat",
+   "en": "Bath mat is a quality product",
+   "zh": "说这是一条质量不错的地垫。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795017600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "the mat does slip very, very easily",
+   "en": "Outright lie, the mat does slip the mat does slip very, very easily, making it very dangerous so when I advertise his nonslip be very careful because they are lying",
+   "zh": "买家骂商家虚假宣传，说垫子非常容易打滑，很危险，宣称防滑是骗人的。",
+   "tags": [
+    "会滑、垫子会跑",
+    "和视频或图片不一样"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795017600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "These mats are perfect for elderly",
+   "en": "We have had these for months now with only good to say about them.These mats are perfect for elderly because they are almost impossible to trip on.We have one as a bathmat, and one when we walk in our back door.They sweep off easily, and washing one in the laundry, and air drying it was easy.I recommend if you have any fears of tripping on throw rugs.....this is the best",
+   "zh": "用了几个月都很好，特别适合老人因为几乎不会绊倒；扫掉脏东西容易，机洗晾干也方便，推荐怕被普通地毯绊倒的人买。",
+   "tags": [
+    "好清洗",
+    "耐用",
+    "薄、不挡门",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794931200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Strong rubber smell",
+   "en": "I dont like the strong smell of the rubber even how many times a wash it.",
+   "zh": "不喜欢强烈的橡胶味，洗了很多次味道还在。",
+   "tags": [
+    "有异味"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1794931200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "It's OK for the price",
+   "en": "Much smaller than the picture would have you believe. Not very absorbent, but it is very thin and does not slide around.",
+   "zh": "比图片显示的小很多，吸水不太好，但很薄而且不打滑。",
+   "tags": [
+    "尺寸比想的小",
+    "不吸水、干得慢",
+    "薄、不挡门",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794844800000,
+   "sku": "Grey · 2' X 5' (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "Junky, low quality, permanently creased",
+   "en": "Junky, low quality, permanently creased,even after washing.definitely not safe for theelderly",
+   "zh": "吐槽质量差又廉价，洗过折痕还是压不平，对老人来说很不安全。",
+   "tags": [
+    "看着廉价、做工差",
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794844800000,
+   "sku": "Cream · 1'8\" X 2'8\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Decent bath mat",
+   "en": "I was going to return this, but decided to keep it.  Nice on my feet.",
+   "zh": "本来想退货但决定留下，踩在脚下很舒服。",
+   "tags": [
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794758400000,
+   "sku": "Blue · 3' X 5' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Quality and absorbent.",
+   "en": "Drinks up water. Good quality heavy",
+   "zh": "吸水力强，质量好而且厚实。",
+   "tags": [
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794672000000,
+   "sku": "Grey · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "DO NOT PURCHASE",
+   "en": "I purchased 3 smaller mats and this larger one.  The smaller mats came rolled and they are great.  This larger one came folded and after over a week I can't remove the creases.  I have put the mat out in the sun exposing both sides and that does not work.  Washed it per instructions.  Still the same.  Very disapointed with this one.",
+   "zh": "买了三片小垫是卷着发的很好，这片大的折叠发货，晒太阳、按说明洗过折痕都压不平，非常失望。",
+   "tags": [
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794585600000,
+   "sku": "Brown · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": false,
+   "title": "Great rugs, awful customer service",
+   "en": "The style of this rug didn’t fit my toilet, I returned the u-shaped rug and just ordered another straight rug that worked out for my needs. I like the rugs because they lay low, the brown color is rich and they take a good beating. I ended up purchasing the same set in the color gray.My problem with Amazon is they’re too big and can make mistakes, but it’s up to the customer to figure it out. I returned the u-shaped brown rug because it didn’t fit my toilet. After 2 months, Amazon claims they never received the rug and that another item was returned in its place, that’s a lie! I sent pictures of the 2 rugs I have in my bathroom (small & large straight rugs). I’ve asked for pictures of the item, they claimed was returned, nothing was shown to me. So now, they’ve charged my credit card again, and yes, I’m disputing the charge! I shop frequently and have used their return options when things don’t work out. Unfortunately, they have too many multiple locations to return items, some offer receipts for the items returned, some don’t. Customers beware, take pictures of everything, including the name and person handling the return. There’s definitely some shady things going on, again Amazon is too big to care and the people working the returns are noticing as well. What’s to prevent someone from helping themselves to return items when no receipt is given?  By the time Amazon realizes the mistake, in my case over 2 months ago, the item is long gone, especially smaller ticket items! So, to make things clear, the rugs get 5 stars, Amazon’s customer service and how they’ve treated a long time customer gets a big fat ZERO!!",
+   "zh": "垫子本身不错：很薄贴合地面、棕色好看、耐造，还回购了灰色；但U型款不合马桶退回去，两个月后亚马逊称没收到退货又扣了信用卡，正在争议这笔扣款。",
+   "tags": [
+    "薄、不挡门",
+    "好看、配浴室",
+    "耐用",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794585600000,
+   "sku": "Blue · 1'5\" X 2'3\" (2 Pack)",
+   "vine": false,
+   "verified": false,
+   "title": "Great mats!!",
+   "en": "These are really great! Absorbent, slip-proof due to the nice thick rubber backing. Yet they’re quite slim, so they don’t obstruct the door from opening fully. They’re soft, and look great! I hadn’t wash them and put them outside to dry, in prefer to protect the rubber backing. Durable material, as well. Great value’",
+   "zh": "吸水、防滑（厚橡胶底）、够薄不挡门、软、好看又耐用，性价比高。",
+   "tags": [
+    "吸水快干",
+    "防滑不跑",
+    "薄、不挡门",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794326400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Poor quality",
+   "en": "After using this floor mat for a few days, it developed an unpleasant odor. I tried washing it, but the smell persisted; furthermore, its anti-slip performance is not very good.",
+   "zh": "用了几天就有难闻的异味，洗了味道还在，防滑效果也不好。",
+   "tags": [
+    "有异味",
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794326400000,
+   "sku": "Blue · 1'5\" X 2'11\" (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "Thin and flat, but they stay put and clean easy",
+   "en": "Thin and flat, but they stay put and clean easyThese are thin and flat, not soft and plush, so if you want a fluffy mat these are not it. But they have a real rubber backing that stays put, and they are easy to sweep clean, which matters in my bathroom with a cat and litter boxes. The blue matched my shower curtain perfect. They do what I bought them for.",
+   "zh": "薄而平不软不蓬松，但橡胶底牢牢不动、容易清扫，养猫家庭很实用，蓝色正好配浴室帘，符合购买目的。",
+   "tags": [
+    "防滑不跑",
+    "好清洗",
+    "薄、不挡门",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1794240000000,
+   "sku": "Blue · 1'8\"x2\"u+1'5\"x2'3\"(set)",
+   "vine": false,
+   "verified": false,
+   "title": "They absorb water well but take a while to dry",
+   "en": "I bought these because the more plush one we had wouldn't fit under the door. These are what they say they are which is ultra thin. They absorb water well but take a while to dry. They are also on the smaller side which isn't great when half of it is already wet. They do fit under the door but I probably would not purchase them again.",
+   "zh": "因为厚垫塞不进门下才买的，确实超薄能塞进门下，吸水好但干得慢，尺寸偏小不太够用，可能不会再买。",
+   "tags": [
+    "和描述一致",
+    "薄、不挡门",
+    "不吸水、干得慢",
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794153600000,
+   "sku": "Beige · 1'8\" X 2'8\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Almost impossible to get shipping folds out of mat.",
+   "en": "We have had this mat down on the bathroom floor for over a month and the shipping folds are still  visible with the center one still sticking up off the floor, both ends. We tried removing the folds as per the manufacturer’s instructions, but yes, they are still there. Not happy about this. It’s past return date now. Wish they would have rolled it and put it into a box rather then folding it and putting into a clear plastic tight bag. We recommend using another brand, would not recommend at all.",
+   "zh": "铺了一个多月运输折痕还在，中间那条还翘起来，按厂家说明处理也没用，已过退货期，建议买别的牌子。",
+   "tags": [
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1794153600000,
+   "sku": "Grey · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": false,
+   "title": "Bosap Toilet Rugs U Shaped Bathroom Rug,Machine Washable Non Slip Quick Dry Super Absorbent",
+   "en": "Really good sturdy toilet mat, the only thing I  had to trim it to work around my more oval toilet that is a newer style toilet, not a 50's style toilet!",
+   "zh": "马桶垫结实好用，只是因为马桶是较新款的椭圆造型，得自己修剪一下才能贴合。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1794067200000,
+   "sku": "Blue · 2' X 5' (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "Flat but creased",
+   "en": "Does what I needed it to - it's flat enough that the bathroom door can swing over it.  One minor annoyance though, it's been on my floor for over 2 weeks now but I can still see the creases from when it was folded up during shipping. Would a low iron be safe to flatten it out?",
+   "zh": "够薄，浴室门能在上面正常开合；小烦恼是铺了两周多运输折叠的折痕还看得到，问能否用低温熨斗压平。",
+   "tags": [
+    "薄、不挡门",
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794067200000,
+   "sku": "Purple · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "These are excellent rugs. I bought 4 in the purple. I like the heavy rubber",
+   "en": "These are excellent rugs. I bought 4 in the purple. I like the heavy rubber which is good waterproof plus the thin pile so it does not hold the water and make the mat heavy. I like that the top does not show foot marks or heavy water stains always looks good. Fast dry and good quality. I will definitely buy more. Love the purple!",
+   "zh": "买了四条紫色的，厚橡胶防水、薄绒不积水、不留脚印水渍、干得快质量好，还会再买，紫色很爱。",
+   "tags": [
+    "吸水快干",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1793721600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "INEXPENSIVE",
+   "en": "I bought this because it was a good deal. Didn't have a particular place for it but turned out to be just right for a problem area I had.",
+   "zh": "因为划算才买的，本来没想好放哪，结果正好解决了家里一个地方的问题。",
+   "tags": [
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793721600000,
+   "sku": "Green · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Perfect for what I needed in my bathroom",
+   "en": "Perfect for what I needed in my bathroom and can open the bathroom door. Also found the right color and size( so many were offered)",
+   "zh": "正好满足浴室需要，门也能打开，颜色和尺寸都挑对了。",
+   "tags": [
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1793635200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Leaves marks & stays wet",
+   "en": "Great for thiness under a door swing.  But it leaves washable black marks on the white vinyl floor.  And sometimes it stays damp and off gases a bit of a musty odor.",
+   "zh": "薄度适合门下，但在白色乙烯基地板上留下黑色痕迹，还常常保持潮湿、有霉味。",
+   "tags": [
+    "薄、不挡门",
+    "容易脏、粘毛",
+    "发霉发黑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793635200000,
+   "sku": "Beige · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": false,
+   "title": "Not a tripping hazard",
+   "en": "These rugs are non slip and non trip.  Perfect for my loved one whose mobility is compromised due to age and dementia.",
+   "zh": "防滑不绊脚，非常适合行动不便的老年痴呆家人使用。",
+   "tags": [
+    "防滑不跑",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793635200000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Pretty and useful shower rug",
+   "en": "Great thin shower rug that sticks to floor to reduce a slipping hazard.",
+   "zh": "很薄的淋浴垫，贴在地面上能减少滑倒风险。",
+   "tags": [
+    "薄、不挡门",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793635200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "very absobent",
+   "en": "nice ok",
+   "zh": "很吸水，不错。",
+   "tags": [
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793548800000,
+   "sku": "Green · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Color is gorgeous but quality, ah",
+   "en": "Color is beautiful but the rubber backing is stretched out from package and it leaves waffling.",
+   "zh": "颜色好看，但橡胶背衬被包装压得变形，留下波浪纹。",
+   "tags": [
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793462400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "I like the anti slip backing and the low profile",
+   "en": "I like the anti slip backing and the low profile",
+   "zh": "喜欢防滑底和超薄设计。",
+   "tags": [
+    "防滑不跑",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793376000000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Great item",
+   "en": "Grip",
+   "zh": "抓地力好。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793289600000,
+   "sku": "Red · 1'5\" X 2'3\" (2 Pack)",
+   "vine": false,
+   "verified": false,
+   "title": "Take care",
+   "en": "Lost colour quickly",
+   "zh": "用着用着颜色很快就掉了。",
+   "tags": [
+    "颜色不对"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793203200000,
+   "sku": "Beige · 1'8\" X 2'8\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Crap",
+   "en": "Crap",
+   "zh": "垃圾。",
+   "tags": [
+    "总体不满"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793203200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Nonslip bath mat",
+   "en": "I liked the bath mat because it is light and I don’t slip when I am getting out of the bath tub. I would recommend this for anyone who is worried about slipping in the shower.Gary",
+   "zh": "垫子轻便，出浴缸时不会打滑，推荐给怕在淋浴时滑倒的人。",
+   "tags": [
+    "防滑不跑",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793203200000,
+   "sku": "Blue · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Great",
+   "en": "Great",
+   "zh": "很好。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793116800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Heavy chemical smell in it.",
+   "en": "I can't get the smell out of it. It's been airing on the back deck since it came/ rained on a couple of times, I can still smell it 6 feet away. I won't be able to use it.",
+   "zh": "化学气味很重，在后院晾了好几天、淋过雨，六英尺外还能闻到，根本没法用。",
+   "tags": [
+    "有异味"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793116800000,
+   "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Rug is easy to keep clean",
+   "en": "I use this at my entrance door to put our  shoes on. You can just shake the Grass & dirt off & grass doesn' t stick to rug",
+   "zh": "放门口穿鞋用，抖一抖草和土就掉了，草不会粘在垫子上。",
+   "tags": [
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793116800000,
+   "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Non-slip mat",
+   "en": "Stays down! Thin! Does not slip! Easily rolled up between uses!",
+   "zh": "贴得住、很薄、不打滑，不用时还能轻松卷起来。",
+   "tags": [
+    "防滑不跑",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793116800000,
+   "sku": "Beige · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": false,
+   "title": "solve a plug problem",
+   "en": "perfect for hard to plug places, very clever",
+   "zh": "对难插插头的地方很完美，很巧妙。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793030400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "0 absorbency",
+   "en": "0 absorbency. Water leaked through the mat on first use. Very very disappointed",
+   "zh": "完全不吸水，第一次用水就直接渗过去了，非常失望。",
+   "tags": [
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793030400000,
+   "sku": "Grey · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": false,
+   "title": "Great rug",
+   "en": "Great low profile.",
+   "zh": "超薄设计很好。",
+   "tags": [
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1792944000000,
+   "sku": "Dark Grey · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "works well",
+   "en": "works well",
+   "zh": "用起来不错。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1792771200000,
+   "sku": "Dark Grey · 1'5\" X 2'3\" (2 Pack)",
+   "vine": false,
+   "verified": false,
+   "title": "Poor quality",
+   "en": "I bought this bathroom mat thinking it would have a good grip, but unfortunately, it was a complete waste of money. I’ve only used it for a few days, and it already slides around on my bathroom tile floor instead of staying in place. This is disappointing and potentially dangerous because someone could slip and fail.I wish I could get my money back. I do not recommend this product to anyone.Please save your money and look for a better quality bathroom mat that actually stays in place!",
+   "zh": "以为防滑，结果几天内在浴室瓷砖上到处滑动，很危险，浪费钱，想退款。",
+   "tags": [
+    "会滑、垫子会跑",
+    "偏贵、不值",
+    "退货退款麻烦"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1792771200000,
+   "sku": "Blue · 1'5\" X 2'3\" (2 Pack)",
+   "vine": false,
+   "verified": false,
+   "title": "Small Mats.",
+   "en": "It’s my fault I didn’t order larger mat. But, they are well made and wash very well.",
+   "zh": "自己没买大尺寸是自己的错，但做工好、洗得也很干净。",
+   "tags": [
+    "尺寸比想的小",
+    "好清洗",
+    "耐用"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1792771200000,
+   "sku": "Black · 1'5\" X 2'3\" (2 Pack)",
+   "vine": false,
+   "verified": false,
+   "title": "Non tripping hazard",
+   "en": "Thin and a non tripping hazard for elderly people.",
+   "zh": "很薄，老人踩上去不会被绊倒，评价很满意。",
+   "tags": [
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1792598400000,
+   "sku": "Blue · 1'5\" X 2'11\" (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "Non slip backing wore off",
+   "en": "I need to order another one for my client because the non slip has worn off in 2 months unfortunately but it’s been great so I’m just trying again",
+   "zh": "给客户买的，用了两个月防滑层就磨掉了，但之前很好用，所以再买一块。",
+   "tags": [
+    "会滑、垫子会跑",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1792512000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Ultra-thin mat avoids tripping",
+   "en": "Needed this ultra-thin bath mat so an elderly family member would not trip over it. I have 2 different ones, both similar to each other, so I can wash one and use the other.",
+   "zh": "买这块超薄垫是为了防止家里老人被绊倒，买了两块轮流换洗，很满意。",
+   "tags": [
+    "薄、不挡门",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1792512000000,
+   "sku": "Pink · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Correct size and Good Quality",
+   "en": "Nice quality bath mat",
+   "zh": "尺寸和描述一致，质量不错。",
+   "tags": [
+    "和描述一致",
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1792512000000,
+   "sku": "Grey · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "ok",
+   "en": "ok",
+   "zh": "评价「还行」。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1792425600000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Basic shower exit mat",
+   "en": "defintely for small bathroom. a bit minimal but adequate. Perfect for a small existence .",
+   "zh": "适合小浴室用，有点简陋但够用。",
+   "tags": [
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1792252800000,
+   "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Nice color and feel",
+   "en": "So good",
+   "zh": "颜色好看、手感好，很满意。",
+   "tags": [
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1792166400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Not worth the money. DO MOVE ON FLOOR",
+   "en": "Product is not suppose to move on floor. But it does, Do not recommend very disappointed. Waste of money.",
+   "zh": "垫子在地上会滑动，和描述不符，不值这个价，不推荐。",
+   "tags": [
+    "会滑、垫子会跑",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1792166400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Falsehood",
+   "en": "Extremely disappointed. Object appeared larger. Additionally, not worth the cost",
+   "zh": "实物比图片上显得大，而且不值这个价，非常失望。",
+   "tags": [
+    "和视频或图片不一样",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1792166400000,
+   "sku": "Green · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Method of shipping spoils the product.",
+   "en": "I bought two of these and really love the low pile vs most other bath mats. The smaller one was shipped rolled up and laid flat immediately. The larger one arrived folded and although I have now washed it twice it still has folds in it and won't lie flat.",
+   "zh": "买了两块，喜欢低绒面；大的那块发货时被折叠，洗了两次折痕还是压不平。",
+   "tags": [
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1792080000000,
+   "sku": "Beige · 1'5\" X 4'11\" (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "Disappointed",
+   "en": "Super small size. Disappointed",
+   "zh": "尺寸比想的小太多，很失望。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1791993600000,
+   "sku": "Grey · 1'8\" X 2'8\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Easy to clean very comfottable",
+   "en": "Very nice mats absorb water well fell much thicker than they look",
+   "zh": "好清洗，踩着舒服，吸水好，而且比看起来厚实。",
+   "tags": [
+    "好清洗",
+    "脚感软舒服",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1791993600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Very good",
+   "en": "Exactly what I ordered nonslip.",
+   "zh": "和订的一样，防滑，很好。",
+   "tags": [
+    "和描述一致",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1791907200000,
+   "sku": "Dark Grey · 3' X 4' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "I needed the rug so I could not send back - will keep and warn others",
+   "en": "seam along edge not sewn -",
+   "zh": "因为急用地垫没法退货，边缘缝线没缝好，留着并提醒其他人。",
+   "tags": [
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1791907200000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Buena calidad",
+   "en": "Me encanta no se humedece el piso y puedes lavar y secar en tu laundry.",
+   "zh": "很喜欢，地板不会湿，可以放进洗衣机洗和烘干。",
+   "tags": [
+    "吸水快干",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1791907200000,
+   "sku": "Blue · 1'5\" X 4'11\" (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "very good for getting out of the shower,less trip hazard!",
+   "en": "very nice, nonslip, very thin so you dont trip on it, color is great.",
+   "zh": "很好，防滑、很薄不会被绊倒，颜色也好看。",
+   "tags": [
+    "防滑不跑",
+    "薄、不挡门",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1791907200000,
+   "sku": "Beige · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": false,
+   "title": "Quality",
+   "en": "great",
+   "zh": "质量很好。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1791734400000,
+   "sku": "Grey · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "I’m not able to photograph an oder!",
+   "en": "This bath rug has a strong rubber oder",
+   "zh": "这块地垫有很浓的橡胶味。",
+   "tags": [
+    "有异味"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1791475200000,
+   "sku": "Black · 2' X 5' (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "Trip Hazard, fold lines won’t leave",
+   "en": "This is the most beautiful and perfect rug for where I wanted to place it. It’s thin and heavyweight but they deliver it folded. It has creases from being folded and I have done everything it has said to get the creases out and they will NOT come out. So now, 7 days later I am still unable to use it because there are still so many fold lines. Yes I have tried weights and heat and water and rolling and walking on it and everything else -completely useless because it is a trip hazard.",
+   "zh": "垫子本身很适合，但发货时折叠导致折痕怎么都压不平，放了一周都没法用，还有绊倒风险。",
+   "tags": [
+    "折痕压不平",
+    "物流慢、包装破"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1791475200000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Absorbative and perfect fit under the door",
+   "en": "Bought it for my dorm apartment which has the shower right next to the door, so I needed a mat thin enough to not impede the door and this mat worked perfectly. To my surprise, despite how thin it is, it's really absorbitant too! I like the feel under my feet, and it seems like it will hold up well. And the color help it to not look dirty all the time and don't leach.",
+   "zh": "宿舍淋浴挨着门，需要够薄的垫不挡门，这块完美，意外地吸水好，脚感舒服，颜色不显脏，看起来耐用。",
+   "tags": [
+    "薄、不挡门",
+    "吸水快干",
+    "脚感软舒服",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1791216000000,
+   "sku": "Grey · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": false,
+   "title": "It's not shaped correctly to hug my commode.",
+   "en": "Overall nice quality and washable. Color is great. Not soft but that wasn't the point anyway. Didn't fit my commode correctly.",
+   "zh": "放在马桶周围用，质量不错可清洗颜色好看，但形状不对没法贴合马桶。",
+   "tags": [
+    "和描述一致",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1791216000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Perfect description `",
+   "en": "Love this rug; I placed at the door.  It is low pile and perfect for removing dirt from shoes. It stays put - bought the med gray color which blends with the marble floor.  Will be so easy to launder",
+   "zh": "放在门口除尘效果很好且不移位，中灰色配大理石地板，低绒好清洗。",
+   "tags": [
+    "防滑不跑",
+    "好清洗",
+    "好看、配浴室",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1791216000000,
+   "sku": "Beige · 3' X 4' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Good Quality and Foot Comfy",
+   "en": "I liked the first one so much. I bought a second.I got these to put under my cat litter boxes to catch the litter.  They're actually pretty high quality fabric, but because they don't have any really nap to speak of, I can actually take a little dust pan and brush the carpet and get the litter off when I want to do a quick daily clean (as opposed to having to lift the whole box and the carpet and shake it out, which I do more weekly).They're pretty high-quality fabric and also, they've got a nice spongy core that feels good under the feet. But it's thin, as advertised.",
+   "zh": "买了第二个放在猫砂盆下接猫砂，面料好没有绒毛便于日常刷扫清理，海绵芯脚感舒服，虽薄但和宣传一致。",
+   "tags": [
+    "回购、推荐",
+    "和描述一致",
+    "好清洗",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1791129600000,
+   "sku": "Green · 2' X 5' (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "mat not flat",
+   "en": "still not happy that it cones folded like a square instead of rolled like arolling pin/the creases never goes completely flat ,causing a trip hazard to older people",
+   "zh": "垫子是方形折叠发货而非卷装，折痕压不平整，对老人是绊倒隐患。",
+   "tags": [
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1791129600000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "It's ok",
+   "en": "Not as expected",
+   "zh": "买家觉得和预期不符，仅说还行。",
+   "tags": [
+    "和视频或图片不一样"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1791043200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Thin and Drys Quickly",
+   "en": "Just what I needed. It was so good I bought 2. This is a thin bath mat that’s very firm. It is not fluffy which is good since it drys very quickly and dirt and grime don’t get caught in it. The bottom is made of rubber which allows it to stay in place.It’s about 2.5 ft x 1.5 ft. 2 of these cover the size of the length of a bathtub. It’s looks solid with a normal grey color.",
+   "zh": "薄而结实快干不藏污，橡胶底不移位，尺寸合适颜色正常，很好又买了2块。",
+   "tags": [
+    "薄、不挡门",
+    "吸水快干",
+    "防滑不跑",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1790956800000,
+   "sku": "Dark Grey · 1'5\" X 2'11\" (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "Do not hold up",
+   "en": "Do not last.  I have many of these rugs in various sizes and places since we have several pets.  They have not held up.  We wash them regularly and the top has pulled away from the backing so the rugs look wrinkled on the floor and they are more flimsy now.  I have not  put them in the dryer - only hang dry and this happened in a few months",
+   "zh": "家里养宠物买了多块不同尺寸，洗后表层与底布分离起皱变松垮，几个月就不耐用。",
+   "tags": [
+    "不耐用、开裂掉渣",
+    "洗后变形、掉毛"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1790956800000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Could be better",
+   "en": "It’s very thin, and attracts dirt very easily. If you have any dirt on your foot, it will leave a footprint on this.",
+   "zh": "很薄，而且很容易显脏，脚上有灰就会留下脚印。",
+   "tags": [
+    "太薄、没脚感",
+    "容易脏、粘毛"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1790956800000,
+   "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Dry feet",
+   "en": "Love it!!!",
+   "zh": "买家表示很喜欢，脚干爽。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1790697600000,
+   "sku": "Grey · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Not like picture",
+   "en": "Like piece of plastic. Didn't feel comfortable or very absorbing.",
+   "zh": "实物像块塑料，和图片不一样，脚感不舒服也不吸水。",
+   "tags": [
+    "和视频或图片不一样",
+    "看着廉价、做工差",
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1790611200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Good Fit",
+   "en": "Good size… I need a thin mat.It works nicely",
+   "zh": "尺寸合适，需要薄垫，用起来不错。",
+   "tags": [
+    "尺寸合适",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1790438400000,
+   "sku": "Dark Grey · 1'9\" X 3'11\" (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "Great rug for slippery bathrooms!",
+   "en": "I got this rug after slipping on the large tile in my bathroom and not being able to walk for a month. This rug is awesome and accomplished everything I wanted it to. There was a little fold in it down the middle from where it was folded in the package, but that mostly flattened out. I love it especially because the edges do not come up at all so there is no tripping hazard. The rug stays in place and does not move an inch, even on my flat slippery tile. The only thing I give it one star off for is the look. It is very industrial-looking to me, like it belongs in a garage instead of a bathroom. But if it prevents me from falling again, I’ll take it!",
+   "zh": "浴室滑倒摔伤后买的，防滑边缘不翘无绊倒风险，包装折痕基本压平了，就是外观太工业风，扣一星。",
+   "tags": [
+    "防滑不跑",
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1790438400000,
+   "sku": "Brown · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Surprisingly impressed",
+   "en": "For an expensive mat this is exactly what I wanted. It protects feet from cold floor, adds enough cushion, and is thin so will not trip on it.",
+   "zh": "虽贵但正是想要的，隔凉有缓冲又薄不会绊倒。",
+   "tags": [
+    "脚感软舒服",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1790352000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Length",
+   "en": "Too short",
+   "zh": "买家嫌太短。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1790352000000,
+   "sku": "Black · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": false,
+   "title": "Stays in place. No more tripping hazards at the toilet",
+   "en": "We have had our rug around the toilet for over a year. The creases did go away and it looks as new as the day of purchase. It does take a long time to dry so we have two. The importance of low nap and staying in place to avoid tripping were the most important factors for us and it has done these jobs well. No issues with the back peeling, no floor stains and fits around the toilet very well.",
+   "zh": "用在马桶旁一年多，折痕消失如新不移位不绊脚，就是干得慢所以备了两块，底部无脱落无地板污渍。",
+   "tags": [
+    "防滑不跑",
+    "耐用",
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1790265600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Boy bathroom add on",
+   "en": "Have this in my boys bathroom. We’ve had different mats but they all seem to move around OR don’t absorb the water. Not this one, it’s great! And so far weekly we’ve thrown it in the washer and it’s clean like day one.",
+   "zh": "放男孩浴室，之前的垫会跑或吸水差，这个不会跑吸水好，每周机洗后如新。",
+   "tags": [
+    "防滑不跑",
+    "吸水快干",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1790265600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Good for prices",
+   "en": "I really like these mats. They absorbed water well. Super thin too",
+   "zh": "喜欢这垫，吸水好又超薄，价格划算。",
+   "tags": [
+    "吸水快干",
+    "薄、不挡门",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1790265600000,
+   "sku": "Grey · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": false,
+   "title": "Stability",
+   "en": "Great grip to the floor.",
+   "zh": "抓地很稳。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1790006400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Not slip proof",
+   "en": "It is a nice rug but if you need a slip proof rug, this is not the one. After a few months, it wont stay in place.",
+   "zh": "垫子本身不错，但需要防滑的话别买，几个月后就固定不住了。",
+   "tags": [
+    "会滑、垫子会跑",
+    "不耐用、开裂掉渣"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1790006400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "value",
+   "en": "Great",
+   "zh": "买家觉得物有所值。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1789920000000,
+   "sku": "Black · 3' X 4' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Bathroom rug",
+   "en": "Very absorbent, thin run fits under bathroom door.",
+   "zh": "吸水好，薄型能塞进浴室门下，很满意。",
+   "tags": [
+    "吸水快干",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1789747200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Do not buy",
+   "en": "It stinks when wet",
+   "zh": "垫子湿了以后发臭，买家很不满。",
+   "tags": [
+    "有异味"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1789747200000,
+   "sku": "Green · 1'8\"x2\"u+1'5\"x2'3\"(set)",
+   "vine": false,
+   "verified": false,
+   "title": "Good quality",
+   "en": "Good thin water absorbing bath mats",
+   "zh": "质量好，薄且吸水的浴室地垫。",
+   "tags": [
+    "和描述一致",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1789488000000,
+   "sku": "Grey · 3' X 4' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Folds or wrinkles won't come out",
+   "en": "The mat seems to be good but they shipped it folded instead of rolled. I've  had it about a month now and I still get the folds out of it. I've put them in the dryer but that didn't help. I bought 4 of them and they are all the same. I'm very dissatisfied because of the folds.",
+   "zh": "卖家折叠发货没卷起来，折痕一个月都压不平，烘干也没用，四片都这样，很不满意。",
+   "tags": [
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1789488000000,
+   "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Gets Dirty Fast",
+   "en": "Sure it stays put and the door can go over it. But I purchased the blue one and it got dirty so fast. I also feel like it stays wet longer than others might.",
+   "zh": "垫子不移位、门能压过去，但蓝色的很快就脏了，而且干得比别人家的慢。",
+   "tags": [
+    "防滑不跑",
+    "薄、不挡门",
+    "容易脏、粘毛",
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1789488000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Good value",
+   "en": "Perfect, like the fact there is no carpet pile, sick of throwing away bath carpets three times a year.",
+   "zh": "很完美，没有绒毛面，不用像以前一年扔三次浴毯，划算。",
+   "tags": [
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1789488000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Good Product",
+   "en": "This is what I needed.  Thin and actually stays put.  Great color grey and thin.",
+   "zh": "正是需要的，够薄、不移位，灰色好看。",
+   "tags": [
+    "薄、不挡门",
+    "防滑不跑",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1789401600000,
+   "sku": "Blue · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Careful how you wash it",
+   "en": "This is the second of these mats I bought. I like it a lot. It is thin enought to clear my door, stays in place and is absorbent.Warning: do not wash it in hot water. I ruined the backing washing it too hot, although it says in the instructions tow wash it cold. My fault.",
+   "zh": "买的第二片，薄得能开门、不移位又吸水；提醒别用热水洗，自己洗坏了背胶。",
+   "tags": [
+    "回购、推荐",
+    "薄、不挡门",
+    "防滑不跑",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1789401600000,
+   "sku": "Black · 2' X 3' (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Great quality",
+   "en": "The black carpet does catch alot of dust and is visible when dry but these carpets absorb so much water and its great for keeping floors dry when exiting.Con: it holds onto the moisture a little longer than i'd like. If you use this in a shared restroom and walk in not too long after and step on it, it'll soak your socks. Place strategically. I prefer the wide short one its easier to avoid unwanted wet socks.",
+   "zh": "黑色垫很吸尘、干后显脏，但吸水强能保持地板干；干得偏慢，踩上去会湿袜子。",
+   "tags": [
+    "容易脏、粘毛",
+    "吸水快干",
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1789401600000,
+   "sku": "Pink · 1'9\" X 3'11\" (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "Good!",
+   "en": "I really like it. It’s so cute and gets the job done. My only issue is that the water seems to almost pool where I step once I get out of the shower and it doesn’t dry for a while.",
+   "zh": "很喜欢，好看也好用，唯一问题是淋浴后踩的地方积水、很久不干。",
+   "tags": [
+    "好看、配浴室",
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1789401600000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Great price",
+   "en": "Good quality, stable. Nice color. Easy to wash/ use. Great price as well! About a medium size - perfect for a bathroom. Nice packaging as well",
+   "zh": "质量好、稳、颜色好看、好洗好用、价格实惠，中等尺寸正合适，包装也好。",
+   "tags": [
+    "好看、配浴室",
+    "好清洗",
+    "便宜划算",
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1789315200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Poor appearance",
+   "en": "I was looking for a thin mat that would not be a tripping hazard so order 2 of these. Although it was thin the appearance of the woven surface was very poor. I had to return them.",
+   "zh": "想要薄垫防绊倒，但编织面外观很差很廉价，退掉了两片。",
+   "tags": [
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1789315200000,
+   "sku": "Grey · 1'5\" X 2'11\" (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "Exactly what I needed",
+   "en": "Needed a thin bathmat that wouldn’t get caught under the shower door when I open it outward and this is perfect.",
+   "zh": "需要薄垫不被外开的淋浴门卡住，这款正好完美。",
+   "tags": [
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1789315200000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "👍",
+   "en": "👍",
+   "zh": "只点了个赞，没有具体内容。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1789228800000,
+   "sku": "",
+   "vine": false,
+   "verified": false,
+   "title": "tacky",
+   "en": "tacky",
+   "zh": "只说了一句发黏。",
+   "tags": [
+    "总体不满"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1789228800000,
+   "sku": "Green · 2' X 5' (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "Thin and non slip",
+   "en": "I have these in both my bathrooms and love the thin size and non slip texture on the bottom to stop them from moving.  My Roomba goes over them well.",
+   "zh": "两个浴室都在用，喜欢薄和不滑的底部不移位，扫地机器人也能顺利爬过去。",
+   "tags": [
+    "薄、不挡门",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1789228800000,
+   "sku": "Brown · 1'5\" X 2'11\" (Runner)",
+   "vine": false,
+   "verified": false,
+   "title": "Works great for my walk-in shower.",
+   "en": "Water did not leak through. Easy wash, quick dry.",
+   "zh": "用在步入式淋浴房效果很好，水不渗漏，好洗快干。",
+   "tags": [
+    "吸水快干",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1789142400000,
+   "sku": "Grey · 1'8\" x 2' (U-Shape)",
+   "vine": false,
+   "verified": false,
+   "title": "Don’t buy it !",
+   "en": "I returned this item . It was very thin and cheap looking . Not worth the money.",
+   "zh": "退掉了，很薄看着廉价，不值这个价。",
+   "tags": [
+    "太薄、没脚感",
+    "看着廉价、做工差",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1789142400000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Soft, Absorbent, and Stays in Place",
+   "en": "I’m very happy with this bathroom mat. It feels soft and comfortable under my feet and does a great job absorbing water after a shower. The non-slip backing keeps it securely in place, which is especially important on a bathroom floor. I also like the simple, modern design—it looks great and is easy to match with my bathroom decor. Practical, comfortable, and easy to maintain. Definitely a great purchase!",
+   "zh": "脚感软舒服、吸水好、防滑不移位，设计简约好看好搭配，很好清洗，很满意。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干",
+    "防滑不跑",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1789056000000,
+   "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+   "vine": false,
+   "verified": false,
+   "title": "Great for pets",
+   "en": "I bought these to place on the back seat of each vehicle so my dog has a stable place to sit instead of sliding on leather upholstery.  They work great!!",
+   "zh": "买来铺在车后座给狗坐，防滑稳定不滑，效果很好。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  }
+ ],
+ "events": [],
+ "tagsNeg": [
+  "不吸水、干得慢",
+  "尺寸比想的小",
+  "折痕压不平",
+  "太薄、没脚感",
+  "会滑、垫子会跑",
+  "看着廉价、做工差",
+  "和视频或图片不一样",
+  "偏贵、不值",
+  "有异味",
+  "容易脏、粘毛",
+  "颜色不对",
+  "总体不满",
+  "不耐用、开裂掉渣",
+  "不好清洗",
+  "退货退款麻烦",
+  "洗后变形、掉毛",
+  "少发、发错",
+  "物流慢、包装破",
+  "到手有破损",
+  "发霉发黑"
+ ],
+ "tagsPos": [
+  "防滑不跑",
+  "薄、不挡门",
+  "吸水快干",
+  "好看、配浴室",
+  "好清洗",
+  "总体满意",
+  "脚感软舒服",
+  "回购、推荐",
+  "和描述一致",
+  "尺寸合适",
+  "便宜划算",
+  "耐用",
+  "到货快",
+  "洗了不变形"
+ ],
+ "problems": [
+  {
+   "name": "不吸水、干得慢",
+   "stage": "日常使用",
+   "owner": "产品",
+   "fix": "先核对材质和克重；视频里别用「秒干」这类说满的话，换成实拍倒水计时",
+   "count": 23,
+   "hidden": 5
+  },
+  {
+   "name": "尺寸比想的小",
+   "stage": "收货开箱",
+   "owner": "商品卡 · 视频脚本",
+   "fix": "主图和视频加参照物（门、马桶、人脚），SKU 名写英寸和厘米，默认选中卖得最多的尺寸",
+   "count": 19,
+   "hidden": 4
+  },
+  {
+   "name": "折痕压不平",
+   "stage": "收货开箱",
+   "owner": "包装",
+   "fix": "",
+   "count": 19,
+   "hidden": 3
+  },
+  {
+   "name": "太薄、没脚感",
+   "stage": "日常使用",
+   "owner": "产品 · 视频脚本",
+   "fix": "两条路：产品加厚 / 加回弹层；或者视频和商品卡直接讲「薄、不挡门、干得快」，别让买家以为是厚绒垫",
+   "count": 16,
+   "hidden": 3
+  },
+  {
+   "name": "会滑、垫子会跑",
+   "stage": "日常使用",
+   "owner": "产品",
+   "fix": "查底部防滑层；页面写清适用地面（瓷砖 / 木地板），湿地面先擦干再铺",
+   "count": 12,
+   "hidden": 3
+  },
+  {
+   "name": "看着廉价、做工差",
+   "stage": "收货开箱",
+   "owner": "产品 · 供应链",
+   "fix": "查锁边、印花和背胶的品控；商品卡用近景实拍，不用渲染图",
+   "count": 11
+  },
+  {
+   "name": "和视频或图片不一样",
+   "stage": "内容触达",
+   "owner": "视频脚本 · 商品卡",
+   "fix": "拿成交最高的几条视频和主图逐一对实物：尺寸参照物、颜色、厚度，哪条夸大了就换",
+   "count": 9,
+   "hidden": 1
+  },
+  {
+   "name": "偏贵、不值",
+   "stage": "为什么买",
+   "owner": "定价",
+   "fix": "",
+   "count": 9,
+   "hidden": 2
+  },
+  {
+   "name": "有异味",
+   "stage": "收货开箱",
+   "owner": "供应链",
+   "fix": "",
+   "count": 9,
+   "hidden": 2
+  },
+  {
+   "name": "容易脏、粘毛",
+   "stage": "日常使用",
+   "owner": "产品 · 商品卡",
+   "fix": "深色款更显毛，页面上写清怎么洗、能不能机洗；养宠家庭推浅色或短绒",
+   "count": 8,
+   "hidden": 2
+  },
+  {
+   "name": "颜色不对",
+   "stage": "收货开箱",
+   "owner": "商品卡 · 供应链",
+   "fix": "色卡用实拍、同一光源；SKU 名别只写 Gray，写 Dark Gray / Light Gray",
+   "count": 7,
+   "hidden": 3
+  },
+  {
+   "name": "总体不满",
+   "stage": "日常使用",
+   "owner": "",
+   "fix": "",
+   "count": 5
+  },
+  {
+   "name": "不耐用、开裂掉渣",
+   "stage": "用了很久",
+   "owner": "产品 · 供应链",
+   "fix": "硅藻土硬垫天生怕摔怕潮，页面要写使用和晾干方法；软垫查洗后变形",
+   "count": 4,
+   "hidden": 1
+  },
+  {
+   "name": "不好清洗",
+   "stage": "日常使用",
+   "owner": "产品 · 商品卡",
+   "fix": "",
+   "count": 3
+  },
+  {
+   "name": "退货退款麻烦",
+   "stage": "再买或退掉",
+   "owner": "客服",
+   "fix": "客服话术和退款时效单独过一遍",
+   "count": 3
+  },
+  {
+   "name": "洗后变形、掉毛",
+   "stage": "用了很久",
+   "owner": "产品",
+   "fix": "",
+   "count": 2
+  },
+  {
+   "name": "少发、发错",
+   "stage": "收货开箱",
+   "owner": "仓储物流",
+   "fix": "套装的件数和每件尺寸写进标题和第一张图；仓库按 SKU 贴色标复核",
+   "count": 1
+  },
+  {
+   "name": "物流慢、包装破",
+   "stage": "收货开箱",
+   "owner": "仓储物流 · 包装",
+   "fix": "换结实一点的外袋；承诺时效别写满",
+   "count": 1
+  },
+  {
+   "name": "到手有破损",
+   "stage": "收货开箱",
+   "owner": "供应链 · 包装",
+   "fix": "",
+   "count": 1
+  },
+  {
+   "name": "发霉发黑",
+   "stage": "用了很久",
+   "owner": "产品",
+   "fix": "",
+   "count": 1
+  }
+ ],
+ "praises": [
+  {
+   "name": "防滑不跑",
+   "use": "拍一段脚踩滑动测试",
+   "count": 73
+  },
+  {
+   "name": "薄、不挡门",
+   "use": "拍开关门不卡垫子",
+   "count": 71
+  },
+  {
+   "name": "吸水快干",
+   "use": "放进视频前 3 秒和主图第一张：实拍倒水、踩上去",
+   "count": 49
+  },
+  {
+   "name": "好看、配浴室",
+   "use": "用买家浴室实拍做主图",
+   "count": 32
+  },
+  {
+   "name": "好清洗",
+   "use": "拍机洗后的样子",
+   "count": 30
+  },
+  {
+   "name": "总体满意",
+   "use": "",
+   "count": 29
+  },
+  {
+   "name": "脚感软舒服",
+   "use": "近景按压回弹",
+   "count": 26
+  },
+  {
+   "name": "回购、推荐",
+   "use": "引导晒图返评",
+   "count": 24
+  },
+  {
+   "name": "和描述一致",
+   "use": "评论区置顶买家实拍",
+   "count": 23
+  },
+  {
+   "name": "尺寸合适",
+   "use": "尺寸图配参照物",
+   "count": 15
+  },
+  {
+   "name": "便宜划算",
+   "use": "和线下超市价对比",
+   "count": 14
+  },
+  {
+   "name": "耐用",
+   "use": "用了多久的买家原话",
+   "count": 14
+  },
+  {
+   "name": "到货快",
+   "use": "",
+   "count": 3
+  },
+  {
+   "name": "洗了不变形",
+   "use": "",
+   "count": 3
+  }
+ ],
+ "summary": "读了 300 条亚马逊评论，31% 是 1–3 星。最伤评分的是「不吸水、干得慢」（7.7% 的人提到）、「折痕压不平」（6.3% 的人提到）、「尺寸比想的小」（6.3% 的人提到）。买家最认的是「防滑不跑」（73 人）、「薄、不挡门」（71 人）。",
+ "insight": "",
+ "stages": [
+  "内容触达",
+  "为什么买",
+  "选购比较",
+  "收货开箱",
+  "日常使用",
+  "用了很久",
+  "再买或退掉"
+ ],
+ "tagStage": {
+  "不吸水、干得慢": "日常使用",
+  "尺寸比想的小": "收货开箱",
+  "折痕压不平": "收货开箱",
+  "太薄、没脚感": "日常使用",
+  "会滑、垫子会跑": "日常使用",
+  "看着廉价、做工差": "收货开箱",
+  "和视频或图片不一样": "内容触达",
+  "偏贵、不值": "为什么买",
+  "有异味": "收货开箱",
+  "容易脏、粘毛": "日常使用",
+  "颜色不对": "收货开箱",
+  "总体不满": "日常使用",
+  "不耐用、开裂掉渣": "用了很久",
+  "不好清洗": "日常使用",
+  "退货退款麻烦": "再买或退掉",
+  "洗后变形、掉毛": "用了很久",
+  "少发、发错": "收货开箱",
+  "物流慢、包装破": "收货开箱",
+  "到手有破损": "收货开箱",
+  "发霉发黑": "用了很久",
+  "防滑不跑": "日常使用",
+  "薄、不挡门": "日常使用",
+  "吸水快干": "日常使用",
+  "好看、配浴室": "日常使用",
+  "好清洗": "日常使用",
+  "总体满意": "日常使用",
+  "脚感软舒服": "日常使用",
+  "回购、推荐": "再买或退掉",
+  "和描述一致": "收货开箱",
+  "尺寸合适": "收货开箱",
+  "便宜划算": "为什么买",
+  "耐用": "用了很久",
+  "到货快": "收货开箱",
+  "洗了不变形": "用了很久"
+ },
+ "journey": [
+  {
+   "n": "内容触达",
+   "pos": [],
+   "neg": [
+    [
+     "和视频或图片不一样",
+     9
+    ]
+   ],
+   "good": 0,
+   "bad": 9,
+   "talked": 9,
+   "score": -100
+  },
+  {
+   "n": "为什么买",
+   "pos": [
+    [
+     "便宜划算",
+     14
+    ]
+   ],
+   "neg": [
+    [
+     "偏贵、不值",
+     9
+    ]
+   ],
+   "good": 14,
+   "bad": 9,
+   "talked": 23,
+   "score": 22
+  },
+  {
+   "n": "收货开箱",
+   "pos": [
+    [
+     "和描述一致",
+     23
+    ],
+    [
+     "尺寸合适",
+     15
+    ],
+    [
+     "到货快",
+     3
+    ]
+   ],
+   "neg": [
+    [
+     "尺寸比想的小",
+     19
+    ],
+    [
+     "折痕压不平",
+     19
+    ],
+    [
+     "看着廉价、做工差",
+     11
+    ],
+    [
+     "有异味",
+     9
+    ],
+    [
+     "颜色不对",
+     7
+    ],
+    [
+     "少发、发错",
+     1
+    ],
+    [
+     "物流慢、包装破",
+     1
+    ],
+    [
+     "到手有破损",
+     1
+    ]
+   ],
+   "good": 36,
+   "bad": 64,
+   "talked": 98,
+   "score": -29
+  },
+  {
+   "n": "日常使用",
+   "pos": [
+    [
+     "防滑不跑",
+     73
+    ],
+    [
+     "薄、不挡门",
+     71
+    ],
+    [
+     "吸水快干",
+     49
+    ],
+    [
+     "好看、配浴室",
+     32
+    ],
+    [
+     "好清洗",
+     30
+    ],
+    [
+     "总体满意",
+     29
+    ],
+    [
+     "脚感软舒服",
+     26
+    ]
+   ],
+   "neg": [
+    [
+     "不吸水、干得慢",
+     23
+    ],
+    [
+     "太薄、没脚感",
+     16
+    ],
+    [
+     "会滑、垫子会跑",
+     12
+    ],
+    [
+     "容易脏、粘毛",
+     8
+    ],
+    [
+     "总体不满",
+     5
+    ],
+    [
+     "不好清洗",
+     3
+    ]
+   ],
+   "good": 191,
+   "bad": 58,
+   "talked": 232,
+   "score": 57
+  },
+  {
+   "n": "用了很久",
+   "pos": [
+    [
+     "耐用",
+     14
+    ],
+    [
+     "洗了不变形",
+     3
+    ]
+   ],
+   "neg": [
+    [
+     "不耐用、开裂掉渣",
+     4
+    ],
+    [
+     "洗后变形、掉毛",
+     2
+    ],
+    [
+     "发霉发黑",
+     1
+    ]
+   ],
+   "good": 17,
+   "bad": 6,
+   "talked": 23,
+   "score": 48
+  },
+  {
+   "n": "再买或退掉",
+   "pos": [
+    [
+     "回购、推荐",
+     24
+    ]
+   ],
+   "neg": [
+    [
+     "退货退款麻烦",
+     3
+    ]
+   ],
+   "good": 24,
+   "bad": 3,
+   "talked": 27,
+   "score": 78
+  }
+ ],
+ "calc": {
+  "check": {
+   "read": 300,
+   "vine": 0,
+   "analyzed": 300,
+   "untagged": 0,
+   "unknownTags": [],
+   "notInVocab": [],
+   "noStage": [],
+   "badOwner": [],
+   "countFixed": [],
+   "taggedPct": 100.0
+  },
+  "pareto": {
+   "mentions": 163,
+   "rows": [
+    {
+     "name": "不吸水、干得慢",
+     "count": 23,
+     "ofReviews": 7.7,
+     "ofComplaints": 14.1,
+     "cum": 14.1,
+     "avgStar": 2.13,
+     "lowStar": 78.3,
+     "priority": 6.0,
+     "core": true
+    },
+    {
+     "name": "尺寸比想的小",
+     "count": 19,
+     "ofReviews": 6.3,
+     "ofComplaints": 11.7,
+     "cum": 25.8,
+     "avgStar": 2.58,
+     "lowStar": 78.9,
+     "priority": 5.0,
+     "core": true
+    },
+    {
+     "name": "折痕压不平",
+     "count": 19,
+     "ofReviews": 6.3,
+     "ofComplaints": 11.7,
+     "cum": 37.4,
+     "avgStar": 2.11,
+     "lowStar": 84.2,
+     "priority": 5.3,
+     "core": true
+    },
+    {
+     "name": "太薄、没脚感",
+     "count": 16,
+     "ofReviews": 5.3,
+     "ofComplaints": 9.8,
+     "cum": 47.2,
+     "avgStar": 2.25,
+     "lowStar": 81.2,
+     "priority": 4.3,
+     "core": true
+    },
+    {
+     "name": "会滑、垫子会跑",
+     "count": 12,
+     "ofReviews": 4.0,
+     "ofComplaints": 7.4,
+     "cum": 54.6,
+     "avgStar": 2.0,
+     "lowStar": 75.0,
+     "priority": 3.0,
+     "core": true
+    },
+    {
+     "name": "看着廉价、做工差",
+     "count": 11,
+     "ofReviews": 3.7,
+     "ofComplaints": 6.7,
+     "cum": 61.3,
+     "avgStar": 1.45,
+     "lowStar": 100.0,
+     "priority": 3.7,
+     "core": true
+    },
+    {
+     "name": "和视频或图片不一样",
+     "count": 9,
+     "ofReviews": 3.0,
+     "ofComplaints": 5.5,
+     "cum": 66.9,
+     "avgStar": 2.0,
+     "lowStar": 88.9,
+     "priority": 2.7,
+     "core": true
+    },
+    {
+     "name": "偏贵、不值",
+     "count": 9,
+     "ofReviews": 3.0,
+     "ofComplaints": 5.5,
+     "cum": 72.4,
+     "avgStar": 2.0,
+     "lowStar": 77.8,
+     "priority": 2.3,
+     "core": true
+    },
+    {
+     "name": "有异味",
+     "count": 9,
+     "ofReviews": 3.0,
+     "ofComplaints": 5.5,
+     "cum": 77.9,
+     "avgStar": 1.78,
+     "lowStar": 77.8,
+     "priority": 2.3,
+     "core": true
+    },
+    {
+     "name": "容易脏、粘毛",
+     "count": 8,
+     "ofReviews": 2.7,
+     "ofComplaints": 4.9,
+     "cum": 82.8,
+     "avgStar": 3.0,
+     "lowStar": 75.0,
+     "priority": 2.0,
+     "core": true
+    },
+    {
+     "name": "颜色不对",
+     "count": 7,
+     "ofReviews": 2.3,
+     "ofComplaints": 4.3,
+     "cum": 87.1,
+     "avgStar": 3.43,
+     "lowStar": 57.1,
+     "priority": 1.3,
+     "core": false
+    },
+    {
+     "name": "总体不满",
+     "count": 5,
+     "ofReviews": 1.7,
+     "ofComplaints": 3.1,
+     "cum": 90.2,
+     "avgStar": 1.8,
+     "lowStar": 100.0,
+     "priority": 1.7,
+     "core": false
+    },
+    {
+     "name": "不耐用、开裂掉渣",
+     "count": 4,
+     "ofReviews": 1.3,
+     "ofComplaints": 2.5,
+     "cum": 92.6,
+     "avgStar": 2.75,
+     "lowStar": 75.0,
+     "priority": 1.0,
+     "core": false
+    },
+    {
+     "name": "不好清洗",
+     "count": 3,
+     "ofReviews": 1.0,
+     "ofComplaints": 1.8,
+     "cum": 94.5,
+     "avgStar": 2.0,
+     "lowStar": 100.0,
+     "priority": 1.0,
+     "core": false
+    },
+    {
+     "name": "退货退款麻烦",
+     "count": 3,
+     "ofReviews": 1.0,
+     "ofComplaints": 1.8,
+     "cum": 96.3,
+     "avgStar": 1.0,
+     "lowStar": 100.0,
+     "priority": 1.0,
+     "core": false
+    },
+    {
+     "name": "洗后变形、掉毛",
+     "count": 2,
+     "ofReviews": 0.7,
+     "ofComplaints": 1.2,
+     "cum": 97.5,
+     "avgStar": 2.0,
+     "lowStar": 100.0,
+     "priority": 0.7,
+     "core": false
+    },
+    {
+     "name": "少发、发错",
+     "count": 1,
+     "ofReviews": 0.3,
+     "ofComplaints": 0.6,
+     "cum": 98.2,
+     "avgStar": 1.0,
+     "lowStar": 100.0,
+     "priority": 0.3,
+     "core": false
+    },
+    {
+     "name": "物流慢、包装破",
+     "count": 1,
+     "ofReviews": 0.3,
+     "ofComplaints": 0.6,
+     "cum": 98.8,
+     "avgStar": 1.0,
+     "lowStar": 100.0,
+     "priority": 0.3,
+     "core": false
+    },
+    {
+     "name": "到手有破损",
+     "count": 1,
+     "ofReviews": 0.3,
+     "ofComplaints": 0.6,
+     "cum": 99.4,
+     "avgStar": 2.0,
+     "lowStar": 100.0,
+     "priority": 0.3,
+     "core": false
+    },
+    {
+     "name": "发霉发黑",
+     "count": 1,
+     "ofReviews": 0.3,
+     "ofComplaints": 0.6,
+     "cum": 100.0,
+     "avgStar": 2.0,
+     "lowStar": 100.0,
+     "priority": 0.3,
+     "core": false
+    }
+   ],
+   "coreCount": 10,
+   "coreShare": 82.8,
+   "avgStarAll": 3.89
+  },
+  "drill": {
+   "skus": [
+    {
+     "sku": "Grey · 1'5\" X 2'3\" (Rectangular)",
+     "n": 107,
+     "share": 35.7,
+     "avgStar": 3.9,
+     "negShare": 28.0,
+     "top": [
+      {
+       "name": "不吸水、干得慢",
+       "count": 11,
+       "share": 10.3
+      },
+      {
+       "name": "尺寸比想的小",
+       "count": 9,
+       "share": 8.4
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "Black · 1'5\" X 2'3\" (Rectangular)",
+     "n": 16,
+     "share": 5.3,
+     "avgStar": 4.06,
+     "negShare": 37.5,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 6.2
+      },
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 6.2
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+     "n": 15,
+     "share": 5.0,
+     "avgStar": 3.87,
+     "negShare": 33.3,
+     "top": [
+      {
+       "name": "不吸水、干得慢",
+       "count": 2,
+       "share": 13.3
+      },
+      {
+       "name": "容易脏、粘毛",
+       "count": 2,
+       "share": 13.3
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "Beige · 1'5\" X 2'3\" (Rectangular)",
+     "n": 13,
+     "share": 4.3,
+     "avgStar": 4.54,
+     "negShare": 7.7,
+     "top": [
+      {
+       "name": "不吸水、干得慢",
+       "count": 1,
+       "share": 7.7
+      },
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 7.7
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "Grey · 2' X 3' (Rectangular)",
+     "n": 10,
+     "share": 3.3,
+     "avgStar": 3.2,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "不吸水、干得慢",
+       "count": 1,
+       "share": 10.0
+      },
+      {
+       "name": "折痕压不平",
+       "count": 1,
+       "share": 10.0
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "Blue · 2' X 3' (Rectangular)",
+     "n": 7,
+     "share": 2.3,
+     "avgStar": 4.43,
+     "negShare": 14.3,
+     "top": [
+      {
+       "name": "会滑、垫子会跑",
+       "count": 1,
+       "share": 14.3
+      },
+      {
+       "name": "不耐用、开裂掉渣",
+       "count": 1,
+       "share": 14.3
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "Grey · 1'8\" x 2' (U-Shape)",
+     "n": 7,
+     "share": 2.3,
+     "avgStar": 3.43,
+     "negShare": 57.1,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 3,
+       "share": 42.9
+      },
+      {
+       "name": "看着廉价、做工差",
+       "count": 2,
+       "share": 28.6
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "Black · 1'8\" x 2' (U-Shape)",
+     "n": 5,
+     "share": 1.7,
+     "avgStar": 3.8,
+     "negShare": 20.0,
+     "top": [
+      {
+       "name": "不吸水、干得慢",
+       "count": 1,
+       "share": 20.0
+      },
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 20.0
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "Beige · 1'8\" x 2' (U-Shape)",
+     "n": 5,
+     "share": 1.7,
+     "avgStar": 4.2,
+     "negShare": 40.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 20.0
+      },
+      {
+       "name": "不好清洗",
+       "count": 1,
+       "share": 20.0
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "Brown · 1'5\" X 2'3\" (Rectangular)",
+     "n": 5,
+     "share": 1.7,
+     "avgStar": 4.6,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 20.0
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "Cream · 1'5\" X 2'3\" (Rectangular)",
+     "n": 4,
+     "share": 1.3,
+     "avgStar": 4.0,
+     "negShare": 25.0,
+     "top": [
+      {
+       "name": "不吸水、干得慢",
+       "count": 1,
+       "share": 25.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Dark Grey · 1'5\" X 2'3\" (Rectangular)",
+     "n": 4,
+     "share": 1.3,
+     "avgStar": 4.0,
+     "negShare": 25.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 25.0
+      },
+      {
+       "name": "洗后变形、掉毛",
+       "count": 1,
+       "share": 25.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Cream · 1'8\" X 2'8\" (Rectangular)",
+     "n": 4,
+     "share": 1.3,
+     "avgStar": 3.0,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "折痕压不平",
+       "count": 2,
+       "share": 50.0
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 25.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Beige · 1'8\" X 2'8\" (Rectangular)",
+     "n": 4,
+     "share": 1.3,
+     "avgStar": 2.0,
+     "negShare": 75.0,
+     "top": [
+      {
+       "name": "折痕压不平",
+       "count": 2,
+       "share": 50.0
+      },
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 25.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Dark Grey · 1'5\" X 2'3\" (2 Pack)",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 3.33,
+     "negShare": 33.3,
+     "top": [
+      {
+       "name": "会滑、垫子会跑",
+       "count": 1,
+       "share": 33.3
+      },
+      {
+       "name": "偏贵、不值",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Pink · 1'5\" X 2'3\" (Rectangular)",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 3.67,
+     "negShare": 33.3,
+     "top": [
+      {
+       "name": "有异味",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Black · 1'5\" X 2'3\" (2 Pack)",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 3.67,
+     "negShare": 33.3,
+     "top": [
+      {
+       "name": "有异味",
+       "count": 1,
+       "share": 33.3
+      },
+      {
+       "name": "总体不满",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Blue · 1'5\" X 2'11\" (Runner)",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 3.33,
+     "negShare": 66.7,
+     "top": [
+      {
+       "name": "会滑、垫子会跑",
+       "count": 1,
+       "share": 33.3
+      },
+      {
+       "name": "到手有破损",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Blue · 1'5\" X 2'3\" (2 Pack)",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 4.33,
+     "negShare": 33.3,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Grey · 2' X 5' (Runner)",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 3.67,
+     "negShare": 33.3,
+     "top": [
+      {
+       "name": "折痕压不平",
+       "count": 1,
+       "share": 33.3
+      },
+      {
+       "name": "看着廉价、做工差",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Green · 2' X 5' (Runner)",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 2.33,
+     "negShare": 66.7,
+     "top": [
+      {
+       "name": "折痕压不平",
+       "count": 2,
+       "share": 66.7
+      },
+      {
+       "name": "偏贵、不值",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Green · 2' X 3' (Rectangular)",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 4.0,
+     "negShare": 33.3,
+     "top": [
+      {
+       "name": "折痕压不平",
+       "count": 1,
+       "share": 33.3
+      },
+      {
+       "name": "颜色不对",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Blue · 1'8\"x2\"u+1'5\"x2'3\"(set)",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 4.5,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "不吸水、干得慢",
+       "count": 1,
+       "share": 50.0
+      },
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Red · 1'5\" X 2'3\" (Rectangular)",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Brown · 1'5\" X 2'11\" (Runner)",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 4.0,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "不吸水、干得慢",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Grey · 1'9\" X 3'11\" (Runner)",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 3.5,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "折痕压不平",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Blue · 1'8\" X 2'8\" (Rectangular)",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "折痕压不平",
+       "count": 2,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Blue · 2' X 5' (Runner)",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 4.5,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "折痕压不平",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Brown · 1'8\" X 2' (U-shape)",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Dark Grey · 1'9\" X 3'11\" (Runner)",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 2.5,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "折痕压不平",
+       "count": 2,
+       "share": 100.0
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Green · 1'8\"x2\"u+1'5\"x2'3\"(set)",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Red · 1'5\" X 2'3\" (2 Pack)",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 3.5,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "不吸水、干得慢",
+       "count": 1,
+       "share": 50.0
+      },
+      {
+       "name": "颜色不对",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Green · 1'5\" X 2'3\" (Rectangular)",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 3.5,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "折痕压不平",
+       "count": 2,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Dark Grey · 1'8\" x 2' (U-Shape)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Beige · 1'5\" X 2'3\" (2 Pack)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "不吸水、干得慢",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Blue · 3' X 4' (Rectangular)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Brown · 1'8\"x2\"u+1'5\"x2'3\"(set)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Black · 1'8\"x2\"u+1'5\"x2'3\"(set)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Grey · 1'5\" X 4'11\" (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Grey · 1'8\" X 2' (U-shape)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Brown · 2' X 3' (Rectangular)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Beige · 2' X 3' (Rectangular)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 4.0,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "会滑、垫子会跑",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Dark Grey · 1'8\" X 2' (U-shape)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Purple · 1'5\" X 2'3\" (Rectangular)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Green · 1'5\" X 2'11\" (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "颜色不对",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Beige · 1'8\"x2\"u+1'5\"x2'3\"(set)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "颜色不对",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Green · 1'8\" X 2' (U-shape)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Dark Grey · 2' X 6' (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Blue · 1'8\" x 2' (U-Shape)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 4.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Blue · 1'9\" X 3'11\" (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Cream · 1'8\" X 2' (U-shape)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Purple · 1'8\" x 2' (U-Shape)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 4.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Beige · 1'8\" X 2' (U-shape)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Brown · 1'5\" X 4'11\" (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Brown · 1'5\" X 2'3\" (2 Pack)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Blue · 1'8\" X 2' (U-shape)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Grey · 2' X 6' (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 4.0,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "偏贵、不值",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "有异味",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Cream · 1'5\" X 2'11\" (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 4.0,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "容易脏、粘毛",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Purple · 1'9\" X 3'11\" (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Blue · 3' X 5' (Rectangular)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Brown · 1'8\" x 2' (U-Shape)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Purple · 2' X 3' (Rectangular)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Dark Grey · 2' X 3' (Rectangular)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Beige · 1'5\" X 4'11\" (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Grey · 1'8\" X 2'8\" (Rectangular)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Dark Grey · 3' X 4' (Rectangular)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "看着廉价、做工差",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Blue · 1'5\" X 4'11\" (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Black · 2' X 5' (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "折痕压不平",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "物流慢、包装破",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Beige · 3' X 4' (Rectangular)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Dark Grey · 1'5\" X 2'11\" (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "不耐用、开裂掉渣",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "洗后变形、掉毛",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Black · 3' X 4' (Rectangular)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "Grey · 3' X 4' (Rectangular)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "折痕压不平",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Black · 2' X 3' (Rectangular)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "不吸水、干得慢",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "容易脏、粘毛",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Pink · 1'9\" X 3'11\" (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 4.0,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "不吸水、干得慢",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "Grey · 1'5\" X 2'11\" (Runner)",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "款式未标",
+     "n": 6,
+     "share": 2.0,
+     "avgStar": 2.67,
+     "negShare": 83.3,
+     "top": [
+      {
+       "name": "颜色不对",
+       "count": 2,
+       "share": 33.3
+      },
+      {
+       "name": "总体不满",
+       "count": 2,
+       "share": 33.3
+      }
+     ],
+     "small": false
+    }
+   ],
+   "hot": [
+    {
+     "name": "太薄、没脚感",
+     "sku": "Grey · 1'8\" x 2' (U-Shape)",
+     "count": 3,
+     "total": 16,
+     "skuShare": 42.9,
+     "allShare": 5.3,
+     "lift": 8.0
+    },
+    {
+     "name": "看着廉价、做工差",
+     "sku": "Grey · 1'8\" x 2' (U-Shape)",
+     "count": 2,
+     "total": 11,
+     "skuShare": 28.6,
+     "allShare": 3.7,
+     "lift": 7.8
+    },
+    {
+     "name": "容易脏、粘毛",
+     "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+     "count": 2,
+     "total": 8,
+     "skuShare": 13.3,
+     "allShare": 2.7,
+     "lift": 5.0
+    },
+    {
+     "name": "不吸水、干得慢",
+     "sku": "Blue · 1'5\" X 2'3\" (Rectangular)",
+     "count": 2,
+     "total": 23,
+     "skuShare": 13.3,
+     "allShare": 7.7,
+     "lift": 1.7
+    }
+   ],
+   "unlabeled": 6
+  },
+  "priority": [
+   {
+    "rank": 1,
+    "name": "不吸水、干得慢",
+    "count": 23,
+    "ofReviews": 7.7,
+    "lowStar": 78.3,
+    "avgStar": 2.13,
+    "priority": 6.0
+   },
+   {
+    "rank": 2,
+    "name": "折痕压不平",
+    "count": 19,
+    "ofReviews": 6.3,
+    "lowStar": 84.2,
+    "avgStar": 2.11,
+    "priority": 5.3
+   },
+   {
+    "rank": 3,
+    "name": "尺寸比想的小",
+    "count": 19,
+    "ofReviews": 6.3,
+    "lowStar": 78.9,
+    "avgStar": 2.58,
+    "priority": 5.0
+   },
+   {
+    "rank": 4,
+    "name": "太薄、没脚感",
+    "count": 16,
+    "ofReviews": 5.3,
+    "lowStar": 81.2,
+    "avgStar": 2.25,
+    "priority": 4.3
+   },
+   {
+    "rank": 5,
+    "name": "看着廉价、做工差",
+    "count": 11,
+    "ofReviews": 3.7,
+    "lowStar": 100.0,
+    "avgStar": 1.45,
+    "priority": 3.7
+   },
+   {
+    "rank": 6,
+    "name": "会滑、垫子会跑",
+    "count": 12,
+    "ofReviews": 4.0,
+    "lowStar": 75.0,
+    "avgStar": 2.0,
+    "priority": 3.0
+   },
+   {
+    "rank": 7,
+    "name": "和视频或图片不一样",
+    "count": 9,
+    "ofReviews": 3.0,
+    "lowStar": 88.9,
+    "avgStar": 2.0,
+    "priority": 2.7
+   },
+   {
+    "rank": 8,
+    "name": "偏贵、不值",
+    "count": 9,
+    "ofReviews": 3.0,
+    "lowStar": 77.8,
+    "avgStar": 2.0,
+    "priority": 2.3
+   },
+   {
+    "rank": 9,
+    "name": "有异味",
+    "count": 9,
+    "ofReviews": 3.0,
+    "lowStar": 77.8,
+    "avgStar": 1.78,
+    "priority": 2.3
+   },
+   {
+    "rank": 10,
+    "name": "容易脏、粘毛",
+    "count": 8,
+    "ofReviews": 2.7,
+    "lowStar": 75.0,
+    "avgStar": 3.0,
+    "priority": 2.0
+   },
+   {
+    "rank": 11,
+    "name": "总体不满",
+    "count": 5,
+    "ofReviews": 1.7,
+    "lowStar": 100.0,
+    "avgStar": 1.8,
+    "priority": 1.7
+   },
+   {
+    "rank": 12,
+    "name": "颜色不对",
+    "count": 7,
+    "ofReviews": 2.3,
+    "lowStar": 57.1,
+    "avgStar": 3.43,
+    "priority": 1.3
+   },
+   {
+    "rank": 13,
+    "name": "不耐用、开裂掉渣",
+    "count": 4,
+    "ofReviews": 1.3,
+    "lowStar": 75.0,
+    "avgStar": 2.75,
+    "priority": 1.0
+   },
+   {
+    "rank": 14,
+    "name": "不好清洗",
+    "count": 3,
+    "ofReviews": 1.0,
+    "lowStar": 100.0,
+    "avgStar": 2.0,
+    "priority": 1.0
+   },
+   {
+    "rank": 15,
+    "name": "退货退款麻烦",
+    "count": 3,
+    "ofReviews": 1.0,
+    "lowStar": 100.0,
+    "avgStar": 1.0,
+    "priority": 1.0
+   },
+   {
+    "rank": 16,
+    "name": "洗后变形、掉毛",
+    "count": 2,
+    "ofReviews": 0.7,
+    "lowStar": 100.0,
+    "avgStar": 2.0,
+    "priority": 0.7
+   },
+   {
+    "rank": 17,
+    "name": "少发、发错",
+    "count": 1,
+    "ofReviews": 0.3,
+    "lowStar": 100.0,
+    "avgStar": 1.0,
+    "priority": 0.3
+   },
+   {
+    "rank": 18,
+    "name": "物流慢、包装破",
+    "count": 1,
+    "ofReviews": 0.3,
+    "lowStar": 100.0,
+    "avgStar": 1.0,
+    "priority": 0.3
+   },
+   {
+    "rank": 19,
+    "name": "到手有破损",
+    "count": 1,
+    "ofReviews": 0.3,
+    "lowStar": 100.0,
+    "avgStar": 2.0,
+    "priority": 0.3
+   },
+   {
+    "rank": 20,
+    "name": "发霉发黑",
+    "count": 1,
+    "ofReviews": 0.3,
+    "lowStar": 100.0,
+    "avgStar": 2.0,
+    "priority": 0.3
+   }
+  ],
+  "monthly": {
+   "months": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "n": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    22,
+    67,
+    91,
+    51,
+    43,
+    26
+   ],
+   "rows": [
+    {
+     "name": "不吸水、干得慢",
+     "total": 23,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      7,
+      4,
+      7,
+      1,
+      2
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      9.1,
+      10.4,
+      4.4,
+      13.7,
+      2.3,
+      7.7
+     ]
+    },
+    {
+     "name": "尺寸比想的小",
+     "total": 19,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5,
+      8,
+      1,
+      2,
+      2
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4.5,
+      7.5,
+      8.8,
+      2.0,
+      4.7,
+      7.7
+     ]
+    },
+    {
+     "name": "折痕压不平",
+     "total": 19,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      2,
+      2,
+      2,
+      3,
+      5
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      22.7,
+      3.0,
+      2.2,
+      3.9,
+      7.0,
+      19.2
+     ]
+    },
+    {
+     "name": "太薄、没脚感",
+     "total": 16,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      5,
+      6,
+      2,
+      1,
+      0
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      9.1,
+      7.5,
+      6.6,
+      3.9,
+      2.3,
+      0.0
+     ]
+    },
+    {
+     "name": "会滑、垫子会跑",
+     "total": 12,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      3,
+      1,
+      3,
+      2
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.0,
+      4.5,
+      3.3,
+      2.0,
+      7.0,
+      7.7
+     ]
+    },
+    {
+     "name": "看着廉价、做工差",
+     "total": 11,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      4,
+      3,
+      1,
+      1
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4.5,
+      1.5,
+      4.4,
+      5.9,
+      2.3,
+      3.8
+     ]
+    },
+    {
+     "name": "和视频或图片不一样",
+     "total": 9,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4.5,
+      3.0,
+      2.2,
+      2.0,
+      4.7,
+      3.8
+     ]
+    },
+    {
+     "name": "偏贵、不值",
+     "total": 9,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      2,
+      1,
+      3,
+      0
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      9.1,
+      1.5,
+      2.2,
+      2.0,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "name": "有异味",
+     "total": 9,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      1,
+      1,
+      2,
+      2
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      13.6,
+      0.0,
+      1.1,
+      2.0,
+      4.7,
+      7.7
+     ]
+    },
+    {
+     "name": "容易脏、粘毛",
+     "total": 8,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4.5,
+      1.5,
+      1.1,
+      5.9,
+      2.3,
+      3.8
+     ]
+    },
+    {
+     "name": "颜色不对",
+     "total": 7,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      2,
+      0,
+      1,
+      0
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4.5,
+      4.5,
+      2.2,
+      0.0,
+      2.3,
+      0.0
+     ]
+    },
+    {
+     "name": "总体不满",
+     "total": 5,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      1,
+      1,
+      0
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.0,
+      1.5,
+      2.2,
+      2.0,
+      2.3,
+      0.0
+     ]
+    },
+    {
+     "name": "不耐用、开裂掉渣",
+     "total": 4,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      0
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.0,
+      0.0,
+      2.2,
+      2.0,
+      2.3,
+      0.0
+     ]
+    },
+    {
+     "name": "不好清洗",
+     "total": 3,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4.5,
+      3.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "退货退款麻烦",
+     "total": 3,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.0,
+      3.0,
+      0.0,
+      0.0,
+      2.3,
+      0.0
+     ]
+    },
+    {
+     "name": "洗后变形、掉毛",
+     "total": 2,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.0,
+      0.0,
+      1.1,
+      0.0,
+      2.3,
+      0.0
+     ]
+    }
+   ],
+   "sparse": 6
+  }
+ }
+}

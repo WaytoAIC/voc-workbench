@@ -1,0 +1,2985 @@
+{
+ "asOf": "2026-12-10",
+ "window": "近 90 天",
+ "source": "带货视频和口播脚本：FastMoss；视频评论区：TikHub（每条视频第一页，最多 30 条）",
+ "note": "共 58 条带货视频、63 条视频评论。带货视频评论区普遍冷清（投流视频尤其），内容评论的条数远少于商品评论，占比只看方向。",
+ "labeled": true,
+ "tags": [
+  "求链接、想买",
+  "已买说好",
+  "纯夸、互动",
+  "买前疑问",
+  "质疑不信",
+  "已买说差",
+  "无关"
+ ],
+ "tagPolarity": {
+  "求链接、想买": "pos",
+  "已买说好": "pos",
+  "纯夸、互动": "pos",
+  "买前疑问": "neutral",
+  "质疑不信": "neg",
+  "已买说差": "neg",
+  "无关": "skip"
+ },
+ "commentTags": {
+  "纯夸、互动": 32,
+  "买前疑问": 6,
+  "已买说好": 1,
+  "求链接、想买": 5,
+  "无关": 7,
+  "质疑不信": 8,
+  "已买说差": 4
+ },
+ "order": [
+  "1732179223317025413",
+  "1732174754982105693",
+  "1732228681812054491",
+  "1731079036283818499"
+ ],
+ "products": {
+  "1731079036283818499": {
+   "pid": "1731079036283818499",
+   "name": "jack ma · PVC 防滑地垫",
+   "brand": "jack ma shopping",
+   "own": false,
+   "summary": {
+    "videos": 14,
+    "videoTotal90d": 122,
+    "plays": 32577,
+    "gmv": 2074.85,
+    "units": 130,
+    "adShare": 86,
+    "medianDur": 15,
+    "langs": {
+     "en": 5,
+     "es": 8,
+     "其他": 1
+    },
+    "scripts": 0,
+    "commentCountPlatform": 18,
+    "commentsPulled": 11,
+    "topClaims": [
+     [
+      "防滑不跑",
+      11
+     ],
+     [
+      "便宜划算",
+      1
+     ],
+     [
+      "好清洗",
+      1
+     ],
+     [
+      "搓脚刷好用",
+      1
+     ]
+    ],
+    "commentTags": {
+     "纯夸、互动": 9,
+     "买前疑问": 1,
+     "已买说好": 1
+    },
+    "askLinkShare": 0
+   },
+   "videos": [
+    {
+     "id": "7684478697465793823",
+     "creator": "达人276",
+     "plays": 3929,
+     "likes": 16,
+     "commentCount": 0,
+     "shares": 1,
+     "gmv": 706.98,
+     "units": 38,
+     "isAd": false,
+     "dur": 26,
+     "caption": "#TikTokShopBackToSchool #dealsforyoudays ##viral",
+     "url": "https://www.tiktok.com/@_/video/7684478697465793823",
+     "published": "2026-09-12",
+     "script": "",
+     "hasScript": true,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "只有返校促销标签、无文案口播，纯蹭流量标签的带货视频。",
+     "hook": "",
+     "lang": "en",
+     "claims": [
+      "便宜划算"
+     ]
+    },
+    {
+     "id": "7695566271672274206",
+     "creator": "达人277",
+     "plays": 3568,
+     "likes": 29,
+     "commentCount": 2,
+     "shares": 2,
+     "gmv": 547.08,
+     "units": 32,
+     "isAd": true,
+     "dur": 36,
+     "caption": "Alfombra plástica para la bañera 🛀 #tiktokshop #baño #bañera",
+     "url": "https://www.tiktok.com/@_/video/7695566271672274206",
+     "published": "2026-10-12",
+     "script": "",
+     "hasScript": true,
+     "comments": [
+      {
+       "text": "APARTE DE ÙTIL ESTA BELLISIMO 🥰🥰🥰",
+       "likes": 1,
+       "zh": "不但实用还很漂亮",
+       "tag": "纯夸、互动"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "西班牙语展示浴缸塑料垫，靠场景和标签种草，几乎无卖点讲解。",
+     "hook": "",
+     "lang": "es",
+     "claims": []
+    },
+    {
+     "id": "7701810425452596493",
+     "creator": "达人278",
+     "plays": 2900,
+     "likes": 6,
+     "commentCount": 5,
+     "shares": 7,
+     "gmv": 140.8,
+     "units": 9,
+     "isAd": true,
+     "dur": 12,
+     "caption": "Tapete antiderrapante para bañera #bathroommat #bathroomessentials #showermat #tiktokshopblackfriday @某人",
+     "url": "https://www.tiktok.com/@_/video/7701810425452596493",
+     "published": "2026-10-29",
+     "script": "",
+     "hasScript": true,
+     "comments": [
+      {
+       "text": "Bastante bueno, me encanta",
+       "likes": 0,
+       "zh": "挺好的，我很喜欢",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "Que chévere está así no resbala uno",
+       "likes": 0,
+       "zh": "真不错，这样就不会滑倒",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "muy bueno para evitar las caidas",
+       "likes": 0,
+       "zh": "防摔很有用",
+       "tag": "纯夸、互动"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "西语介绍浴缸防滑垫，挂黑五标签引流，主打防滑不摔。",
+     "hook": "",
+     "lang": "es",
+     "claims": [
+      "防滑不跑"
+     ]
+    },
+    {
+     "id": "7711232646336007437",
+     "creator": "达人279",
+     "plays": 5799,
+     "likes": 12,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 102.4,
+     "units": 8,
+     "isAd": true,
+     "dur": 14,
+     "caption": "Wet floor? Suction cups + drain holes. Tap to shop.\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#fyp #foryourpage #TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7711232646336007437",
+     "published": "2026-11-23",
+     "script": "",
+     "hasScript": true,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "英语口播痛点开场：地面湿滑，介绍吸盘和排水孔设计引导下单。",
+     "hook": "浴室地面湿滑？",
+     "lang": "en",
+     "claims": [
+      "防滑不跑",
+      "好清洗"
+     ]
+    },
+    {
+     "id": "7711167077003939085",
+     "creator": "达人280",
+     "plays": 2932,
+     "likes": 10,
+     "commentCount": 2,
+     "shares": 0,
+     "gmv": 89.6,
+     "units": 7,
+     "isAd": true,
+     "dur": 24,
+     "caption": "Dale más seguridad a tu baño con esta alfombra antideslizante para bañera. Su diseño ayuda a evitar resbalones y proporciona mayor estabilidad al ducharte👌#paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii #tiktokshopblackfriday ##NonSlipBathMat #AlfombraAntideslizante #AccesoriosDeBaño",
+     "url": "https://www.tiktok.com/@_/video/7711167077003939085",
+     "published": "2026-11-23",
+     "script": "",
+     "hasScript": false,
+     "comments": [
+      {
+       "text": "Precio",
+       "likes": 1,
+       "zh": "问价格多少",
+       "tag": "买前疑问"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "西语讲解防滑浴缸垫避免摔倒、洗澡更稳，黑五促销引流。",
+     "hook": "",
+     "lang": "es",
+     "claims": [
+      "防滑不跑"
+     ]
+    },
+    {
+     "id": "7707241249421446414",
+     "creator": "达人281",
+     "plays": 2322,
+     "likes": 14,
+     "commentCount": 4,
+     "shares": 1,
+     "gmv": 89.6,
+     "units": 7,
+     "isAd": true,
+     "dur": 13,
+     "caption": "Wet bathroom floor? Mat uses suction cups and drain holes. Tap to shop.\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#fyp #foryourpage #TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7707241249421446414",
+     "published": "2026-11-12",
+     "script": "",
+     "hasScript": false,
+     "comments": [
+      {
+       "text": "[Sticker] cool!",
+       "likes": 0,
+       "zh": "酷！",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "[Sticker] ",
+       "likes": 1,
+       "zh": "贴图",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "[Sticker] ❤️❤️❤️",
+       "likes": 1,
+       "zh": "❤️❤️❤️",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "[Sticker] 🤩😎🤩😎🤩😎🤩",
+       "likes": 1,
+       "zh": "🤩😎",
+       "tag": "纯夸、互动"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "同款文案强调吸盘加排水孔解决湿地问题，黑五网一促销引流。",
+     "hook": "浴室地面湿滑？",
+     "lang": "en",
+     "claims": [
+      "防滑不跑"
+     ]
+    },
+    {
+     "id": "7693445036024859935",
+     "creator": "达人282",
+     "plays": 86,
+     "likes": 2,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 68.79,
+     "units": 4,
+     "isAd": false,
+     "dur": 13,
+     "caption": "Every day use #showermat #mat #antislip",
+     "url": "https://www.tiktok.com/@_/video/7693445036024859935",
+     "published": "2026-10-06",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "英语简单展示日常使用的防滑淋浴垫，无讲解。",
+     "hook": "",
+     "lang": "en",
+     "claims": [
+      "防滑不跑"
+     ]
+    },
+    {
+     "id": "7714125069806603533",
+     "creator": "达人283",
+     "plays": 1402,
+     "likes": 6,
+     "commentCount": 1,
+     "shares": 2,
+     "gmv": 51.2,
+     "units": 4,
+     "isAd": true,
+     "dur": 15,
+     "caption": "¿Buscas un accesorio práctico para tu baño? 🛁 Este tapete rectangular de vinilo cuenta con diseño moderno de lunares, ventosas de sujeción en la base, orificios de drenaje y superficie antideslizante. Es una opción funcional para colocar frente a la ducha, para mayor estabilidad al usar tu espacio de baño. Agrega el tuyo al carrito hoy mismo.\n\nEl color, el tamaño, la textura y el rendimiento pueden variar según el producto y el uso.\n\n#accesoriosdebaño #tapetedebaño #TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7714125069806603533",
+     "published": "2026-12-01",
+     "script": "",
+     "hasScript": false,
+     "comments": [
+      {
+       "text": "🥰🥰🥰",
+       "likes": 0,
+       "zh": "🥰🥰🥰",
+       "tag": "纯夸、互动"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "西语详细介绍圆点PVC垫：吸盘、排水孔、防滑面，催加购下单。",
+     "hook": "",
+     "lang": "es",
+     "claims": [
+      "防滑不跑"
+     ]
+    },
+    {
+     "id": "7711795381008354591",
+     "creator": "达人284",
+     "plays": 1283,
+     "likes": 18,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 51.2,
+     "units": 4,
+     "isAd": true,
+     "dur": 15,
+     "caption": "#dadawiginfluencerreviewer pase nan ti charyo a",
+     "url": "https://www.tiktok.com/@_/video/7711795381008354591",
+     "published": "2026-11-25",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "海地克里奥尔语带货视频，展示小购物车里的商品，无具体卖点信息。",
+     "hook": "",
+     "lang": "其他",
+     "claims": []
+    },
+    {
+     "id": "7709194188943838477",
+     "creator": "达人278",
+     "plays": 1141,
+     "likes": 5,
+     "commentCount": 1,
+     "shares": 2,
+     "gmv": 51.2,
+     "units": 4,
+     "isAd": true,
+     "dur": 17,
+     "caption": "Respuesta a @某人 Tapete para baño antideslizante #bathroom #bathroommat #bathroomessentials #tiktokshopcreatorpicks",
+     "url": "https://www.tiktok.com/@_/video/7709194188943838477",
+     "published": "2026-11-18",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "回复网友评论，展示浴室防滑垫并引导点击购买。",
+     "hook": "回复网友提问",
+     "lang": "es",
+     "claims": [
+      "防滑不跑"
+     ]
+    },
+    {
+     "id": "7707685552262335757",
+     "creator": "达人287",
+     "plays": 1562,
+     "likes": 6,
+     "commentCount": 1,
+     "shares": 1,
+     "gmv": 51.2,
+     "units": 4,
+     "isAd": true,
+     "dur": 10,
+     "caption": "Baño mojado. Alfombra antideslizante. Toca para comprar.\n\nEl color, el tamaño, la textura y el rendimiento pueden variar según el producto y el uso.\n\n#fyp #foryourpage #TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7707685552262335757",
+     "published": "2026-11-13",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "展示湿滑浴室里铺上防滑垫的效果，点按购买，并附免责声明。",
+     "hook": "浴室湿滑摔倒",
+     "lang": "es",
+     "claims": [
+      "防滑不跑"
+     ]
+    },
+    {
+     "id": "7701813372827831565",
+     "creator": "达人278",
+     "plays": 1897,
+     "likes": 4,
+     "commentCount": 2,
+     "shares": 9,
+     "gmv": 44.8,
+     "units": 3,
+     "isAd": true,
+     "dur": 19,
+     "caption": "Tapete para baño para no resbalarse #tiktokshopcreatorpicks #bathessentials #bathroomdecor #bathtime #bathroom",
+     "url": "https://www.tiktok.com/@_/video/7701813372827831565",
+     "published": "2026-10-29",
+     "script": "",
+     "hasScript": false,
+     "comments": [
+      {
+       "text": "Yo lo uso y me encanta el masaje en los pies además de la seguridad que brinda al bañarse",
+       "likes": 0,
+       "zh": "我在用，脚感像按摩又防滑，洗澡很安心",
+       "tag": "已买说好"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "简单展示浴室防滑垫，主打不滑倒，挂带货标签引流。",
+     "hook": "",
+     "lang": "es",
+     "claims": [
+      "防滑不跑"
+     ]
+    },
+    {
+     "id": "7699268236365384974",
+     "creator": "达人285",
+     "plays": 2107,
+     "likes": 4,
+     "commentCount": 0,
+     "shares": 1,
+     "gmv": 41.6,
+     "units": 3,
+     "isAd": true,
+     "dur": 10,
+     "caption": "¡Mantén tu baño seguro y evita resbalones! Este tapete de vinilo antideslizante en color gris oscuro cuenta con ventosas de sujeción, orificios de drenaje y una práctica sección texturizada para masajear o exfoliar tus pies al ducharte. ¡Es el accesorio indispensable para el hogar!  ​Cómpralo aquí en TikTok Shop.  ​#TikTokShop #BañoSeguro #AccesoriosDeBaño #Antideslizante #HogarInteligente",
+     "url": "https://www.tiktok.com/@_/video/7699268236365384974",
+     "published": "2026-10-22",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "详述深灰色PVC防滑垫：吸盘固定、排水孔、纹理面可搓脚按摩，引导下单。",
+     "hook": "浴室防滑保安全",
+     "lang": "es",
+     "claims": [
+      "防滑不跑",
+      "搓脚刷好用"
+     ]
+    },
+    {
+     "id": "7714780987158252813",
+     "creator": "达人286",
+     "plays": 1649,
+     "likes": 4,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 38.4,
+     "units": 3,
+     "isAd": true,
+     "dur": 15,
+     "caption": "Shower mat slip? This one has suction cups and a drain hole. Tap to shop.\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#fyp #foryourpage #TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7714780987158252813",
+     "published": "2026-12-03",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "展示吸盘加排水孔的淋浴防滑垫，点按购物，附产品差异免责声明。",
+     "hook": "淋浴垫打滑？",
+     "lang": "en",
+     "claims": [
+      "防滑不跑"
+     ]
+    }
+   ],
+   "gap": [
+    {
+     "claim": "防滑不跑",
+     "videos": 11,
+     "ofVideos": 14,
+     "good": 13,
+     "bad": 11,
+     "badTags": [
+      [
+       "会滑、垫子会跑",
+       4
+      ],
+      [
+       "吸盘吸不住",
+       7
+      ]
+     ],
+     "reviews": 114
+    },
+    {
+     "claim": "便宜划算",
+     "videos": 1,
+     "ofVideos": 14,
+     "good": 5,
+     "bad": 1,
+     "badTags": [
+      [
+       "偏贵、不值",
+       1
+      ]
+     ],
+     "reviews": 114
+    },
+    {
+     "claim": "好清洗",
+     "videos": 1,
+     "ofVideos": 14,
+     "good": 2,
+     "bad": 0,
+     "badTags": [],
+     "reviews": 114
+    },
+    {
+     "claim": "搓脚刷好用",
+     "videos": 1,
+     "ofVideos": 14,
+     "good": 10,
+     "bad": 2,
+     "badTags": [
+      [
+       "硌脚、脚感怪",
+       2
+      ]
+     ],
+     "reviews": 114
+    }
+   ],
+   "comments": [
+    {
+     "text": "APARTE DE ÙTIL ESTA BELLISIMO 🥰🥰🥰",
+     "likes": 1,
+     "zh": "不但实用还很漂亮",
+     "tag": "纯夸、互动",
+     "video": "7695566271672274206"
+    },
+    {
+     "text": "Precio",
+     "likes": 1,
+     "zh": "问价格多少",
+     "tag": "买前疑问",
+     "video": "7711167077003939085"
+    },
+    {
+     "text": "[Sticker] ",
+     "likes": 1,
+     "zh": "贴图",
+     "tag": "纯夸、互动",
+     "video": "7707241249421446414"
+    },
+    {
+     "text": "[Sticker] ❤️❤️❤️",
+     "likes": 1,
+     "zh": "❤️❤️❤️",
+     "tag": "纯夸、互动",
+     "video": "7707241249421446414"
+    },
+    {
+     "text": "[Sticker] 🤩😎🤩😎🤩😎🤩",
+     "likes": 1,
+     "zh": "🤩😎",
+     "tag": "纯夸、互动",
+     "video": "7707241249421446414"
+    },
+    {
+     "text": "Bastante bueno, me encanta",
+     "likes": 0,
+     "zh": "挺好的，我很喜欢",
+     "tag": "纯夸、互动",
+     "video": "7701810425452596493"
+    },
+    {
+     "text": "Que chévere está así no resbala uno",
+     "likes": 0,
+     "zh": "真不错，这样就不会滑倒",
+     "tag": "纯夸、互动",
+     "video": "7701810425452596493"
+    },
+    {
+     "text": "muy bueno para evitar las caidas",
+     "likes": 0,
+     "zh": "防摔很有用",
+     "tag": "纯夸、互动",
+     "video": "7701810425452596493"
+    },
+    {
+     "text": "[Sticker] cool!",
+     "likes": 0,
+     "zh": "酷！",
+     "tag": "纯夸、互动",
+     "video": "7707241249421446414"
+    },
+    {
+     "text": "🥰🥰🥰",
+     "likes": 0,
+     "zh": "🥰🥰🥰",
+     "tag": "纯夸、互动",
+     "video": "7714125069806603533"
+    },
+    {
+     "text": "Yo lo uso y me encanta el masaje en los pies además de la seguridad que brinda al bañarse",
+     "likes": 0,
+     "zh": "我在用，脚感像按摩又防滑，洗澡很安心",
+     "tag": "已买说好",
+     "video": "7701813372827831565"
+    }
+   ],
+   "contentStage": {
+    "good": 10,
+    "bad": 0,
+    "talked": 11,
+    "n": 11,
+    "videos": 6,
+    "pos": [
+     [
+      "纯夸、互动",
+      9
+     ],
+     [
+      "已买说好",
+      1
+     ]
+    ],
+    "neg": []
+   }
+  },
+  "1732174754982105693": {
+   "pid": "1732174754982105693",
+   "name": "MAGLIN · 浴室地垫三件套",
+   "brand": "MAGLIN",
+   "own": false,
+   "summary": {
+    "videos": 15,
+    "videoTotal90d": 153,
+    "plays": 229284,
+    "gmv": 17887.09,
+    "units": 1043,
+    "adShare": 100,
+    "medianDur": 29,
+    "langs": {
+     "en": 15
+    },
+    "scripts": 0,
+    "commentCountPlatform": 35,
+    "commentsPulled": 16,
+    "topClaims": [
+     [
+      "吸水快干",
+      2
+     ],
+     [
+      "好清洗",
+      1
+     ]
+    ],
+    "commentTags": {
+     "求链接、想买": 1,
+     "无关": 5,
+     "质疑不信": 4,
+     "买前疑问": 4,
+     "已买说差": 2
+    },
+    "askLinkShare": 6
+   },
+   "videos": [
+    {
+     "id": "7691924057410833677",
+     "creator": "达人288",
+     "plays": 2233,
+     "likes": 1,
+     "commentCount": 0,
+     "shares": 3,
+     "gmv": 1880.47,
+     "units": 103,
+     "isAd": true,
+     "dur": 17,
+     "caption": "Bath mat 3 pack",
+     "url": "https://www.tiktok.com/@_/video/7691924057410833677",
+     "published": "2026-10-02",
+     "script": "",
+     "hasScript": true,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "仅展示浴室垫三件套，无文案细节。",
+     "hook": "",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7694141022342810893",
+     "creator": "达人160",
+     "plays": 12400,
+     "likes": 33,
+     "commentCount": 1,
+     "shares": 5,
+     "gmv": 1820.36,
+     "units": 102,
+     "isAd": true,
+     "dur": 38,
+     "caption": "so happy i found these ‼️ #bathroommats #bathroomdecor #bathroommat #showermat",
+     "url": "https://www.tiktok.com/@_/video/7694141022342810893",
+     "published": "2026-10-08",
+     "script": "",
+     "hasScript": true,
+     "comments": [
+      {
+       "text": "[Sticker] I need this",
+       "likes": 0,
+       "zh": "我需要这个",
+       "tag": "求链接、想买"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "表达发现这款浴室垫的惊喜，靠情绪感染带货。",
+     "hook": "挖到宝太开心",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7705139178807315726",
+     "creator": "达人160",
+     "plays": 21800,
+     "likes": 60,
+     "commentCount": 0,
+     "shares": 2,
+     "gmv": 1818.6,
+     "units": 126,
+     "isAd": true,
+     "dur": 40,
+     "caption": "i guess he found better 🙊 #bathroomdecor #bathroommats #bathroomrugs #showermat #bathmat",
+     "url": "https://www.tiktok.com/@_/video/7705139178807315726",
+     "published": "2026-11-07",
+     "script": "",
+     "hasScript": true,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "以'他找到了更好的'为梗展示地垫，暗示换垫后效果好",
+     "hook": "他有更好的选择?",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7692135555169078542",
+     "creator": "达人160",
+     "plays": 11300,
+     "likes": 15,
+     "commentCount": 2,
+     "shares": 8,
+     "gmv": 1783.52,
+     "units": 100,
+     "isAd": true,
+     "dur": 34,
+     "caption": "i found the right ones 💦🚽 #bathroommat #bathroomrug #showermat #bathroomdecor",
+     "url": "https://www.tiktok.com/@_/video/7692135555169078542",
+     "published": "2026-10-03",
+     "script": "",
+     "hasScript": true,
+     "comments": [
+      {
+       "text": "Where is the rap music huh",
+       "likes": 1,
+       "zh": "说唱音乐去哪了",
+       "tag": "无关"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "博主宣称找到心仪地垫，展示搭配效果",
+     "hook": "",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7685200798736862477",
+     "creator": "达人160",
+     "plays": 8755,
+     "likes": 22,
+     "commentCount": 2,
+     "shares": 0,
+     "gmv": 1483.65,
+     "units": 80,
+     "isAd": true,
+     "dur": 27,
+     "caption": "they are viral for a reason 💯 #bathroomrug #showermat #bathroommats #bathroomdecor #showermats",
+     "url": "https://www.tiktok.com/@_/video/7685200798736862477",
+     "published": "2026-09-14",
+     "script": "",
+     "hasScript": false,
+     "comments": [
+      {
+       "text": "Gng Wht happened to the music",
+       "likes": 3,
+       "zh": "音乐怎么了",
+       "tag": "无关"
+      },
+      {
+       "text": "mats not rugs",
+       "likes": 0,
+       "zh": "这是垫子不是地毯",
+       "tag": "无关"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "借'爆红有原因'带出热门地垫卖点",
+     "hook": "爆火是有原因的",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7691921077139770638",
+     "creator": "达人288",
+     "plays": 1788,
+     "likes": 1,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 1481.57,
+     "units": 80,
+     "isAd": true,
+     "dur": 20,
+     "caption": "Bath mats",
+     "url": "https://www.tiktok.com/@_/video/7691921077139770638",
+     "published": "2026-10-02",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "仅标题'浴室地垫'，简单展示产品",
+     "hook": "",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7683959229375352077",
+     "creator": "达人160",
+     "plays": 5600,
+     "likes": 19,
+     "commentCount": 1,
+     "shares": 0,
+     "gmv": 1283.59,
+     "units": 69,
+     "isAd": true,
+     "dur": 33,
+     "caption": "these bathroom mats are a game changer 🤯 🚽 #bathroommat #bathroommats #bathroomdecor #showermat #bathroomrug",
+     "url": "https://www.tiktok.com/@_/video/7683959229375352077",
+     "published": "2026-09-11",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "称这款地垫是'游戏规则改变者'，夸张带货",
+     "hook": "这垫子改变一切",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7686977995700964622",
+     "creator": "达人289",
+     "plays": 9830,
+     "likes": 14,
+     "commentCount": 0,
+     "shares": 3,
+     "gmv": 1070.06,
+     "units": 57,
+     "isAd": true,
+     "dur": 27,
+     "caption": "Favorite and simple bathroom mat #bathroom #bathmat #home",
+     "url": "https://www.tiktok.com/@_/video/7686977995700964622",
+     "published": "2026-09-19",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "展示自家最爱简约浴室地垫日常使用",
+     "hook": "",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7685199194335825165",
+     "creator": "达人160",
+     "plays": 3173,
+     "likes": 12,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 1068.09,
+     "units": 58,
+     "isAd": true,
+     "dur": 37,
+     "caption": "i didn’t know these rugs did all THIS ! 😳 🚽 #bathroomrug #showermat #bathroommats #bathroomdecor #showermats",
+     "url": "https://www.tiktok.com/@_/video/7685199194335825165",
+     "published": "2026-09-14",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "以'没想到地垫还能这样'反转展示多功能",
+     "hook": "地垫还能这样?",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7696275337511963917",
+     "creator": "达人160",
+     "plays": 4871,
+     "likes": 19,
+     "commentCount": 0,
+     "shares": 2,
+     "gmv": 1035.4,
+     "units": 58,
+     "isAd": true,
+     "dur": 36,
+     "caption": "i found my new bathroom item 🙂 #bathroommat #bathroomdecor #showermat #bathroomrug",
+     "url": "https://www.tiktok.com/@_/video/7696275337511963917",
+     "published": "2026-10-14",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "分享新入手浴室地垫，展示使用场景",
+     "hook": "",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7707688176151743775",
+     "creator": "达人290",
+     "plays": 51400,
+     "likes": 97,
+     "commentCount": 8,
+     "shares": 22,
+     "gmv": 923.8,
+     "units": 64,
+     "isAd": true,
+     "dur": 18,
+     "caption": "Quick absorbing bathroom Mats #bathroomfinds #bathroommat #tiktokshopblackfridaysale",
+     "url": "https://www.tiktok.com/@_/video/7707688176151743775",
+     "published": "2026-11-14",
+     "script": "",
+     "hasScript": true,
+     "comments": [
+      {
+       "text": "Cap. They stay soaked with water",
+       "likes": 2,
+       "zh": "吹牛吧，它们会一直湿着泡水",
+       "tag": "质疑不信"
+      },
+      {
+       "text": "How long do they take to dry",
+       "likes": 1,
+       "zh": "要多久才能干",
+       "tag": "买前疑问"
+      },
+      {
+       "text": "Are they washable?",
+       "likes": 0,
+       "zh": "可以洗吗",
+       "tag": "买前疑问"
+      },
+      {
+       "text": "so why don't you just dry off while you're standing in the tub that's what normal people do",
+       "likes": 0,
+       "zh": "正常人直接站在浴缸里擦干不就行了",
+       "tag": "无关"
+      },
+      {
+       "text": "Don't believe that. I ordered this about 2months ago. THAT SHIT GET WET... FRFR",
+       "likes": 0,
+       "zh": "不信，我两个月前买的，真的会湿透",
+       "tag": "已买说差"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "短视频展示地垫快速吸水，蹭黑五促销标签引导下单",
+     "hook": "吸水有多快？",
+     "lang": "en",
+     "claims": [
+      "吸水快干"
+     ]
+    },
+    {
+     "id": "7701550171301088526",
+     "creator": "达人160",
+     "plays": 7644,
+     "likes": 20,
+     "commentCount": 1,
+     "shares": 3,
+     "gmv": 898.8,
+     "units": 56,
+     "isAd": true,
+     "dur": 29,
+     "caption": "why is he doing this 😂😂 #bathroomrug #bathroommat #bathroomdecor #showermat",
+     "url": "https://www.tiktok.com/@_/video/7701550171301088526",
+     "published": "2026-10-28",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "搞笑情景视频，男主在地垫上反复做奇怪动作博眼球带货",
+     "hook": "他为啥这么做？",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7708114825175371022",
+     "creator": "达人290",
+     "plays": 43400,
+     "likes": 68,
+     "commentCount": 4,
+     "shares": 19,
+     "gmv": 744.3,
+     "units": 53,
+     "isAd": true,
+     "dur": 21,
+     "caption": "Never seen anything like it #shower #bathroomfinds #tiktokshopblackfridaysale #bathmat",
+     "url": "https://www.tiktok.com/@_/video/7708114825175371022",
+     "published": "2026-11-15",
+     "script": "",
+     "hasScript": false,
+     "comments": [
+      {
+       "text": "Where the water going",
+       "likes": 1,
+       "zh": "水都去哪了",
+       "tag": "质疑不信"
+      },
+      {
+       "text": "It’s always that one thread that be everywhere",
+       "likes": 1,
+       "zh": "总有一根线头到处跑",
+       "tag": "已买说差"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "猎奇口吻展示少见的地垫，蹭黑五促销标签促下单",
+     "hook": "从没见过这种垫",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7694131981923159309",
+     "creator": "达人256",
+     "plays": 37000,
+     "likes": 48,
+     "commentCount": 16,
+     "shares": 8,
+     "gmv": 518.68,
+     "units": 31,
+     "isAd": true,
+     "dur": 16,
+     "caption": "Clean these quick dry bath mats while they’re still on the floor. No machine washing nasty bathroom rugs anymore!  #bathroom #homeessentials",
+     "url": "https://www.tiktok.com/@_/video/7694131981923159309",
+     "published": "2026-10-08",
+     "script": "",
+     "hasScript": false,
+     "comments": [
+      {
+       "text": "They giving car mats 😂😂",
+       "likes": 2,
+       "zh": "这看着像汽车脚垫",
+       "tag": "质疑不信"
+      },
+      {
+       "text": "Look like inside your car mat",
+       "likes": 0,
+       "zh": "看起来像车里脚垫",
+       "tag": "质疑不信"
+      },
+      {
+       "text": "are they slip resistant?",
+       "likes": 0,
+       "zh": "防滑吗",
+       "tag": "买前疑问"
+      },
+      {
+       "text": "can they go in washer",
+       "likes": 0,
+       "zh": "可以放进洗衣机吗",
+       "tag": "买前疑问"
+      },
+      {
+       "text": "I'd rather wash mine.",
+       "likes": 6,
+       "zh": "我宁愿用我自己的（直接洗）",
+       "tag": "无关"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "演示铺在原地直接冲洗快干地垫，强调不用机洗脏浴室毯",
+     "hook": "再也不用机洗脏垫",
+     "lang": "en",
+     "claims": [
+      "好清洗",
+      "吸水快干"
+     ]
+    },
+    {
+     "id": "7715128344655793421",
+     "creator": "达人291",
+     "plays": 8090,
+     "likes": 20,
+     "commentCount": 0,
+     "shares": 4,
+     "gmv": 76.2,
+     "units": 6,
+     "isAd": true,
+     "dur": 36,
+     "caption": "These look great! #tiktokshop #bathroommat #bathroomdecor",
+     "url": "https://www.tiktok.com/@_/video/7715128344655793421",
+     "published": "2026-12-04",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "简短展示地垫外观好看，配浴室装饰标签引流",
+     "hook": "",
+     "lang": "en",
+     "claims": []
+    }
+   ],
+   "gap": [
+    {
+     "claim": "吸水快干",
+     "videos": 2,
+     "ofVideos": 15,
+     "good": 30,
+     "bad": 17,
+     "badTags": [
+      [
+       "不吸水、干得慢",
+       17
+      ]
+     ],
+     "reviews": 213
+    },
+    {
+     "claim": "好清洗",
+     "videos": 1,
+     "ofVideos": 15,
+     "good": 12,
+     "bad": 19,
+     "badTags": [
+      [
+       "不好清洗",
+       7
+      ],
+      [
+       "容易脏、粘毛",
+       12
+      ]
+     ],
+     "reviews": 213
+    }
+   ],
+   "comments": [
+    {
+     "text": "I'd rather wash mine.",
+     "likes": 6,
+     "zh": "我宁愿用我自己的（直接洗）",
+     "tag": "无关",
+     "video": "7694131981923159309"
+    },
+    {
+     "text": "Gng Wht happened to the music",
+     "likes": 3,
+     "zh": "音乐怎么了",
+     "tag": "无关",
+     "video": "7685200798736862477"
+    },
+    {
+     "text": "Cap. They stay soaked with water",
+     "likes": 2,
+     "zh": "吹牛吧，它们会一直湿着泡水",
+     "tag": "质疑不信",
+     "video": "7707688176151743775"
+    },
+    {
+     "text": "They giving car mats 😂😂",
+     "likes": 2,
+     "zh": "这看着像汽车脚垫",
+     "tag": "质疑不信",
+     "video": "7694131981923159309"
+    },
+    {
+     "text": "Where is the rap music huh",
+     "likes": 1,
+     "zh": "说唱音乐去哪了",
+     "tag": "无关",
+     "video": "7692135555169078542"
+    },
+    {
+     "text": "How long do they take to dry",
+     "likes": 1,
+     "zh": "要多久才能干",
+     "tag": "买前疑问",
+     "video": "7707688176151743775"
+    },
+    {
+     "text": "Where the water going",
+     "likes": 1,
+     "zh": "水都去哪了",
+     "tag": "质疑不信",
+     "video": "7708114825175371022"
+    },
+    {
+     "text": "It’s always that one thread that be everywhere",
+     "likes": 1,
+     "zh": "总有一根线头到处跑",
+     "tag": "已买说差",
+     "video": "7708114825175371022"
+    },
+    {
+     "text": "[Sticker] I need this",
+     "likes": 0,
+     "zh": "我需要这个",
+     "tag": "求链接、想买",
+     "video": "7694141022342810893"
+    },
+    {
+     "text": "mats not rugs",
+     "likes": 0,
+     "zh": "这是垫子不是地毯",
+     "tag": "无关",
+     "video": "7685200798736862477"
+    },
+    {
+     "text": "Are they washable?",
+     "likes": 0,
+     "zh": "可以洗吗",
+     "tag": "买前疑问",
+     "video": "7707688176151743775"
+    },
+    {
+     "text": "so why don't you just dry off while you're standing in the tub that's what normal people do",
+     "likes": 0,
+     "zh": "正常人直接站在浴缸里擦干不就行了",
+     "tag": "无关",
+     "video": "7707688176151743775"
+    },
+    {
+     "text": "Don't believe that. I ordered this about 2months ago. THAT SHIT GET WET... FRFR",
+     "likes": 0,
+     "zh": "不信，我两个月前买的，真的会湿透",
+     "tag": "已买说差",
+     "video": "7707688176151743775"
+    },
+    {
+     "text": "Look like inside your car mat",
+     "likes": 0,
+     "zh": "看起来像车里脚垫",
+     "tag": "质疑不信",
+     "video": "7694131981923159309"
+    },
+    {
+     "text": "are they slip resistant?",
+     "likes": 0,
+     "zh": "防滑吗",
+     "tag": "买前疑问",
+     "video": "7694131981923159309"
+    },
+    {
+     "text": "can they go in washer",
+     "likes": 0,
+     "zh": "可以放进洗衣机吗",
+     "tag": "买前疑问",
+     "video": "7694131981923159309"
+    }
+   ],
+   "contentStage": {
+    "good": 1,
+    "bad": 6,
+    "talked": 11,
+    "n": 16,
+    "videos": 6,
+    "pos": [
+     [
+      "求链接、想买",
+      1
+     ]
+    ],
+    "neg": [
+     [
+      "质疑不信",
+      4
+     ],
+     [
+      "已买说差",
+      2
+     ]
+    ]
+   }
+  },
+  "1732179223317025413": {
+   "pid": "1732179223317025413",
+   "name": "SmileEco · 硅藻泥薄地垫",
+   "brand": "SmileEco",
+   "own": true,
+   "summary": {
+    "videos": 15,
+    "videoTotal90d": 40,
+    "plays": 11410,
+    "gmv": 374.52,
+    "units": 39,
+    "adShare": 47,
+    "medianDur": 15,
+    "langs": {
+     "es": 8,
+     "en": 7
+    },
+    "scripts": 0,
+    "commentCountPlatform": 2,
+    "commentsPulled": 2,
+    "topClaims": [
+     [
+      "吸水快干",
+      11
+     ],
+     [
+      "防滑不跑",
+      9
+     ],
+     [
+      "好清洗",
+      7
+     ]
+    ],
+    "commentTags": {
+     "纯夸、互动": 2
+    },
+    "askLinkShare": 0
+   },
+   "videos": [
+    {
+     "id": "7689878650904186126",
+     "creator": "达人292",
+     "plays": 2289,
+     "likes": 4,
+     "commentCount": 0,
+     "shares": 2,
+     "gmv": 94.78,
+     "units": 10,
+     "isAd": true,
+     "dur": 15,
+     "caption": "Buscas una opción práctica para tus espacios del hogar? Esta alfombra de baño premium cuenta con respaldo de goma antideslizante, alta capacidad de absorción, diseño de secado rápido, es lavable a máquina y resistente al moho. Su diseño geométrico combina con cualquier estilo de decoración, se puede usar en la ducha, cocina, cuarto de lavado y más, y es muy fácil de limpiar. También es una excelente opción para regalar en fechas festivas. Toca para agregar al carrito y conseguir la tuya.\n\nEl color, el tamaño, la textura y el rendimiento pueden variar según el producto y el uso.\n\n#fyp #alfombra",
+     "url": "https://www.tiktok.com/@_/video/7689878650904186126",
+     "published": "2026-09-27",
+     "script": "",
+     "hasScript": true,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "西语长文案详述防滑橡胶底、高吸水速干、可机洗防霉、几何设计百搭，多场景可用",
+     "hook": "找实用的家用地垫？",
+     "lang": "es",
+     "claims": [
+      "吸水快干",
+      "防滑不跑",
+      "好清洗"
+     ]
+    },
+    {
+     "id": "7690590990075186445",
+     "creator": "达人293",
+     "plays": 561,
+     "likes": 4,
+     "commentCount": 1,
+     "shares": 0,
+     "gmv": 48.36,
+     "units": 5,
+     "isAd": true,
+     "dur": 15,
+     "caption": "🛁 Actualiza tus espacios del hogar con este tapete premium para superficies húmedas. Es ultra absorbente, cuenta con respaldo de goma antideslizante, y es resistente al moho. Se puede lavar a máquina, tiene un bonito diseño geométrico, y se limpia sin esfuerzo. Funciona perfectamente para la ducha, cocina, cuarto de lavado y más, además es una excelente opción para regalos en temporadas festivas. Añade al carrito para conseguir el tuyo.\n\nEl color, el tamaño, la textura y el rendimiento pueden variar según el producto y el uso.\n\n#fyp #tapetedebaño #esencialparahogar #alfombraantideslizante #Mor",
+     "url": "https://www.tiktok.com/@_/video/7690590990075186445",
+     "published": "2026-09-28",
+     "script": "",
+     "hasScript": true,
+     "comments": [
+      {
+       "text": "[Sticker] Muy bueno ❤️❤️❤️",
+       "likes": 1,
+       "zh": "很好 ❤️❤️❤️",
+       "tag": "纯夸、互动"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "西语文案介绍超吸水、防滑橡胶底、防霉可机洗的浴室垫，几何图案好搭配易清洗",
+     "hook": "升级你的浴室空间",
+     "lang": "es",
+     "claims": [
+      "吸水快干",
+      "防滑不跑",
+      "好清洗"
+     ]
+    },
+    {
+     "id": "7690076081885416718",
+     "creator": "达人292",
+     "plays": 606,
+     "likes": 1,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 41.08,
+     "units": 4,
+     "isAd": true,
+     "dur": 15,
+     "caption": "¿Buscas una opción práctica para tus espacios del hogar? 🛁 Este tapete premium cuenta con superficie ultra absorbente y secado rápido, respaldo de goma antideslizante, es resistente al moho y apto para lavado en máquina. Su diseño geométrico combina con cualquier estilo de decoración, y es muy fácil de limpiar. Funciona para colocar en la ducha, cocina, cuarto de lavado y otras zonas, además es una excelente opción de regalo para temporadas festivas. Consigue el tuyo tocando la tienda ahora.\n\nEl color, el tamaño, la textura y el rendimiento pueden variar según el producto y el uso.\n\n#fyp #tape",
+     "url": "https://www.tiktok.com/@_/video/7690076081885416718",
+     "published": "2026-09-27",
+     "script": "",
+     "hasScript": true,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "西语推广premium地垫：超吸水速干、防滑、可机洗防霉，几何设计百搭多场景，号召加购",
+     "hook": "想要实用家用地垫？",
+     "lang": "es",
+     "claims": [
+      "吸水快干",
+      "防滑不跑",
+      "好清洗"
+     ]
+    },
+    {
+     "id": "7703339430861360397",
+     "creator": "达人294",
+     "plays": 914,
+     "likes": 2,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 29,
+     "units": 3,
+     "isAd": true,
+     "dur": 15,
+     "caption": "Sick of stepping onto soggy bathroom mats that stay damp all day? This premium diatomite bath mat checks every box for your home. It’s ultra-absorbent, with a thin, low-profile design that fits under doors and in tight spaces. The rubber backing adds non-slip stability, perfect for use in showers, by kitchen sinks, or in laundry rooms. It’s machine washable, mildew-resistant, and simple to clean, with a sleek geometric pattern that blends with any decor. It also makes a great holiday gift for loved ones. Tap to shop to add this practical mat to your space.\n\nColor, size, texture, and performanc",
+     "url": "https://www.tiktok.com/@_/video/7703339430861360397",
+     "published": "2026-11-02",
+     "script": "",
+     "hasScript": true,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "英文文案铺陈硅藻土垫卖点：超吸水、薄、不挡门、防滑、机洗、几何图案百搭，适合送礼。",
+     "hook": "受够湿哒哒的地垫？",
+     "lang": "en",
+     "claims": [
+      "吸水快干",
+      "防滑不跑",
+      "好清洗"
+     ]
+    },
+    {
+     "id": "7705416310083030286",
+     "creator": "达人295",
+     "plays": 524,
+     "likes": 1,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 19.5,
+     "units": 2,
+     "isAd": false,
+     "dur": 11,
+     "caption": "Wet mat again. This dries quick with rubber backing. Tap to shop.\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#fyp #foryourpage #TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7705416310083030286",
+     "published": "2026-11-07",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "短视频文案直击湿垫痛点，主打快干加防滑背，黑五标签引流，附免责声明。",
+     "hook": "又是湿垫？",
+     "lang": "en",
+     "claims": [
+      "吸水快干",
+      "防滑不跑"
+     ]
+    },
+    {
+     "id": "7704308995934276878",
+     "creator": "达人296",
+     "plays": 453,
+     "likes": 1,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 19.5,
+     "units": 2,
+     "isAd": false,
+     "dur": 12,
+     "caption": "Wet feet? This quick-dry mat has non-slip back. Tap to shop.\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#fyp #foryourpage #TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7704308995934276878",
+     "published": "2026-11-04",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "极简文案从湿脚切入，承诺快干和防滑底，引导点击购买。",
+     "hook": "脚还是湿的？",
+     "lang": "en",
+     "claims": [
+      "吸水快干",
+      "防滑不跑"
+     ]
+    },
+    {
+     "id": "7701408000560385293",
+     "creator": "达人292",
+     "plays": 765,
+     "likes": 2,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 19.5,
+     "units": 2,
+     "isAd": true,
+     "dur": 15,
+     "caption": "¿Necesitas un tapete funcional para los espacios más usados de tu casa? 🧼 Este tapete de baño premium de SmileEco es delgado, de secado rápido y ultraabsorbente, cuenta con base de goma antideslizante y es resistente al moho. Puedes usarlo en la zona de la ducha, cocina, cuarto de lavado y muchos otros espacios. Su diseño geométrico combina con cualquier estilo de decoración, es lavable a máquina y muy fácil de limpiar. También es una excelente opción para regalar en temporadas de fiestas. Añádelo a tu carrito y hazte con el tuyo.\n\nEl color, el tamaño, la textura y el rendimiento pueden variar",
+     "url": "https://www.tiktok.com/@_/video/7701408000560385293",
+     "published": "2026-10-28",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "西语介绍SmileEco浴室垫：薄快干超吸水、防滑、防霉、机洗易清洁、几何图案百搭，还可送礼。",
+     "hook": "家里最常用的地方需要好垫",
+     "lang": "es",
+     "claims": [
+      "吸水快干",
+      "防滑不跑",
+      "好清洗"
+     ]
+    },
+    {
+     "id": "7706238845796289805",
+     "creator": "达人297",
+     "plays": 532,
+     "likes": 1,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 19.1,
+     "units": 2,
+     "isAd": false,
+     "dur": 14,
+     "caption": "Piso mojado tras la ducha. Alfombra fina seca rápido. Toca para comprar.\n\nEl color, el tamaño, la textura y el rendimiento pueden variar según el producto y el uso.\n\n#fyp #foryourpage #TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7706238845796289805",
+     "published": "2026-11-10",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "西语短文案讲淋浴后地面湿，薄垫快干，引导点击购买。",
+     "hook": "淋浴后地全湿了",
+     "lang": "es",
+     "claims": [
+      "吸水快干"
+     ]
+    },
+    {
+     "id": "7712357082158091550",
+     "creator": "达人298",
+     "plays": 560,
+     "likes": 1,
+     "commentCount": 0,
+     "shares": 2,
+     "gmv": 18.2,
+     "units": 2,
+     "isAd": false,
+     "dur": 6,
+     "caption": "#fyp #tiktokshop #tiktok",
+     "url": "https://www.tiktok.com/@_/video/7712357082158091550",
+     "published": "2026-11-26",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "只有fyp和tiktok标签的带货视频，无实质文案信息。",
+     "hook": "",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7708546336991218957",
+     "creator": "达人299",
+     "plays": 1097,
+     "likes": 0,
+     "commentCount": 0,
+     "shares": 3,
+     "gmv": 18.2,
+     "units": 2,
+     "isAd": false,
+     "dur": 13,
+     "caption": "Stepping onto a wet mat? This thin one dries fast. Tap to shop.\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#fyp #foryourpage #TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7708546336991218957",
+     "published": "2026-11-16",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "英文短文案从踩到湿垫的体验切入，强调薄且快干，引导下单。",
+     "hook": "踩到湿垫了？",
+     "lang": "en",
+     "claims": [
+      "吸水快干"
+     ]
+    },
+    {
+     "id": "7703610989656280334",
+     "creator": "达人292",
+     "plays": 627,
+     "likes": 3,
+     "commentCount": 0,
+     "shares": 1,
+     "gmv": 10,
+     "units": 1,
+     "isAd": false,
+     "dur": 15,
+     "caption": "Eleva el confort de tus espacios cotidianos con un accesorio práctico que no querrás que te falte 🧼. Este tapete de baño premium de SmileEco es delgado, absorbente y cuenta con respaldo de goma antideslizante. Es resistente al moho, se puede lavar a máquina y es muy fácil de limpiar. Funciona perfectamente en el baño, la ducha, la cocina o el cuarto de lavado. Su diseño geométrico combina con cualquier decoración, y es una excelente opción para regalar en temporadas de fiestas. Tap to shop y añádelo a tu carrito para disfrutar de sus funciones en tu hogar.\n\nEl color, el tamaño, la textura y el",
+     "url": "https://www.tiktok.com/@_/video/7703610989656280334",
+     "published": "2026-11-03",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "西语渲染日常舒适感，讲SmileEco薄吸水防滑、防霉可机洗易清洁、百搭且适合送礼。",
+     "hook": "提升日常舒适度",
+     "lang": "es",
+     "claims": [
+      "吸水快干",
+      "防滑不跑",
+      "好清洗"
+     ]
+    },
+    {
+     "id": "7700443301861788941",
+     "creator": "达人292",
+     "plays": 599,
+     "likes": 4,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 10,
+     "units": 1,
+     "isAd": true,
+     "dur": 15,
+     "caption": "¿Necesitas una tapeta que se adapte a todos tus espacios del hogar? 🧼 Esta tapeta de SmileEco es la opción práctica que estabas buscando. Ideal para usar en el baño, cocina, cuarto de lavado y más zonas de tu casa. Cuenta con respaldo de goma antideslizante, es resistente al moho, apta para lavadora y muy fácil de limpiar. Su diseño geométrico combina con cualquier decoración, además es delgada, absorbente y de secado rápido para el uso diario. También es una excelente opción para regalar en temporadas festivas. Toca para comprar y consigue la tuya.\n\nEl color, el tamaño, la textura y el rendim",
+     "url": "https://www.tiktok.com/@_/video/7700443301861788941",
+     "published": "2026-10-25",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "西语介绍 SmileEco 地垫，防滑胶底、抗霉可机洗、几何设计百搭、薄且吸水快干，适合多个空间。",
+     "hook": "家里每个空间都缺它？",
+     "lang": "es",
+     "claims": [
+      "防滑不跑",
+      "好清洗",
+      "吸水快干"
+     ]
+    },
+    {
+     "id": "7700264802890927374",
+     "creator": "达人302",
+     "plays": 603,
+     "likes": 4,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 9.7,
+     "units": 1,
+     "isAd": true,
+     "dur": 10,
+     "caption": "Todo el mundo me pregunta dónde saqué esto.\n\nEl color, el tamaño, la textura y el rendimiento pueden variar según el producto y el uso.\n\n#TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7700264802890927374",
+     "published": "2026-10-25",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "只说大家都问在哪买的，配黑五标签引关注，无具体卖点介绍。",
+     "hook": "大家都问我哪买的",
+     "lang": "es",
+     "claims": []
+    },
+    {
+     "id": "7709492577992527134",
+     "creator": "达人300",
+     "plays": 660,
+     "likes": 5,
+     "commentCount": 1,
+     "shares": 0,
+     "gmv": 9.1,
+     "units": 1,
+     "isAd": false,
+     "dur": 40,
+     "caption": "So much better #homeremodel",
+     "url": "https://www.tiktok.com/@_/video/7709492577992527134",
+     "published": "2026-11-18",
+     "script": "",
+     "hasScript": false,
+     "comments": [
+      {
+       "text": "😍😍😍",
+       "likes": 0,
+       "zh": "😍😍😍",
+       "tag": "纯夸、互动"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "英文一句'好太多了'配装修标签，展示改造效果，无细节描述。",
+     "hook": "",
+     "lang": "en",
+     "claims": []
+    },
+    {
+     "id": "7715107950959807758",
+     "creator": "达人301",
+     "plays": 620,
+     "likes": 0,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 8.5,
+     "units": 1,
+     "isAd": false,
+     "dur": 15,
+     "caption": "#fyp",
+     "url": "https://www.tiktok.com/@_/video/7715107950959807758",
+     "published": "2026-12-03",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "仅带 #fyp 标签，无文案无口播，靠视频画面本身展示产品。",
+     "hook": "",
+     "lang": "en",
+     "claims": []
+    }
+   ],
+   "gap": [
+    {
+     "claim": "吸水快干",
+     "videos": 11,
+     "ofVideos": 15,
+     "good": 85,
+     "bad": 32,
+     "badTags": [
+      [
+       "不吸水、干得慢",
+       32
+      ]
+     ],
+     "reviews": 290
+    },
+    {
+     "claim": "防滑不跑",
+     "videos": 9,
+     "ofVideos": 15,
+     "good": 38,
+     "bad": 1,
+     "badTags": [
+      [
+       "会滑、垫子会跑",
+       1
+      ]
+     ],
+     "reviews": 290
+    },
+    {
+     "claim": "好清洗",
+     "videos": 7,
+     "ofVideos": 15,
+     "good": 22,
+     "bad": 14,
+     "badTags": [
+      [
+       "容易脏、粘毛",
+       14
+      ]
+     ],
+     "reviews": 290
+    }
+   ],
+   "comments": [
+    {
+     "text": "[Sticker] Muy bueno ❤️❤️❤️",
+     "likes": 1,
+     "zh": "很好 ❤️❤️❤️",
+     "tag": "纯夸、互动",
+     "video": "7690590990075186445"
+    },
+    {
+     "text": "😍😍😍",
+     "likes": 0,
+     "zh": "😍😍😍",
+     "tag": "纯夸、互动",
+     "video": "7709492577992527134"
+    }
+   ],
+   "contentStage": {
+    "good": 2,
+    "bad": 0,
+    "talked": 2,
+    "n": 2,
+    "videos": 2,
+    "pos": [
+     [
+      "纯夸、互动",
+      2
+     ]
+    ],
+    "neg": []
+   }
+  },
+  "1732228681812054491": {
+   "pid": "1732228681812054491",
+   "name": "Ninssee · 浴室地垫三件套",
+   "brand": "Ninssee",
+   "own": false,
+   "summary": {
+    "videos": 14,
+    "videoTotal90d": 292,
+    "plays": 621389,
+    "gmv": 6092.2,
+    "units": 372,
+    "adShare": 86,
+    "medianDur": 15,
+    "langs": {
+     "en": 8,
+     "es": 6
+    },
+    "scripts": 0,
+    "commentCountPlatform": 56,
+    "commentsPulled": 34,
+    "topClaims": [
+     [
+      "防滑不跑",
+      14
+     ],
+     [
+      "吸水快干",
+      14
+     ],
+     [
+      "耐用",
+      11
+     ],
+     [
+      "尺寸合适",
+      2
+     ]
+    ],
+    "commentTags": {
+     "纯夸、互动": 21,
+     "无关": 2,
+     "买前疑问": 1,
+     "质疑不信": 4,
+     "求链接、想买": 4,
+     "已买说差": 2
+    },
+    "askLinkShare": 12
+   },
+   "videos": [
+    {
+     "id": "7698210966554545422",
+     "creator": "达人303",
+     "plays": 56500,
+     "likes": 345,
+     "commentCount": 8,
+     "shares": 3,
+     "gmv": 1691.84,
+     "units": 107,
+     "isAd": false,
+     "dur": 15,
+     "caption": "Upgrade your bathroom setup with this practical 3-piece modern rug set. Each mat features a non-slip rubber backing to stay securely positioned on smooth flooring. Constructed from durable material designed for quick drying, these mats make a great functional addition to your home. Tap to shop and add this useful household item to your collection.\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#bathroomessential #homegoodfind #TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7698210966554545422",
+     "published": "2026-10-19",
+     "script": "",
+     "hasScript": true,
+     "comments": [
+      {
+       "text": "❤️",
+       "likes": 0,
+       "zh": "❤️",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "🥰🥰🥰",
+       "likes": 1,
+       "zh": "🥰🥰🥰",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "😁",
+       "likes": 1,
+       "zh": "😁",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "😉😉😉😉😉😉😉😉",
+       "likes": 0,
+       "zh": "😉😉",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "😁😁😁",
+       "likes": 0,
+       "zh": "😁😁😁",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "🥰🥰🥰",
+       "likes": 0,
+       "zh": "🥰🥰🥰",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "🥰🥰🥰",
+       "likes": 0,
+       "zh": "🥰🥰🥰",
+       "tag": "纯夸、互动"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "英文介绍三件套现代地垫，防滑胶底、耐用快干，引导点击下单。",
+     "hook": "",
+     "lang": "en",
+     "claims": [
+      "防滑不跑",
+      "耐用",
+      "吸水快干"
+     ]
+    },
+    {
+     "id": "7687053740532141325",
+     "creator": "达人304",
+     "plays": 354900,
+     "likes": 828,
+     "commentCount": 12,
+     "shares": 314,
+     "gmv": 1183.9,
+     "units": 68,
+     "isAd": true,
+     "dur": 15,
+     "caption": "Dale un toque práctico a tu baño con este set de 3 piezas de alfombras de distintos tamaños. Cuentan con respaldo de goma antideslizante, son absorbentes, duraderas y de secado rápido para uso cotidiano en tu hogar. Toca para añadir al carrito y conseguir el tuyo.\n\nEl color, el tamaño, la textura y el rendimiento pueden variar según el producto y el uso.\n\n#fyp #alfombrasparabaño #articuloshogar #hogarpractico #Moras",
+     "url": "https://www.tiktok.com/@_/video/7687053740532141325",
+     "published": "2026-09-19",
+     "script": "",
+     "hasScript": true,
+     "comments": [
+      {
+       "text": "West los ángeles",
+       "likes": 1,
+       "zh": "西洛杉矶",
+       "tag": "无关"
+      },
+      {
+       "text": "Love the bathroom ❤️",
+       "likes": 1,
+       "zh": "喜欢这个浴室",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "Nimero 2 anvan Nimero 3 twazyem",
+       "likes": 1,
+       "zh": "第二张、第三张、第三名之类的排列评论",
+       "tag": "无关"
+      },
+      {
+       "text": "They look nice",
+       "likes": 1,
+       "zh": "看起来不错",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "🥰🥰🥰",
+       "likes": 1,
+       "zh": "🥰🥰🥰",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "🥰🥰🥰",
+       "likes": 1,
+       "zh": "🥰🥰🥰",
+       "tag": "纯夸、互动"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "西语介绍三件不同尺寸地垫套装，防滑、吸水、耐用快干，引导加购。",
+     "hook": "",
+     "lang": "es",
+     "claims": [
+      "防滑不跑",
+      "吸水快干",
+      "耐用",
+      "尺寸合适"
+     ]
+    },
+    {
+     "id": "7704132714169044237",
+     "creator": "达人305",
+     "plays": 40800,
+     "likes": 110,
+     "commentCount": 11,
+     "shares": 38,
+     "gmv": 697.5,
+     "units": 45,
+     "isAd": true,
+     "dur": 15,
+     "caption": "3PCS Modern Bathroom Rug Sets - Anti-Slip, Absorbent, Quick-Dry Diatomite-TRP Rectangle Rubber Backing Bath Mats, Durable Fall Prevention Indoor Home Bathroom Supplies\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7704132714169044237",
+     "published": "2026-11-04",
+     "script": "",
+     "hasScript": false,
+     "comments": [
+      {
+       "text": "How do you wash them? Don’t they get moldy?",
+       "likes": 0,
+       "zh": "怎么清洗？不会发霉吗？",
+       "tag": "买前疑问"
+      },
+      {
+       "text": "Ai",
+       "likes": 1,
+       "zh": "AI",
+       "tag": "质疑不信"
+      },
+      {
+       "text": "[Sticker] Added to cart",
+       "likes": 0,
+       "zh": "贴纸：已加入购物车",
+       "tag": "求链接、想买"
+      },
+      {
+       "text": "[Heartwarming][Heartwarming][Heartwarming]",
+       "likes": 1,
+       "zh": "[暖心][暖心][暖心]",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "[Perfect score][Perfect score][Perfect score]",
+       "likes": 1,
+       "zh": "[满分][满分][满分]",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "😁😁😁",
+       "likes": 0,
+       "zh": "😁😁😁",
+       "tag": "纯夸、互动"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "商品标题式文案，三件套硅藻土防滑吸水快干地垫，突出防跌倒卖点。",
+     "hook": "",
+     "lang": "en",
+     "claims": [
+      "防滑不跑",
+      "吸水快干",
+      "耐用"
+     ]
+    },
+    {
+     "id": "7697297169740614926",
+     "creator": "达人306",
+     "plays": 2060,
+     "likes": 5,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 343.9,
+     "units": 20,
+     "isAd": true,
+     "dur": 15,
+     "caption": "Upgrade your bathroom space with this practical 3 piece rug set. It features a non slip rubber backing, durable build, and fast drying design that works well for regular daily use. This set fits perfectly in bathrooms, entryways, and other indoor areas of your home. Tap to shop to get yours now.\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#bathroomessential #homegoods #TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7697297169740614926",
+     "published": "2026-10-17",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "英文介绍三件套地垫，防滑胶底、耐用、快干，适合浴室玄关等，引导购买。",
+     "hook": "",
+     "lang": "en",
+     "claims": [
+      "防滑不跑",
+      "耐用",
+      "吸水快干"
+     ]
+    },
+    {
+     "id": "7687318199662071054",
+     "creator": "达人307",
+     "plays": 5673,
+     "likes": 13,
+     "commentCount": 0,
+     "shares": 2,
+     "gmv": 280.12,
+     "units": 15,
+     "isAd": true,
+     "dur": 11,
+     "caption": "Renueva tu baño de forma sencilla con este práctico juego de 3 alfombras 🛁. Cuentan con respaldo de goma antideslizante, absorben agua eficazmente, son duraderas y se adaptan a cualquier estilo de decoración del hogar. Son un complemento funcional para tu espacio cotidiano. Toca para comprar y obtén el tuyo.\n\nEl color, el tamaño, la textura y el rendimiento pueden variar según el producto y el uso.\n\n#fyp #accesoriosdebaño #alfombrasdebaño #artículosparahogar #Moras",
+     "url": "https://www.tiktok.com/@_/video/7687318199662071054",
+     "published": "2026-09-20",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "西语介绍三件套浴室垫，强调防滑底、吸水耐用、百搭家居风格，引导点击购买。",
+     "hook": "三步翻新你的浴室",
+     "lang": "es",
+     "claims": [
+      "防滑不跑",
+      "吸水快干",
+      "耐用"
+     ]
+    },
+    {
+     "id": "7684399239983664398",
+     "creator": "达人308",
+     "plays": 38400,
+     "likes": 109,
+     "commentCount": 5,
+     "shares": 18,
+     "gmv": 277.67,
+     "units": 15,
+     "isAd": true,
+     "dur": 15,
+     "caption": "Looking for a practical addition to your bathroom setup? This 3 piece multi-size rug set is designed for regular household bathroom use. It has a nonslip rubber backing that keeps mats securely in place on smooth flooring. The water absorbent material is durable, and suited for daily home use. Tap to shop to add this handy home essential to your space.\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#bathroomessential #homeliving #bathmat #TikTokShopBackToSchool #Moras",
+     "url": "https://www.tiktok.com/@_/video/7684399239983664398",
+     "published": "2026-09-12",
+     "script": "",
+     "hasScript": false,
+     "comments": [
+      {
+       "text": "I gotta get this!!",
+       "likes": 0,
+       "zh": "我必须买这个！！",
+       "tag": "求链接、想买"
+      },
+      {
+       "text": "Difficult to clean!",
+       "likes": 1,
+       "zh": "很难清洗！",
+       "tag": "已买说差"
+      },
+      {
+       "text": "they not working the way they advertised it",
+       "likes": 0,
+       "zh": "用起来不像广告宣传的那样",
+       "tag": "已买说差"
+      },
+      {
+       "text": "[Tears of joy][Tears of joy][Tears of joy]",
+       "likes": 0,
+       "zh": "[笑哭][笑哭][笑哭]",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "😁😁😁",
+       "likes": 0,
+       "zh": "😁😁😁",
+       "tag": "纯夸、互动"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "英语介绍多尺寸三件套，讲防滑橡胶底在光滑地面稳固、吸水耐用，适合日常家用。",
+     "hook": "浴室缺一件实用好物？",
+     "lang": "en",
+     "claims": [
+      "防滑不跑",
+      "吸水快干",
+      "耐用",
+      "尺寸合适"
+     ]
+    },
+    {
+     "id": "7705863738607406349",
+     "creator": "达人309",
+     "plays": 9961,
+     "likes": 41,
+     "commentCount": 0,
+     "shares": 11,
+     "gmv": 262,
+     "units": 17,
+     "isAd": true,
+     "dur": 15,
+     "caption": "Refresh your bathroom with this functional 3-piece rug set built for everyday home use. 🧼 The set features a secure rubber backing that stays in place, supporting fall prevention on wet floors. Its absorbent, quick-dry material pulls moisture away to keep your space tidy. Durable construction works well for regular use in any indoor home bathroom. This simple addition fits right in with your existing bathroom setup and keeps your floors cleaner. Tap to shop and add this set to your space today.\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#fyp #",
+     "url": "https://www.tiktok.com/@_/video/7705863738607406349",
+     "published": "2026-11-09",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "英语介绍三件套日常实用，防滑底防摔倒，吸水速干保持地面干净，与现有浴室搭配。",
+     "hook": "一秒升级你的浴室",
+     "lang": "en",
+     "claims": [
+      "防滑不跑",
+      "吸水快干",
+      "耐用"
+     ]
+    },
+    {
+     "id": "7704163731370003725",
+     "creator": "达人310",
+     "plays": 5805,
+     "likes": 26,
+     "commentCount": 5,
+     "shares": 6,
+     "gmv": 262,
+     "units": 17,
+     "isAd": true,
+     "dur": 27,
+     "caption": "Alfombras de baño súper absorbentes con material de diatomita y base antideslizante, modernas y de secado rápido.👇🏻👇🏻 #bathmat #alfombrabaño #hogar #homegadgets #tiktokshop",
+     "url": "https://www.tiktok.com/@_/video/7704163731370003725",
+     "published": "2026-11-04",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "西语展示硅藻土浴室垫，突出强吸水、速干、防滑底和现代设计。",
+     "hook": "湿地板秒变干爽",
+     "lang": "es",
+     "claims": [
+      "吸水快干",
+      "防滑不跑"
+     ]
+    },
+    {
+     "id": "7689541030688853261",
+     "creator": "达人311",
+     "plays": 42700,
+     "likes": 199,
+     "commentCount": 8,
+     "shares": 54,
+     "gmv": 261.99,
+     "units": 17,
+     "isAd": true,
+     "dur": 15,
+     "caption": "Actualiza tu espacio de baño con este set de 3 alfombras funcionales y resistentes 🛁. Cuentan con respaldo de goma antideslizante, absorben agua de forma eficaz y están diseñadas para uso prolongado en tu hogar. Toca para añadir a tu carrito y conseguir el tuyo hoy.\n\nEl color, el tamaño, la textura y el rendimiento pueden variar según el producto y el uso.\n\n#fyp #accesoriosparabano #articulohogar #esencialparabaño #Moras",
+     "url": "https://www.tiktok.com/@_/video/7689541030688853261",
+     "published": "2026-09-26",
+     "script": "",
+     "hasScript": false,
+     "comments": [
+      {
+       "text": "me interesa a. donde lo. pidió y el costó",
+       "likes": 0,
+       "zh": "我很感兴趣，在哪买的，多少钱？",
+       "tag": "求链接、想买"
+      },
+      {
+       "text": "están padres!",
+       "likes": 1,
+       "zh": "很棒！",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "donde se consiguen",
+       "likes": 0,
+       "zh": "哪里能买到？",
+       "tag": "求链接、想买"
+      },
+      {
+       "text": "[Sticker] ",
+       "likes": 0,
+       "zh": "[贴纸]",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "Porque dice mala calidad cuando te pide escojer? hizo que me arrepintiera 😂😅",
+       "likes": 0,
+       "zh": "为什么选择时显示质量差？让我都有点后悔了 😂😅",
+       "tag": "质疑不信"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "西语介绍耐用的三件套，防滑橡胶底、有效吸水，长期家用，催促加购下单。",
+     "hook": "你的浴室该更新了",
+     "lang": "es",
+     "claims": [
+      "防滑不跑",
+      "吸水快干",
+      "耐用"
+     ]
+    },
+    {
+     "id": "7687000897280298254",
+     "creator": "达人312",
+     "plays": 3790,
+     "likes": 9,
+     "commentCount": 0,
+     "shares": 0,
+     "gmv": 237.9,
+     "units": 13,
+     "isAd": true,
+     "dur": 14,
+     "caption": "Stepping out of the shower, no soggy floor under my feet. These mats soak up water fast and stay put. Tap to shop.\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#fyp #foryourpage #tiktokshop #bathroommats #Moras",
+     "url": "https://www.tiktok.com/@_/video/7687000897280298254",
+     "published": "2026-09-19",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "英语从淋浴出来的场景切入，垫子快速吸水不打滑，脚下不再湿哒哒。",
+     "hook": "踩上去脚还是湿的？",
+     "lang": "en",
+     "claims": [
+      "吸水快干",
+      "防滑不跑"
+     ]
+    },
+    {
+     "id": "7709503197026602253",
+     "creator": "达人314",
+     "plays": 10900,
+     "likes": 13,
+     "commentCount": 0,
+     "shares": 19,
+     "gmv": 215.5,
+     "units": 14,
+     "isAd": true,
+     "dur": 15,
+     "caption": "Wet floor? Rug set absorbs water, anti-slip backing. Tap to shop.\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#fyp #foryourpage #TikTokShopBlackFriday #TikTokShopCyberMonday #Moras",
+     "url": "https://www.tiktok.com/@_/video/7709503197026602253",
+     "published": "2026-11-18",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "英语黑五促销口播，简短强调地湿问题，垫子吸水加防滑底，引导下单。",
+     "hook": "地面湿滑？",
+     "lang": "en",
+     "claims": [
+      "吸水快干",
+      "防滑不跑",
+      "便宜划算"
+     ]
+    },
+    {
+     "id": "7687977987370781966",
+     "creator": "达人313",
+     "plays": 29000,
+     "likes": 40,
+     "commentCount": 6,
+     "shares": 16,
+     "gmv": 195.88,
+     "units": 12,
+     "isAd": false,
+     "dur": 15,
+     "caption": "Upgrade your bathroom space with this practical 3-piece multi-size rug set. It features a nonslip rubber backing that keeps mats securely in place on your flooring. The set is water absorbent, durable, and suited for everyday bathroom use. This modern style pairs easily with most existing home decor. Tap to shop to add this useful home supply to your collection.\n\nColor, size, texture, and performance may vary depending on the product and how it is used.\n\n#bathroomessential #homegoods #bathmat #homeliving #Moras",
+     "url": "https://www.tiktok.com/@_/video/7687977987370781966",
+     "published": "2026-09-21",
+     "script": "",
+     "hasScript": false,
+     "comments": [
+      {
+       "text": "No way this is AI",
+       "likes": 1,
+       "zh": "不可能是AI做的吧",
+       "tag": "质疑不信"
+      },
+      {
+       "text": "good job nice",
+       "likes": 0,
+       "zh": "干得好，不错",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "Good to have in a bathroom",
+       "likes": 0,
+       "zh": "浴室里有这个很有用",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "Good product guys Clike order now",
+       "likes": 2,
+       "zh": "好产品，大家快点下单",
+       "tag": "纯夸、互动"
+      },
+      {
+       "text": "She never stepped back on it. Bad AI!",
+       "likes": 0,
+       "zh": "她从来没踩回去过，AI做得太假了！",
+       "tag": "质疑不信"
+      }
+     ],
+     "commentsPulled": true,
+     "zh": "英语介绍多尺寸三件套，防滑底稳固、吸水耐用，现代风格易搭配家装。",
+     "hook": "升级浴室空间",
+     "lang": "en",
+     "claims": [
+      "防滑不跑",
+      "吸水快干",
+      "耐用"
+     ]
+    },
+    {
+     "id": "7686748990007823630",
+     "creator": "达人315",
+     "plays": 10500,
+     "likes": 33,
+     "commentCount": 0,
+     "shares": 9,
+     "gmv": 91,
+     "units": 6,
+     "isAd": true,
+     "dur": 15,
+     "caption": "Actualiza tu espacio de baño con este práctico set de tres alfombras de tamaños variados. Cuentan con respaldo de goma que evita deslizamientos, absorben agua de forma eficaz y tienen un diseño moderno que se adapta a cualquier decoración del hogar. Son resistentes y adecuadas para uso diario en interiores. Añade el tuyo al carrito ahora mismo.\n\nEl color, el tamaño, la textura y el rendimiento pueden variar según el producto y el uso.\n\n#fyp #accesoriosdebaño #articuloparahogar #alfombradebaño #Moras",
+     "url": "https://www.tiktok.com/@_/video/7686748990007823630",
+     "published": "2026-09-18",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "西语图文介绍三件套浴室垫，强调橡胶防滑底、吸水、耐用、现代设计百搭，附免责声明。",
+     "hook": "",
+     "lang": "es",
+     "claims": [
+      "吸水快干",
+      "防滑不跑",
+      "耐用"
+     ]
+    },
+    {
+     "id": "7687863297772637453",
+     "creator": "达人283",
+     "plays": 10400,
+     "likes": 38,
+     "commentCount": 1,
+     "shares": 11,
+     "gmv": 91,
+     "units": 6,
+     "isAd": true,
+     "dur": 15,
+     "caption": "¿Quieres darle un toque práctico y moderno a tu baño? 🛁 Este set incluye 3 alfombras de diferentes tamaños con diseño actual. Cuenta con respaldo de goma antideslizante, es absorbente de agua, resistente y adecuado para uso diario en espacios interiores del hogar. Toca para comprar y conseguir el tuyo ahora.\n\nEl color, el tamaño, la textura y el rendimiento pueden variar según el producto y el uso.\n\n#accesoriosdebaño #alfombrasdebaño #artículosparahogar #hogar #Moras",
+     "url": "https://www.tiktok.com/@_/video/7687863297772637453",
+     "published": "2026-09-21",
+     "script": "",
+     "hasScript": false,
+     "comments": [],
+     "commentsPulled": false,
+     "zh": "西语推广三件套地垫，主打防滑橡胶底、吸水耐磨，不同尺寸适配日常家用，引导点击下单。",
+     "hook": "",
+     "lang": "es",
+     "claims": [
+      "吸水快干",
+      "防滑不跑",
+      "耐用"
+     ]
+    }
+   ],
+   "gap": [
+    {
+     "claim": "防滑不跑",
+     "videos": 14,
+     "ofVideos": 14,
+     "good": 12,
+     "bad": 1,
+     "badTags": [
+      [
+       "会滑、垫子会跑",
+       1
+      ]
+     ],
+     "reviews": 205
+    },
+    {
+     "claim": "吸水快干",
+     "videos": 14,
+     "ofVideos": 14,
+     "good": 10,
+     "bad": 7,
+     "badTags": [
+      [
+       "不吸水、干得慢",
+       7
+      ]
+     ],
+     "reviews": 205
+    },
+    {
+     "claim": "耐用",
+     "videos": 11,
+     "ofVideos": 14,
+     "good": 3,
+     "bad": 1,
+     "badTags": [
+      [
+       "不耐用、开裂掉渣",
+       1
+      ]
+     ],
+     "reviews": 205
+    },
+    {
+     "claim": "尺寸合适",
+     "videos": 2,
+     "ofVideos": 14,
+     "good": 7,
+     "bad": 6,
+     "badTags": [
+      [
+       "尺寸比想的小",
+       6
+      ]
+     ],
+     "reviews": 205
+    },
+    {
+     "claim": "便宜划算",
+     "videos": 1,
+     "ofVideos": 14,
+     "good": 4,
+     "bad": 5,
+     "badTags": [
+      [
+       "偏贵、不值",
+       5
+      ]
+     ],
+     "reviews": 205
+    }
+   ],
+   "comments": [
+    {
+     "text": "Good product guys Clike order now",
+     "likes": 2,
+     "zh": "好产品，大家快点下单",
+     "tag": "纯夸、互动",
+     "video": "7687977987370781966"
+    },
+    {
+     "text": "🥰🥰🥰",
+     "likes": 1,
+     "zh": "🥰🥰🥰",
+     "tag": "纯夸、互动",
+     "video": "7698210966554545422"
+    },
+    {
+     "text": "😁",
+     "likes": 1,
+     "zh": "😁",
+     "tag": "纯夸、互动",
+     "video": "7698210966554545422"
+    },
+    {
+     "text": "West los ángeles",
+     "likes": 1,
+     "zh": "西洛杉矶",
+     "tag": "无关",
+     "video": "7687053740532141325"
+    },
+    {
+     "text": "Love the bathroom ❤️",
+     "likes": 1,
+     "zh": "喜欢这个浴室",
+     "tag": "纯夸、互动",
+     "video": "7687053740532141325"
+    },
+    {
+     "text": "Nimero 2 anvan Nimero 3 twazyem",
+     "likes": 1,
+     "zh": "第二张、第三张、第三名之类的排列评论",
+     "tag": "无关",
+     "video": "7687053740532141325"
+    },
+    {
+     "text": "They look nice",
+     "likes": 1,
+     "zh": "看起来不错",
+     "tag": "纯夸、互动",
+     "video": "7687053740532141325"
+    },
+    {
+     "text": "🥰🥰🥰",
+     "likes": 1,
+     "zh": "🥰🥰🥰",
+     "tag": "纯夸、互动",
+     "video": "7687053740532141325"
+    },
+    {
+     "text": "🥰🥰🥰",
+     "likes": 1,
+     "zh": "🥰🥰🥰",
+     "tag": "纯夸、互动",
+     "video": "7687053740532141325"
+    },
+    {
+     "text": "Ai",
+     "likes": 1,
+     "zh": "AI",
+     "tag": "质疑不信",
+     "video": "7704132714169044237"
+    },
+    {
+     "text": "[Heartwarming][Heartwarming][Heartwarming]",
+     "likes": 1,
+     "zh": "[暖心][暖心][暖心]",
+     "tag": "纯夸、互动",
+     "video": "7704132714169044237"
+    },
+    {
+     "text": "[Perfect score][Perfect score][Perfect score]",
+     "likes": 1,
+     "zh": "[满分][满分][满分]",
+     "tag": "纯夸、互动",
+     "video": "7704132714169044237"
+    },
+    {
+     "text": "Difficult to clean!",
+     "likes": 1,
+     "zh": "很难清洗！",
+     "tag": "已买说差",
+     "video": "7684399239983664398"
+    },
+    {
+     "text": "están padres!",
+     "likes": 1,
+     "zh": "很棒！",
+     "tag": "纯夸、互动",
+     "video": "7689541030688853261"
+    },
+    {
+     "text": "No way this is AI",
+     "likes": 1,
+     "zh": "不可能是AI做的吧",
+     "tag": "质疑不信",
+     "video": "7687977987370781966"
+    },
+    {
+     "text": "❤️",
+     "likes": 0,
+     "zh": "❤️",
+     "tag": "纯夸、互动",
+     "video": "7698210966554545422"
+    },
+    {
+     "text": "😉😉😉😉😉😉😉😉",
+     "likes": 0,
+     "zh": "😉😉",
+     "tag": "纯夸、互动",
+     "video": "7698210966554545422"
+    },
+    {
+     "text": "😁😁😁",
+     "likes": 0,
+     "zh": "😁😁😁",
+     "tag": "纯夸、互动",
+     "video": "7698210966554545422"
+    },
+    {
+     "text": "🥰🥰🥰",
+     "likes": 0,
+     "zh": "🥰🥰🥰",
+     "tag": "纯夸、互动",
+     "video": "7698210966554545422"
+    },
+    {
+     "text": "🥰🥰🥰",
+     "likes": 0,
+     "zh": "🥰🥰🥰",
+     "tag": "纯夸、互动",
+     "video": "7698210966554545422"
+    },
+    {
+     "text": "How do you wash them? Don’t they get moldy?",
+     "likes": 0,
+     "zh": "怎么清洗？不会发霉吗？",
+     "tag": "买前疑问",
+     "video": "7704132714169044237"
+    },
+    {
+     "text": "[Sticker] Added to cart",
+     "likes": 0,
+     "zh": "贴纸：已加入购物车",
+     "tag": "求链接、想买",
+     "video": "7704132714169044237"
+    },
+    {
+     "text": "😁😁😁",
+     "likes": 0,
+     "zh": "😁😁😁",
+     "tag": "纯夸、互动",
+     "video": "7704132714169044237"
+    },
+    {
+     "text": "I gotta get this!!",
+     "likes": 0,
+     "zh": "我必须买这个！！",
+     "tag": "求链接、想买",
+     "video": "7684399239983664398"
+    },
+    {
+     "text": "they not working the way they advertised it",
+     "likes": 0,
+     "zh": "用起来不像广告宣传的那样",
+     "tag": "已买说差",
+     "video": "7684399239983664398"
+    },
+    {
+     "text": "[Tears of joy][Tears of joy][Tears of joy]",
+     "likes": 0,
+     "zh": "[笑哭][笑哭][笑哭]",
+     "tag": "纯夸、互动",
+     "video": "7684399239983664398"
+    },
+    {
+     "text": "😁😁😁",
+     "likes": 0,
+     "zh": "😁😁😁",
+     "tag": "纯夸、互动",
+     "video": "7684399239983664398"
+    },
+    {
+     "text": "me interesa a. donde lo. pidió y el costó",
+     "likes": 0,
+     "zh": "我很感兴趣，在哪买的，多少钱？",
+     "tag": "求链接、想买",
+     "video": "7689541030688853261"
+    },
+    {
+     "text": "donde se consiguen",
+     "likes": 0,
+     "zh": "哪里能买到？",
+     "tag": "求链接、想买",
+     "video": "7689541030688853261"
+    },
+    {
+     "text": "[Sticker] ",
+     "likes": 0,
+     "zh": "[贴纸]",
+     "tag": "纯夸、互动",
+     "video": "7689541030688853261"
+    },
+    {
+     "text": "Porque dice mala calidad cuando te pide escojer? hizo que me arrepintiera 😂😅",
+     "likes": 0,
+     "zh": "为什么选择时显示质量差？让我都有点后悔了 😂😅",
+     "tag": "质疑不信",
+     "video": "7689541030688853261"
+    },
+    {
+     "text": "good job nice",
+     "likes": 0,
+     "zh": "干得好，不错",
+     "tag": "纯夸、互动",
+     "video": "7687977987370781966"
+    },
+    {
+     "text": "Good to have in a bathroom",
+     "likes": 0,
+     "zh": "浴室里有这个很有用",
+     "tag": "纯夸、互动",
+     "video": "7687977987370781966"
+    },
+    {
+     "text": "She never stepped back on it. Bad AI!",
+     "likes": 0,
+     "zh": "她从来没踩回去过，AI做得太假了！",
+     "tag": "质疑不信",
+     "video": "7687977987370781966"
+    }
+   ],
+   "contentStage": {
+    "good": 25,
+    "bad": 6,
+    "talked": 32,
+    "n": 34,
+    "videos": 6,
+    "pos": [
+     [
+      "纯夸、互动",
+      21
+     ],
+     [
+      "求链接、想买",
+      4
+     ]
+    ],
+    "neg": [
+     [
+      "质疑不信",
+      4
+     ],
+     [
+      "已买说差",
+      2
+     ]
+    ]
+   }
+  }
+ },
+ "vs": [
+  {
+   "pid": "1732179223317025413",
+   "name": "SmileEco · 硅藻泥薄地垫",
+   "own": true,
+   "videos": 15,
+   "videoTotal90d": 40,
+   "plays": 11410,
+   "gmv": 374.52,
+   "units": 39,
+   "adShare": 47,
+   "medianDur": 15,
+   "langs": {
+    "es": 8,
+    "en": 7
+   },
+   "scripts": 0,
+   "commentCountPlatform": 2,
+   "commentsPulled": 2,
+   "topClaims": [
+    [
+     "吸水快干",
+     11
+    ],
+    [
+     "防滑不跑",
+     9
+    ],
+    [
+     "好清洗",
+     7
+    ]
+   ],
+   "commentTags": {
+    "纯夸、互动": 2
+   },
+   "askLinkShare": 0
+  },
+  {
+   "pid": "1732174754982105693",
+   "name": "MAGLIN · 浴室地垫三件套",
+   "own": false,
+   "videos": 15,
+   "videoTotal90d": 153,
+   "plays": 229284,
+   "gmv": 17887.09,
+   "units": 1043,
+   "adShare": 100,
+   "medianDur": 29,
+   "langs": {
+    "en": 15
+   },
+   "scripts": 0,
+   "commentCountPlatform": 35,
+   "commentsPulled": 16,
+   "topClaims": [
+    [
+     "吸水快干",
+     2
+    ],
+    [
+     "好清洗",
+     1
+    ]
+   ],
+   "commentTags": {
+    "求链接、想买": 1,
+    "无关": 5,
+    "质疑不信": 4,
+    "买前疑问": 4,
+    "已买说差": 2
+   },
+   "askLinkShare": 6
+  },
+  {
+   "pid": "1732228681812054491",
+   "name": "Ninssee · 浴室地垫三件套",
+   "own": false,
+   "videos": 14,
+   "videoTotal90d": 292,
+   "plays": 621389,
+   "gmv": 6092.2,
+   "units": 372,
+   "adShare": 86,
+   "medianDur": 15,
+   "langs": {
+    "en": 8,
+    "es": 6
+   },
+   "scripts": 0,
+   "commentCountPlatform": 56,
+   "commentsPulled": 34,
+   "topClaims": [
+    [
+     "防滑不跑",
+     14
+    ],
+    [
+     "吸水快干",
+     14
+    ],
+    [
+     "耐用",
+     11
+    ],
+    [
+     "尺寸合适",
+     2
+    ]
+   ],
+   "commentTags": {
+    "纯夸、互动": 21,
+    "无关": 2,
+    "买前疑问": 1,
+    "质疑不信": 4,
+    "求链接、想买": 4,
+    "已买说差": 2
+   },
+   "askLinkShare": 12
+  },
+  {
+   "pid": "1731079036283818499",
+   "name": "jack ma · PVC 防滑地垫",
+   "own": false,
+   "videos": 14,
+   "videoTotal90d": 122,
+   "plays": 32577,
+   "gmv": 2074.85,
+   "units": 130,
+   "adShare": 86,
+   "medianDur": 15,
+   "langs": {
+    "en": 5,
+    "es": 8,
+    "其他": 1
+   },
+   "scripts": 0,
+   "commentCountPlatform": 18,
+   "commentsPulled": 11,
+   "topClaims": [
+    [
+     "防滑不跑",
+     11
+    ],
+    [
+     "便宜划算",
+     1
+    ],
+    [
+     "好清洗",
+     1
+    ],
+    [
+     "搓脚刷好用",
+     1
+    ]
+   ],
+   "commentTags": {
+    "纯夸、互动": 9,
+    "买前疑问": 1,
+    "已买说好": 1
+   },
+   "askLinkShare": 0
+  }
+ ]
+}

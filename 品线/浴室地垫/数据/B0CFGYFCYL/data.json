@@ -1,0 +1,8351 @@
+{
+ "role": "竞品",
+ "product": {
+  "asin": "B0CFGYFCYL",
+  "parent": "B0CFGV3NJ6",
+  "brand": "OLANLY",
+  "seller": "OLANLY",
+  "title": "OLANLY Bathroom Rugs 30x20, Extra Soft Absorbent Chenille Bath Rugs",
+  "price": 9.99,
+  "rating": 4.4,
+  "ratings": 57476,
+  "bsr": "Bath Rugs 第 1 名",
+  "launched": "2023-12-07",
+  "image": "https://m.media-amazon.com/images/I/611obJ8fqWL._AC_US600_.jpg",
+  "name": "OLANLY · 雪尼尔绒毛地垫",
+  "platform": "amazon"
+ },
+ "pulled": {
+  "at": "2026-12-10 00:36",
+  "source": "卖家精灵",
+  "calls": 4,
+  "units": 16,
+  "total": 300,
+  "vine": 0,
+  "analyzed": 300,
+  "lastPull": {
+   "at": "2026-12-10 00:36",
+   "new": 300,
+   "upgraded": 0,
+   "calls": 3,
+   "units": 15,
+   "pages": 3,
+   "stopped": "拉完",
+   "status": null,
+   "skipped": 0
+  }
+ },
+ "stars": {
+  "1": 56,
+  "5": 134,
+  "2": 37,
+  "3": 41,
+  "4": 32
+ },
+ "reviews": [
+  {
+   "star": 1,
+   "t": 1796572800000,
+   "sku": "30\" X 20\" · Dark Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Very small, not fluffy at all. don't mislead customers.",
+   "en": "I ordered this product because it looks soft, big, and fluffy in the picture, but it arrived today and they sent me a small one. I don't know if I chose the wrong size, but for twenty-something dollars, a rug that looks nothing like the picture is disappointing. This seller of these products needs to be aware because it's not like the picture. I'm disappointed.",
+   "zh": "图片里看着又大又蓬松，二十多美元买来却发现很小一点也不蓬松，和图片完全不符，很失望。",
+   "tags": [
+    "和视频或图片不一样",
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796572800000,
+   "sku": "35\" X 24\" · Golden Yellow",
+   "vine": false,
+   "verified": true,
+   "title": "Great rug, just love it",
+   "en": "Great rug, just love it.  I need to purchase another one as well",
+   "zh": "很好的地垫，很喜欢，还要再买一块。",
+   "tags": [
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796572800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Super absorbent and great grip",
+   "en": "Super absorbent and great grip.  The color was perfect for my bathroom.",
+   "zh": "超级吸水、防滑很好，颜色和浴室很搭。",
+   "tags": [
+    "吸水快干",
+    "防滑不跑",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796572800000,
+   "sku": "36\" X 24\" · Light Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Recommend",
+   "en": "Good!",
+   "zh": "推荐，很好。",
+   "tags": [
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1796572800000,
+   "sku": "24\" X 16\" · Cornflower Blue",
+   "vine": false,
+   "verified": true,
+   "title": "Not pleasing to the eye and isn't soft underfoot.",
+   "en": "The nap is very far apart leaving spaces when one steps on this mat, which causes it to crush flat immediately. There's nothing about it that screams luxury.",
+   "zh": "绒毛间距太大，一踩就塌平，看着毫无质感，脚感也不软。",
+   "tags": [
+    "太薄、没脚感",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796572800000,
+   "sku": "35\" X 24\" · Brown",
+   "vine": false,
+   "verified": true,
+   "title": "Great bathroom rug.",
+   "en": "Nice and soft. Way better than slipping on that cold floor.",
+   "zh": "很软很舒服，踩上去不再踩到冰凉打滑的地板。",
+   "tags": [
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796572800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Perfect and such a good price thanks",
+   "en": "Perfect and such a good price thanks",
+   "zh": "完美而且价格很划算，谢谢。",
+   "tags": [
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1796486400000,
+   "sku": "70\" X 24\" · White",
+   "vine": false,
+   "verified": true,
+   "title": "thin and not true to dimensions",
+   "en": "At $54 for a bathroom rug, I would hope that it's cut straight and is actually 70x24. It's not cut straight, it's actually  69x23.5 and is thin rather than plush.",
+   "zh": "54美元的地垫裁得不齐，实际69x23.5而非标的70x24，而且很薄不蓬松。",
+   "tags": [
+    "尺寸比想的小",
+    "太薄、没脚感",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1796486400000,
+   "sku": "34\" X 21\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Not push at all",
+   "en": "Very thin and not plush at all. I thought it’s plush but when I stepped on it, just like stepping on a flat rug. I’m quite disappointed.",
+   "zh": "很薄一点也不蓬松，踩上去像踩在扁平的普通垫子上，很失望。",
+   "tags": [
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1796486400000,
+   "sku": "24\" X 20\" Contour Rug · Burgundy",
+   "vine": false,
+   "verified": true,
+   "title": "Color not as listed",
+   "en": "Color is red, not burgundy…",
+   "zh": "收到的颜色是红色，不是列表里的酒红色。",
+   "tags": [
+    "颜色不对"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1796486400000,
+   "sku": "24\" X 16\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Absorbs better than the foam-type",
+   "en": "Absorbs the dripping after shower much better than the foam-type mats.",
+   "zh": "比泡沫类地垫吸水好得多，淋浴后滴水吸得很快。",
+   "tags": [
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796486400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "It’s soft, comfortable, and feels great under your feet when stepping out of the shower",
+   "en": "I’m really happy with this bath mat! It’s soft, comfortable, and feels great under your feet when stepping out of the shower. It absorbs water well, stays in place, and adds a nice touch to the bathroom. Great quality for the price, and I would definitely recommend it!",
+   "zh": "出浴缸踩上去软又舒服，吸水好、不移位，为浴室增色，性价比高，推荐。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干",
+    "防滑不跑",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796486400000,
+   "sku": "24\" X 20\" Contour Rug · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "Great quality and beautiful color!",
+   "en": "Great quality and beautiful color!",
+   "zh": "质量很好，颜色也漂亮！",
+   "tags": [
+    "耐用",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796486400000,
+   "sku": "24\" X 20\" Contour Rug · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Quality",
+   "en": "Perfect for task great fit",
+   "zh": "尺寸合适，质量完美。",
+   "tags": [
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1796400000000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "doesn't look a thing like the picture. cheap rug",
+   "en": "doesn't look a thing like the picture. cheap rug. Same as a $5. rug from walmart. Very cheap and poorly made not a fluffy thing that your foot sinks into more like a plain rug you could probably buy at dollar store.",
+   "zh": "实物和图片完全不像，很廉价像5美元的杂货垫，做工差，脚根本陷不进去，不蓬松。",
+   "tags": [
+    "和视频或图片不一样",
+    "看着廉价、做工差",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1796400000000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Not worth buying..",
+   "en": "Cheap material, a dollar store mat is cheaper and better at absorbing . Wish I could get my money back.",
+   "zh": "材质廉价，还不如一美元店的垫子吸水好，想退款。",
+   "tags": [
+    "看着廉价、做工差",
+    "不吸水、干得慢",
+    "退货退款麻烦"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1796400000000,
+   "sku": "32\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "I really like how absorbent these are",
+   "en": "I really like how absorbent these are. They are way better than what I could find in store so far. They are way absorbent,only thing is I had to put carpet gripper underneath them. Even though they do have a gripper bottom, they still slide a bit with constant traffic. But super soft and absorbing",
+   "zh": "非常吸水比实体店买的好，也很软，但虽然有防滑底经常走动还是会滑动，需另加防滑垫。",
+   "tags": [
+    "吸水快干",
+    "脚感软舒服",
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1796400000000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Good Product!",
+   "en": "Good Product BUT Amazon Doesn't have a Customer Service Department Anymore... it's now Do it Yourself ONLY!",
+   "zh": "产品不错，但吐槽亚马逊已经没有人工客服，只能自助解决。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796400000000,
+   "sku": "24\" X 16\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Size fit and comfort",
+   "en": "It fits so well in front of the toilet bowl. The quality is really good and very comfortable on you’re bare feet. I recommend this product.",
+   "zh": "尺寸正好放在马桶前，质量很好光脚踩很舒服，推荐。",
+   "tags": [
+    "尺寸合适",
+    "脚感软舒服",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796400000000,
+   "sku": "36\" X 24\" · Yellow",
+   "vine": false,
+   "verified": true,
+   "title": "beautiful",
+   "en": "So soft & absorbent.  Have not washed yet, just got it today.  No shedding.  Will let you know more later.",
+   "zh": "很软很吸水，刚到还没洗，不掉毛。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干",
+    "洗了不变形"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796400000000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Very good 👍",
+   "en": "This is a very good item, well worth it",
+   "zh": "东西非常好，很值。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796400000000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Absorbs water completely. Definitely worth buying!",
+   "en": "Absorbs water completely. Definitely worth buying!",
+   "zh": "吸水很彻底，值得买。",
+   "tags": [
+    "吸水快干",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796400000000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Love them",
+   "en": "Fantastic!!!",
+   "zh": "太棒了。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1796313600000,
+   "sku": "30\" X 20\" · Dark Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Totally not as exorbitant as I thought it was",
+   "en": "Totally not as exorbitant as I thought it was. It’s just a regular rug.",
+   "zh": "完全不像想的那么高级，就是块普通垫子，觉得不值这个价。",
+   "tags": [
+    "偏贵、不值",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1796313600000,
+   "sku": "50\" X 30\" · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "Depends on what you are looking for",
+   "en": "This one is not for me. I am used to a high pile, plush, lux rug and this is not it. It is pretty. It is blue. It looks just like the picture. When I stepped on it, the feel was thin an not plush at all. I put them down and I stepped on it and if felt like I was standing on a peice of cardboar with some lint on it. Maybe mine came out of a bad batch because some of the reviews indicate that theirs was plush - mine was not. I purchased 2 an returned 2.",
+   "zh": "习惯厚绒垫，这块踩上去很薄像踩纸板，不像图片那么蓬松，好看且和图一致，买了两块退了两块。",
+   "tags": [
+    "和描述一致",
+    "太薄、没脚感",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1796313600000,
+   "sku": "30\" X 20\" · Golden Yellow",
+   "vine": false,
+   "verified": true,
+   "title": "No Buy Again!",
+   "en": "Lovely color but the quality is not good. After washing the set several times, the rubber material on the back of the rugs begin peeling off badly in my washer and dryer. The rugs are not safe to step on since the back support rubber is nearly gone and the rugs are slippery.",
+   "zh": "颜色好看但质量差，洗几次后背面橡胶严重脱落剥落，垫子打滑不敢踩。",
+   "tags": [
+    "洗后变形、掉毛",
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796313600000,
+   "sku": "44\" X 24\" · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "Great little mat",
+   "en": "Great little mat.  I have one inside and a outside each of my doors ways because we live in the country and there is always stuff to to carry in on your shoes and the dogs paws. I heard of other rugs that clean off dogs paws that are much pricier and would find it hard to believe they are better this one.  Would highly recommend.",
+   "zh": "住乡下，门口内外各放一块，比贵的狗爪清洁垫好用，强烈推荐。",
+   "tags": [
+    "回购、推荐",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796313600000,
+   "sku": "40\" X 32\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Beautiful and in a size that’s hard to find",
+   "en": "Beautiful and in a size that’s hard to find in a black plush bath mat. It stays in place when I vscuum it which is a huge plus. Looks great in the powder room🤩",
+   "zh": "黑色长绒浴室垫难得有这个尺寸，很漂亮，吸尘时垫子不移位，化妆间很搭。",
+   "tags": [
+    "尺寸合适",
+    "防滑不跑",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796313600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "I love this rug when I step out of the shower",
+   "en": "I love this rug when I step out of the shower.",
+   "zh": "洗完澡踩上去很喜欢这块垫子。",
+   "tags": [
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796313600000,
+   "sku": "44\" X 32\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Absorbent while being lightweight.",
+   "en": "I love the size and the color. Just what I wanted.",
+   "zh": "喜欢尺寸和颜色，正是想要的，吸水又轻便。",
+   "tags": [
+    "尺寸合适",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796313600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Very soft and absorbent",
+   "en": "Very soft and absorbent. Dries well when draped over bathtub",
+   "zh": "很软很吸水，搭在浴缸上晾干很快。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796313600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Super soft and works very well",
+   "en": "Super soft and works very well.",
+   "zh": "超级柔软，用起来很好。",
+   "tags": [
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796313600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Happy so far",
+   "en": "Works well like it should",
+   "zh": "目前满意，用着正常。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796313600000,
+   "sku": "34\" X 21\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Comfortable",
+   "en": "Perfect.  Soft on feet",
+   "zh": "很完美，踩上去软软的。",
+   "tags": [
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796313600000,
+   "sku": "40\" X 24\" · Dark Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Good rug",
+   "en": "Perfect for our camper.",
+   "zh": "完美适合房车用。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1796227200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Not that great",
+   "en": "Not as shown. It looks plush but it’s way more flat. I’ve bought others that are more soft and plush.",
+   "zh": "和展示的不一样，看着蓬松实际很扁，之前买的别家更软更厚。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1796227200000,
+   "sku": "59\" X 24\" · Black Cherry",
+   "vine": false,
+   "verified": true,
+   "title": "Do NOT recommend, no matter the price",
+   "en": "This is the second rug (different colors, I returned the first one thinking it was a random defect) I have purchased from this company and the problems were the same with both. Chenille is EXTREMELY thin, leaving noticeable gaps on the rug when stepped on. Cut is not straight, so it's lopsided. Color is more brown than cherry. There is also a crease in the middle from the way the rug was packaged. I do NOT recommend this item, especially for the price. I have owned other Chenille rugs and have never had a problem with it looking smashed down when stepped on, especially when it was brand new. Spend a little more and get a longer lasting rug that looks nice.",
+   "zh": "雪尼尔极薄，踩后有明显缝隙，裁剪歪斜，颜色偏棕不似樱桃红，中间有折痕，退过一次仍有同样问题，不值这个价。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感",
+    "颜色不对",
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796227200000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "So happy I got this!",
+   "en": "So happy I got this! Great purchase may get another",
+   "zh": "买了很开心，可能还会再买一块。",
+   "tags": [
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796227200000,
+   "sku": "34\" X 21\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Great rug, plush and color is perfect!",
+   "en": "Great rug, plush and color is perfect!",
+   "zh": "很好的垫子，绒厚颜色也完美。",
+   "tags": [
+    "脚感软舒服",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796227200000,
+   "sku": "47\" X 20\" · Teal",
+   "vine": false,
+   "verified": true,
+   "title": "Soft and colorful",
+   "en": "The color is perfect and it’s soft",
+   "zh": "颜色完美，很柔软。",
+   "tags": [
+    "脚感软舒服",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796227200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "LOVE IT - COLLECTS SO MUCH WATER",
+   "en": "SO SO SOFT",
+   "zh": "超爱这张垫子，吸水特别多，而且超级柔软。",
+   "tags": [
+    "吸水快干",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1796227200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Kept it for my cat",
+   "en": "Product is nothing like the picture. Not only it is crooked, but it is also very thin. The only reason I did not return is because my cat took a liking to it.",
+   "zh": "实物和图片完全不一样，又歪又薄，没退货只是因为猫喜欢。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1796227200000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Just beware that this is not as thick and plush as in the pictures",
+   "en": "Bought this because it was on some list of top Cyber Monday deals.  After receiving the rug and considering the price paid, it is ... just fine.  However, if you expect the extra soft chenille to all stand up in a thick mat and for your foot to sink into the rug like pictured ... it is fairly disappointing.",
+   "zh": "因网络星期一优惠榜单买的，到手感觉价格偏高且远没有图片里那么厚实，脚陷不进去，有点失望。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1796227200000,
+   "sku": "32\" X 20\" · Mint Green",
+   "vine": false,
+   "verified": true,
+   "title": "This rug is a little thinner then I expected but the color is perfect",
+   "en": "This rug is a little thinner then I expected but the color is perfect. Will look great in bathroom when we get it all done.",
+   "zh": "比预期薄一点，但颜色很完美，浴室装修好后放会很搭。",
+   "tags": [
+    "太薄、没脚感",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796227200000,
+   "sku": "24\" X 16\" · Light Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Grips well.",
+   "en": "Best area rugs ever!  The backing is 100% slip-free!  I have purchased and returned many Amazon rugs prior to finding these and so affordable as well!",
+   "zh": "最棒的地垫，背面完全不滑，价格还实惠，之前买的退货了很多，终于找到好的。",
+   "tags": [
+    "防滑不跑",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796227200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "saves my hardwood floor",
+   "en": "saves my hardwood floor",
+   "zh": "保护了木地板。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1796140800000,
+   "sku": "36\" X 24\" · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "This is extremely poor quality! The edges are not sewn straight",
+   "en": "This is extremely poor quality! The edges are not sewn straight, it looks like hell, I will not put it on my floor! I'm sending it back!",
+   "zh": "质量极差，边缘缝线不直，看起来很糟，要退回去了。",
+   "tags": [
+    "看着廉价、做工差",
+    "退货退款麻烦"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1796140800000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Not as advertised!",
+   "en": "Not plush at all. It's about as thin as my old mat.",
+   "zh": "和广告不一样，根本不蓬松，和我旧垫子一样薄。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1796140800000,
+   "sku": "70\" X 46\" · Burgundy",
+   "vine": false,
+   "verified": true,
+   "title": "Beautiful color and soft but it would not lay flat",
+   "en": "Beautiful color and soft but it would not lay flat even after a week. Do not recommend",
+   "zh": "颜色漂亮又柔软，但放了一个星期都压不平展，不推荐。",
+   "tags": [
+    "好看、配浴室",
+    "脚感软舒服",
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1796140800000,
+   "sku": "24\" X 20\" Contour Rug · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Bought multiple",
+   "en": "Bought as low price, feels good on feet",
+   "zh": "因为价格低买的，买了好几块，踩上去脚感舒服。",
+   "tags": [
+    "便宜划算",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796140800000,
+   "sku": "47\" X 17\" · Golden Yellow",
+   "vine": false,
+   "verified": true,
+   "title": "No slip, fun color pop, and as described",
+   "en": "I wanted to get a color that I typically wouldn’t get to give a little fun energy to the front bathroom. I was a little worried about the color, but I have to say it looks good in all white bathroom. It doesn’t slip around it stays put, and I love the width and the length.. there is no shedding.",
+   "zh": "选了个平时不敢选的颜色给浴室添活力，在纯白浴室里好看，不滑不移位，宽窄长度都合适，不掉毛。",
+   "tags": [
+    "好看、配浴室",
+    "防滑不跑",
+    "尺寸合适",
+    "洗了不变形"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796140800000,
+   "sku": "24\" X 16\" · Mocha",
+   "vine": false,
+   "verified": true,
+   "title": "soft, good adherence",
+   "en": "Super soft under the feet. Great for drying feet after a shower. I washed the floor before putting it down as my husband uses powder after a shower and it leaves a fine covering of powder over the floor which would make a non-skid mat ineffective. The mat holds onto the floor very well!",
+   "zh": "脚感超软，洗完澡擦脚很好用，先擦净地板后铺上，防滑效果非常好，抓地很牢。",
+   "tags": [
+    "脚感软舒服",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796140800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Luscious feeling bath rug.",
+   "en": "This was a luscious chenille rug. It is well made, color fast and the grey color is lovely. It's a pleasure to step out of the bath onto this rug. You won't be disappointed--and may buy more.",
+   "zh": "雪尼尔垫很豪华，做工好、不掉色、灰色好看，出浴踩上去很享受，还会回购。",
+   "tags": [
+    "脚感软舒服",
+    "好看、配浴室",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796140800000,
+   "sku": "24\" X 16\" · Purple",
+   "vine": false,
+   "verified": true,
+   "title": "Me gusto mucho",
+   "en": "Muy bonito me encanto que es el color exacto como en la foto y además es grueso perfecto para baño",
+   "zh": "很喜欢，颜色和图片一模一样，厚实，很适合浴室。",
+   "tags": [
+    "和描述一致",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796140800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Good quality",
+   "en": "Good quality 👌 👏 soft",
+   "zh": "质量好，很软。",
+   "tags": [
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796140800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "OLANLY Bathroom Rugs 30x20, Extra Soft Absorbent Chenille Bath Rugs",
+   "en": "really nice",
+   "zh": "真的很不错。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1796140800000,
+   "sku": "30\" X 20\" · Tan",
+   "vine": false,
+   "verified": true,
+   "title": "It's just a rug",
+   "en": "It's just a rug....Nothing like the picture shows looking all elegant. The strands are not standing up straight like the photo with a hand making an impression. I know it has a lot of great reviews but I'm just not getting it.It does not show any signs of being already used either.",
+   "zh": "没有图片里那么高级，绒毛不像照片里那样立起来能压出手印，一般般。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1796054400000,
+   "sku": "59\" X 24\" · Dark Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Crooked",
+   "en": "It's very soft and I love the fact that it grips to the floor. It looks like a child cut out the pattern though",
+   "zh": "很软、抓地也好，但裁剪得像小孩剪的，歪歪扭扭。",
+   "tags": [
+    "脚感软舒服",
+    "防滑不跑",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796054400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Buy two. You'll thank me",
+   "en": "My dog liked it so much it's been his \"going for a car ride car seat cover/bed\"Does good job of keeping the dog hair from blowing around on me while driving..lol",
+   "zh": "狗太喜欢，拿去当车内座垫了，还能防止狗毛乱飞，建议买两块。",
+   "tags": [
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796054400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "This is a great bath mat.",
+   "en": "This is a great bath mat.  Very absorbent and plush!",
+   "zh": "很棒的浴室垫，非常吸水而且厚实蓬松。",
+   "tags": [
+    "吸水快干",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796054400000,
+   "sku": "24\" X 20\" Contour Rug · Airy Blue",
+   "vine": false,
+   "verified": true,
+   "title": "Great rug! Thick and large. Doesn't slip on floor.",
+   "en": "Great rug! Thick and large. Doesn't slip on floor.",
+   "zh": "垫子又厚又大，铺在地上不打滑，买家很满意。",
+   "tags": [
+    "尺寸合适",
+    "防滑不跑",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1796054400000,
+   "sku": "24\" X 20\" Contour Rug · Dusty Rose",
+   "vine": false,
+   "verified": true,
+   "title": "Blush bathroom rug",
+   "en": "Great quality.  Just as described.",
+   "zh": "质量很好，和描述的一模一样，很满意。",
+   "tags": [
+    "和描述一致"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1796054400000,
+   "sku": "24\" X 20\" Contour Rug · Brown",
+   "vine": false,
+   "verified": true,
+   "title": "Rug is nice but the rug moves around",
+   "en": "Rug is nice and quality is good but the rug moves around on tile.",
+   "zh": "垫子质量不错，但在瓷砖上会移位滑来滑去。",
+   "tags": [
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795968000000,
+   "sku": "24\" X 20\" Contour Rug · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Nice quality",
+   "en": "Nice quality, and I'm glad they had a gripping backing.",
+   "zh": "质量不错，买家很满意背面有防滑底。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795968000000,
+   "sku": "24\" X 16\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Not thick and lush",
+   "en": "From the start looking at the pic of this being thick and \"lush\" is totally fake.This product IS NOT thick and lush at all. It is very thin without hardly any cushion to it at all.It is also one of the smallest bathroom rugs I have ever seen. Now that is on me for not looking at the measurements.I would not purchase this if I were you.",
+   "zh": "图片显示厚实蓬松完全是假的，实物很薄没缓冲，也是见过最小的浴室垫，不会推荐购买。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感",
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1795968000000,
+   "sku": "32\" X 20\" · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "Not thrilled with it but feels like I’m stepping on cardboard",
+   "en": "I ordered this bathroom rug the other day and just took delivery a few minutes ago. Not thrilled with it. There’s basically no interior padding in the rug so when I step on it, it feels like I’m stepping on cardboard. Wouldn’t recommend anybody purchase this.",
+   "zh": "刚收到就不满意，垫子内部几乎没有填充，踩上去像踩纸板，不推荐。",
+   "tags": [
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1795968000000,
+   "sku": "24\" X 16\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Backing disintegrates.",
+   "en": "It's not as thick as it looks and if you wash it, the backing comes off all in the washer and dryer.  It does look good and has a good drying/wicking ability.",
+   "zh": "没有看起来那么厚，一洗背胶就全粘在洗衣机和烘干机里；但好看且吸水速干不错。",
+   "tags": [
+    "太薄、没脚感",
+    "洗后变形、掉毛",
+    "好看、配浴室",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795968000000,
+   "sku": "32\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Really soft",
+   "en": "I had bought some other rugs for my newly remodeled bathrooms that says they absorb water and they did not. Saw about these and I love them.",
+   "zh": "之前买的浴室垫号称吸水其实不吸，换了这款很满意，很软。",
+   "tags": [
+    "吸水快干",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795881600000,
+   "sku": "47\" X 24\" · White",
+   "vine": false,
+   "verified": true,
+   "title": "Backing tore up in no time",
+   "en": "Terrible. I ordered these mats to get a true white mat for my bathroom because the Muddy Mat does not carry a true white mat. The backing of these rugs are terrible. I do wash my rugs regularly but they do not stand up to washing. If you will place it somewhere so washing regularly is not required it may last. Otherwise, I would not recommend.",
+   "zh": "为了买纯白色才选这款，但背面质量差，经常洗就撑不住，不推荐。",
+   "tags": [
+    "洗后变形、掉毛"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795881600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Was not true to size.  Was smaller very disappointed",
+   "en": "Was not true to size.  Was smaller very disappointed",
+   "zh": "尺寸和标称不符，实际偏小，非常失望。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1795881600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Not like description. Not recommended.",
+   "en": "Not color ordered. It’s not soft and plush. It’s more flat. It’s got some areas that are sparse. The back is non skid, however it was stuck to itself. Maybe it will fluff up. Would not recommend.",
+   "zh": "发的颜色不对，不像描述那么柔软蓬松，偏平有些地方稀疏；背面防滑但黏在一起了。",
+   "tags": [
+    "颜色不对",
+    "和视频或图片不一样",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1795881600000,
+   "sku": "24\" X 20\" Contour Rug · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "The mat is totally opposite of non-slip It’s overall cheap quality",
+   "en": "The mat is totally opposite of non-slip as it claims in description. It keeps gathering under feet and has to be adjusted again and again. It’s overall cheap quality. Hence expensive for the quality you get.",
+   "zh": "和描述完全相反根本不防滑，总在脚下聚起来要反复调整，整体做工廉价，不值这个价。",
+   "tags": [
+    "会滑、垫子会跑",
+    "看着廉价、做工差",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1795881600000,
+   "sku": "70\" X 24\" · Sky Blue",
+   "vine": false,
+   "verified": true,
+   "title": "Eh",
+   "en": "Looks like a muppet laying on the floor",
+   "zh": "垫子看起来像掉在地上的玩偶布偶一样。",
+   "tags": [
+    "总体不满"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1795881600000,
+   "sku": "32\" X 20\" · Sage Green",
+   "vine": false,
+   "verified": true,
+   "title": "Not a favorite purchase",
+   "en": "Just ah! Not a favorite. I’m pretty sure fussy and am super fussy about how my house looks. This looks dirty when no one is really in the 1/2 bath and I spend way too much time cleaning my house.",
+   "zh": "很挑剔家居美观，垫子在没人用的客卫里也显得脏，要花很多时间清洁。",
+   "tags": [
+    "容易脏、粘毛"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1795881600000,
+   "sku": "24\" X 16\" · Coral",
+   "vine": false,
+   "verified": true,
+   "title": "This rug is way too small and overpriced",
+   "en": "This rug is way too small and overpriced.  I may just keep it to avoid the hassle of going to the store to return it.  Disappointed.",
+   "zh": "垫子太小又太贵，为免去退货麻烦可能留着，很失望。",
+   "tags": [
+    "尺寸比想的小",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795881600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Good value!",
+   "en": "I really do like this bath mat! It's soft underfoot, the rubber and backing keeps it in place. Which I do really appreciate because I like to lay it over the side of my tub and it stays in place!",
+   "zh": "很喜欢，脚下柔软，橡胶底防滑，铺在浴缸边也不会移位。",
+   "tags": [
+    "脚感软舒服",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795881600000,
+   "sku": "36\" X 24\" · Aqua Sky",
+   "vine": false,
+   "verified": true,
+   "title": "great underfoot doesn’t fade and machine wash and dry",
+   "en": "I love it…great underfoot doesn’t fade and machine wash and dry",
+   "zh": "很喜欢，脚感好，不掉色，可以机洗机烘。",
+   "tags": [
+    "脚感软舒服",
+    "好清洗",
+    "洗了不变形"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795881600000,
+   "sku": "44\" X 32\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Worth 10 bucks maybe",
+   "en": "That it sucks for what I paid 45 bucks.cant vacuum it it rips apart",
+   "zh": "花45美元太坑只值10美元，没法用吸尘器，一吸就撕裂。",
+   "tags": [
+    "偏贵、不值",
+    "不耐用、开裂掉渣",
+    "不好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795795200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "False advertise",
+   "en": "I’m not sure how this is getting so many high reviews. It’s thin, pictures make it look thick like memory foam but it is not. All the little fabric pieces fall over and it is not comfortable at all.",
+   "zh": "虚假宣传，图片看着像记忆棉那样厚实际很薄，绒毛都塌倒，踩着一点都不舒服。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1795795200000,
+   "sku": "24\" X 20\" Contour Rug · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "It fits nicely but is not as plush as it appears online",
+   "en": "It fits nicely, but it is not as plush as it appears online. The grip is fine. It's easy to clean.  I like that it has lots of color options.  And it appears to be durable.",
+   "zh": "尺寸合适、防滑和清洁都方便、颜色选择多、看起来耐用，只是没网上看着那么蓬松。",
+   "tags": [
+    "尺寸合适",
+    "防滑不跑",
+    "好清洗",
+    "耐用"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1795795200000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "soft feel sensation",
+   "en": "feel so great my feet on this rug, but you won't see like that in the adv pic.",
+   "zh": "踩上去脚感很软很舒服，但实物和广告图里看到的不一样。",
+   "tags": [
+    "脚感软舒服",
+    "和视频或图片不一样"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795795200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Great quality",
+   "en": "Definitely recommend! Feels soft and the quality seems great.  Happy with our purchase",
+   "zh": "强烈推荐，摸起来很软，质量看起来很好，买得很满意。",
+   "tags": [
+    "脚感软舒服",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795795200000,
+   "sku": "35\" X 24\" · White",
+   "vine": false,
+   "verified": true,
+   "title": "Nice nonslip rug",
+   "en": "Great nonslip rug for outside the tub for after surgery. Washes well",
+   "zh": "放在浴缸外术后防滑很好用，清洗也很方便。",
+   "tags": [
+    "防滑不跑",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795708800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "very slippery but totally not worth it",
+   "en": "very slippery, be careful when using in the bathroom.after few uses, this rug begin to fall apart.totally not worth it",
+   "zh": "浴室里用非常滑要小心，用几次后垫子就开始散架，完全不值这个价。",
+   "tags": [
+    "会滑、垫子会跑",
+    "不耐用、开裂掉渣",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795708800000,
+   "sku": "24\" X 16\" · Sky Blue",
+   "vine": false,
+   "verified": true,
+   "title": "Returned",
+   "en": "Not very high quality. When stood on the canvas roughness is felt on the feet.",
+   "zh": "质量不高，站在上面能感觉到粗糙的布面硌脚，已退货。",
+   "tags": [
+    "看着廉价、做工差",
+    "硌脚、脚感怪"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1795708800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Fake picture",
+   "en": "It's not nearly as densely cushioned as the picture makes it seem. Real bath mat is probably 25% as dense as the picture would imply.  It's fine but it's not what the picture says.",
+   "zh": "实物没图片里那么厚实，实际厚度大概只有图片效果的25%，还行但和图不符。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795708800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Bath mat",
+   "en": "Good quality",
+   "zh": "质量不错。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1795622400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Over priced",
+   "en": "Nice but way over priced.",
+   "zh": "东西不错但价格太贵了，有点不值。",
+   "tags": [
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1795622400000,
+   "sku": "30\" X 20\" · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "Rug different.",
+   "en": "Here’s to the crazy ones.  To the dreamers. To those who think outside the box.  To everyone who ever said, “Sure, I could have a perfectly rectangular rug, defined by four precise right angles… but what if I want an asymmetric polygon instead? Where can I go? Where will I find… my one true rug?”Here it is. To the crazy ones… this is your rug.",
+   "zh": "标题说垫子形状不对：不是规矩的矩形，成了不规则的多边形形状。",
+   "tags": [],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795622400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Versatile and well priced",
+   "en": "These are comfy, wash up well, and a great value for the price. I use them both as bath mats and in front of my litter boxes.",
+   "zh": "踩着舒服、洗得干净、性价比高，既当浴室垫也放在猫砂盆前用。",
+   "tags": [
+    "脚感软舒服",
+    "好清洗",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795622400000,
+   "sku": "24\" X 16\" · Rustic Terracotta",
+   "vine": false,
+   "verified": true,
+   "title": "Made my bathroom amazing",
+   "en": "Made so well and is so pretty with a good price to match",
+   "zh": "做工好、颜值高，价格也实惠，让浴室焕然一新。",
+   "tags": [
+    "好看、配浴室",
+    "便宜划算",
+    "耐用"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795536000000,
+   "sku": "30\" X 20\" · White",
+   "vine": false,
+   "verified": true,
+   "title": "This rug looks nothing like the picture",
+   "en": "This rug looks nothing like the picture and it is super thin. Very disappointing. I wouldn’t recommend ordering this product",
+   "zh": "实物和图片完全不像，而且超级薄，很失望，不推荐买。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1795536000000,
+   "sku": "36\" X 24\" · Brown",
+   "vine": false,
+   "verified": true,
+   "title": "Rug does NOT match the picture at all!",
+   "en": "This rug is a beautiful color, but it is NOT plush or soft or thick. It does NOT look like the picture. We are returning this rug. It is definitely NOT worth almost $30. I am really disappointed, because I was planning to replace my 9 year old white rugs with super soft plush rugs.",
+   "zh": "颜色好看但一点也不蓬松柔软厚实，和图片不符也不值近30美元，本想换掉用了9年的旧垫，只能退货。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感",
+    "偏贵、不值",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795536000000,
+   "sku": "24\" X 20\" Contour Rug · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "They are very nice",
+   "en": "I got these rugs in a 3 piece set. They are very nice, soft and very fluffy. Rubber backing, they don't move out of place. Very nice for the price.",
+   "zh": "买的3件套很软很蓬松，橡胶底不移位，这个价格很划算。",
+   "tags": [
+    "脚感软舒服",
+    "防滑不跑",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795536000000,
+   "sku": "59\" X 20\" · Yellow",
+   "vine": false,
+   "verified": true,
+   "title": "Very soft and nice on feet",
+   "en": "I love that you can pick your size.Very soft and nice on feet",
+   "zh": "喜欢可以自选尺寸，踩上去非常柔软舒服。",
+   "tags": [
+    "脚感软舒服",
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795536000000,
+   "sku": "59\" X 35\" · Red",
+   "vine": false,
+   "verified": true,
+   "title": "Great buy!",
+   "en": "Looks outstanding in my bathroom,",
+   "zh": "放在浴室里非常好看。",
+   "tags": [
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795449600000,
+   "sku": "40\" X 24\" · Blackish Green",
+   "vine": false,
+   "verified": true,
+   "title": "the quality sucks",
+   "en": "Bought it before in a different color. Bought these for a friends birthday and the quality sucks. Looks poorly made. She moved and didn’t open it in enough time to return. Won’t be purchasing again.",
+   "zh": "以前买过别的颜色还不错，这次送给朋友当生日礼物质量很差、做工粗糙，朋友搬家没及时拆封错过了退货期，不会再买。",
+   "tags": [
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1795449600000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Soft but…",
+   "en": "The rug is soft and the size is ok but I returned it because it had a chemical smell. Maybe it would’ve gone away after washing it but I didn’t want to wash it and not be able to return it. It was affordably priced and seemed sturdy though.",
+   "zh": "垫子软、尺寸合适、价格实惠也结实，但有化学异味所以退货了，怕洗了就不能退。",
+   "tags": [
+    "有异味",
+    "脚感软舒服",
+    "尺寸合适",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795449600000,
+   "sku": "36\" X 24\" · Coral",
+   "vine": false,
+   "verified": true,
+   "title": "Beautiful color for bath.",
+   "en": "This rug is excellent quality. Perfect for my bathroom decor.",
+   "zh": "质量很好，颜色漂亮，完美搭配浴室装饰。",
+   "tags": [
+    "好看、配浴室",
+    "耐用"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795363200000,
+   "sku": "36\" X 24\" · White",
+   "vine": false,
+   "verified": true,
+   "title": "Falls apart",
+   "en": "Falls apart",
+   "zh": "垫子会散架掉渣。",
+   "tags": [
+    "不耐用、开裂掉渣"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1795363200000,
+   "sku": "30\" X 18\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Looks rough and has no depth so feet feels the floor when stepping on it.",
+   "en": "Looks very rough and has no depth so one's foot feels the floor when stepping on it. The backing seems good.",
+   "zh": "垫子表面很粗糙、太薄没厚度，踩上去脚能直接感觉到地面，不过背面防滑还不错。",
+   "tags": [
+    "太薄、没脚感",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1795363200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Good product for the price",
+   "en": "Good product for the price",
+   "zh": "就这个价格来说是不错的产品。",
+   "tags": [
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795363200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Una alfombra que me hace feliz",
+   "en": "Ameeee súper suave, fresca, cómoda y súper absorbente.",
+   "zh": "超软、凉凉的、很舒服而且超吸水，非常满意。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795363200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Thick and plush",
+   "en": "Nice rug",
+   "zh": "又厚又蓬松，是块好垫子。",
+   "tags": [
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795276800000,
+   "sku": "24\" X 20\" Contour Rug · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "The sides that wrap on the side of the toilet are not the same size or shape",
+   "en": "The sides that wrap on the side of the toilet are not the same size or shape. Both sides are completely flat in this photo",
+   "zh": "包裹马桶两侧的部分尺寸和形状都不一样，两边完全是平的，和图片不符。",
+   "tags": [
+    "和视频或图片不一样",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1795276800000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "The rug is soft and it’s a nice size for the price",
+   "en": "The rug is soft and cute. It’s also a nice size for the price I got it.  So far it’s a yes for me, I like it!",
+   "zh": "垫子柔软好看，就这个价格来说尺寸也合适，整体很喜欢。",
+   "tags": [
+    "脚感软舒服",
+    "好看、配浴室",
+    "尺寸合适",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795276800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "As is",
+   "en": "It’s just how it looks it the product page. So far the grips been great haven’t busted my ass on it. It soaks up a lot of water. And it feels great coming out the shower. It’s very lightweight and easy to carry. It has also survived my washer.",
+   "zh": "和商品页图片一模一样，防滑很好没摔过，吸水多，出淋浴踩上去脚感好，轻便好搬，还经受住了洗衣机。",
+   "tags": [
+    "和描述一致",
+    "防滑不跑",
+    "吸水快干",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795276800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "This is the very best carpet I have ever owned",
+   "en": "This is the very best carpet I have ever purchased.",
+   "zh": "这是我买过最好的地垫。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1795190400000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "The backing of this has disintegrated in the washing",
+   "en": "The backing of this has disintegrated in the washing machine, leaving pieces of rubber everywhere. I've only had this for 6 months and would not recommend it for that reason.",
+   "zh": "用了半年，背面放进洗衣机洗就碎了，橡胶碎屑到处都是，因此不推荐。",
+   "tags": [
+    "洗后变形、掉毛"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795190400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Alfombra acogedora",
+   "en": "Alfombra ideal para baños o para cuarto si la utilizas para baño te absorberá toda el agua sin derramar al piso me encanta relajante para los pies si tamaño es perfecto y deja el espacio de lujo y acogedora",
+   "zh": "放浴室很理想，能吸干所有水不洒到地上，踩着放松脚，尺寸完美，让空间显得温馨。",
+   "tags": [
+    "吸水快干",
+    "尺寸合适",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795190400000,
+   "sku": "50\" X 30\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Best bathroom rugs anywhere",
+   "en": "They are very comfortable. Grips is good, contains the dirt and is super durable.  I cannot find a thing negative to say about this rug (we now have 3 of them in different sizes)",
+   "zh": "非常舒服，防滑好、能兜住灰尘、超级耐用，家里现在有三个不同尺寸的，挑不出毛病。",
+   "tags": [
+    "脚感软舒服",
+    "防滑不跑",
+    "耐用",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795190400000,
+   "sku": "30\" X 20\" · Dark Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Thanks",
+   "en": "Love it",
+   "zh": "很喜欢。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795190400000,
+   "sku": "59\" X 20\" · Red",
+   "vine": false,
+   "verified": true,
+   "title": "They are beautiful rugs.",
+   "en": "Beautiful rugs!",
+   "zh": "很漂亮的地垫。",
+   "tags": [
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795104000000,
+   "sku": "32\" X 20\" · Deep Lake",
+   "vine": false,
+   "verified": true,
+   "title": "Pass",
+   "en": "Not worth your time or money. Remains flat! Nothing like you see in the advertisement.  Go find something else",
+   "zh": "不值得买，一直是扁的、蓬不起来，和广告里看到的完全不一样，建议买别的。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1795104000000,
+   "sku": "24\" X 20\" Contour Rug · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Nowhere near as big as they make it look in the product photo",
+   "en": "Nowhere near as big as they make it look in the product photo. But it will do the job",
+   "zh": "实物远没有产品图里看起来那么大，不过凑合能用。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1795104000000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Not good quality",
+   "en": "Ordered 20*30, Got small size. quality also not that good",
+   "zh": "订的是20x30，收到却是小号的，质量也不太好。",
+   "tags": [
+    "少发、发错",
+    "尺寸比想的小",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795104000000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Worth it!",
+   "en": "Nice soft not flat like them other ones that get tasty lent fast and don’t look. Sable washable. Just told them away. Not all the other ones that come with the set but this is nice. I like this one. If I could buy a 72 x 72 size of it I would for the bathroom.",
+   "zh": "柔软不扁塌、不像别的容易粘毛变丑，可以机洗甩干，想再买72x72尺寸的放浴室。",
+   "tags": [
+    "脚感软舒服",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795104000000,
+   "sku": "24\" X 16\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Highly recommend",
+   "en": "Nice and soft",
+   "zh": "又软又舒服，强烈推荐。",
+   "tags": [
+    "脚感软舒服",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1795017600000,
+   "sku": "30\" X 20\" · Tan",
+   "vine": false,
+   "verified": true,
+   "title": "Very flimsy and thin",
+   "en": "Very flimsy product and a crease that doesn’t come out.. would not purchase another one.",
+   "zh": "产品很单薄，还有一条压不平的折痕，不会再买。",
+   "tags": [
+    "太薄、没脚感",
+    "折痕压不平"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1795017600000,
+   "sku": "24\" X 16\" · Teal",
+   "vine": false,
+   "verified": true,
+   "title": "Too small",
+   "en": "Not as thick as picture its tiny too",
+   "zh": "没有图片里那么厚，而且太小了。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感",
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1795017600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Not what is pictured",
+   "en": "Whoever said this is thick in the reviews is WRONG its not thick. In the photos it shows the foot sinking into the material almost like memory foam. This is not the case. Its thin the little spongy thingy's are played over on their sides so they are not tight and standing tall.",
+   "zh": "说评论里讲很厚的人错了：图片显示脚会陷进去像记忆棉，实际很薄，绒毛都歪倒着不立。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1795017600000,
+   "sku": "24\" X 16\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "These rugs were nice until you wash them",
+   "en": "These rugs were nice until you wash them and then the backing ends up in your washer and dryer and everywhere. And they are not really that thick, certainly not like they are pictured",
+   "zh": "垫子本来不错，但一洗背衬就脱落弄得到处都是，而且厚度也和图片不符。",
+   "tags": [
+    "洗后变形、掉毛",
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1795017600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Too small",
+   "en": "It's 30x20 alright, but just too small for bathroom.",
+   "zh": "尺寸确实是30x20，但用在浴室还是太小。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1795017600000,
+   "sku": "34\" X 21\" · Airy Blue",
+   "vine": false,
+   "verified": true,
+   "title": "Good buy",
+   "en": "Looks great and comfortable. Not sure how durable these are. a couple of washes and they appear to be loosening quite a bit.",
+   "zh": "外观好看又舒服，但担心不耐用，洗了几次就明显松散了。",
+   "tags": [
+    "好看、配浴室",
+    "脚感软舒服",
+    "洗后变形、掉毛"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1795017600000,
+   "sku": "24\" X 20\" Contour Rug · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "Rugs slide and don't have non slip backing",
+   "en": "Rugs slide and don't have non slip backing",
+   "zh": "垫子会滑动，而且没有防滑背衬。",
+   "tags": [
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795017600000,
+   "sku": "30\" X 18\" · Teal",
+   "vine": false,
+   "verified": true,
+   "title": "The best I’ve ever bought",
+   "en": "The color is gorgeous, but that’s not the most important part. Usually, these mats end up flat under foot. All I have to do is pick it up and shake it out. It looks new every time. I bought 3 and will probably buy more. I couldn’t be happier.",
+   "zh": "颜色很漂亮，垫子不会踩塌，抖一抖就像新的一样，买了3块还会回购。",
+   "tags": [
+    "好看、配浴室",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795017600000,
+   "sku": "24\" X 16\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "small bathroom friendly",
+   "en": "small bathroom friendly, light weight, clean, durable, brought 2 of them thats how much i loved the feeling and look",
+   "zh": "适合小浴室，轻便、干净又耐用，买了两块，很喜欢脚感和外观。",
+   "tags": [
+    "好看、配浴室",
+    "脚感软舒服",
+    "耐用",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795017600000,
+   "sku": "59\" X 24\" · Ivory",
+   "vine": false,
+   "verified": true,
+   "title": "very nice rug! Just wrong size",
+   "en": "very nice rug! Just wrong size. ordering same rug in different size.",
+   "zh": "垫子很好，只是尺寸不合适，会再买同款不同尺寸的。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795017600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Comfortable, easy it to clean and very grips very well",
+   "en": "Comfortable, easy it to clean and very grips very well I",
+   "zh": "踩着舒服、容易清洗、防滑抓地很好。",
+   "tags": [
+    "脚感软舒服",
+    "好清洗",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795017600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Really holds water",
+   "en": "Using in bathroom. Really holds water",
+   "zh": "用在浴室，吸水能力很强。",
+   "tags": [
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1795017600000,
+   "sku": "24\" X 20\" Contour Rug · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "Fits",
+   "en": "Good size",
+   "zh": "尺寸合适。",
+   "tags": [
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794931200000,
+   "sku": "30\" X 20\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Pass",
+   "en": "Rug is crooked. I thought it would correct after a few washes, but its worse",
+   "zh": "垫子是歪的，洗了几次反而更歪了。",
+   "tags": [
+    "洗后变形、掉毛"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794931200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Does not hold up in the wash",
+   "en": "Everything was great, until I washed the rug.Washed in cold water on gentle cycle. This is how it came out of the washer. A smaller rug had no damage.",
+   "zh": "本来都很好，但用冷水轻柔模式洗后垫子就坏了，小尺寸的那条没坏。",
+   "tags": [
+    "洗后变形、掉毛"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794931200000,
+   "sku": "24\" X 20\" Contour Rug · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "It’s a lot smaller than the picture",
+   "en": "It’s a lot smaller than the picture.",
+   "zh": "实物比图片上小很多。",
+   "tags": [
+    "和视频或图片不一样",
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794931200000,
+   "sku": "30\" X 20\" · Orange",
+   "vine": false,
+   "verified": true,
+   "title": "Very nice",
+   "en": "Great color. Great quality  Absorbs well and has good grip. Thick piling, will be buying same but different color for another bathroom. Recommend",
+   "zh": "颜色好看质量好，吸水强防滑好，绒毛厚实，会再买别的颜色放另一个浴室并推荐。",
+   "tags": [
+    "好看、配浴室",
+    "吸水快干",
+    "防滑不跑",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794931200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Great rug and service",
+   "en": "Outstanding.",
+   "zh": "非常出色。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794844800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Avoid these poor quality inconsistent products",
+   "en": "Ordered 2 mats together different sizes however the color difference is unacceptable!Poor quality!",
+   "zh": "一起买的两块不同尺寸垫子颜色差别大到无法接受，质量差。",
+   "tags": [
+    "颜色不对",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794844800000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "dont",
+   "en": "too small not the correct size thats posted",
+   "zh": "太小了，和标注的尺寸不符。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794844800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "no padding",
+   "en": "I received this rug and it has absolutely no padding in it. its just chenille and a backing. I mean, i guess thats why i t was only $8.99?",
+   "zh": "收到发现完全没有衬垫，就只有雪尼尔和背衬，怪不得才卖8.99美元。",
+   "tags": [
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794844800000,
+   "sku": "30\" X 20\" · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "Was definitely not that thick and cushiony!",
+   "en": "Was definitely not that thick and cushiony!",
+   "zh": "绝对没有图片说的那么厚、那么软。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1794844800000,
+   "sku": "30\" X 20\" · Orange",
+   "vine": false,
+   "verified": true,
+   "title": "Measure instead of relying on photos. This is still a good product worth purchasing.",
+   "en": "Added a great pop of color to my guest bathroom but one was smaller than expected.",
+   "zh": "给客用浴室添了很亮眼的颜色，但有一块比预期小，建议自己量尺寸别只看照片。",
+   "tags": [
+    "好看、配浴室",
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794844800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "I really like this Bathroom rug, so does my Cat",
+   "en": "I really like this Bathroom rug, so does my Cat.  It's very comfortable, doesn't slip and is easy to clean.",
+   "zh": "很喜欢这块浴室地垫，猫也喜欢，踩着舒服、不滑而且容易清洁。",
+   "tags": [
+    "脚感软舒服",
+    "防滑不跑",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794758400000,
+   "sku": "59\" X 24\" · Sage Green",
+   "vine": false,
+   "verified": true,
+   "title": "it started shedding, and it became even thinner and much less plush",
+   "en": "I ordered this rug because I already owned it in a different color and from another seller, so I expected them to be very similar. At first, it felt a bit low pile, but I thought maybe I was being too critical. After a few days, it started shedding, and it became even thinner and much less plush than I expected. I did have the option to return all four rugs for a full refund, but I didn’t feel right about it, since I didn’t want them sent to another customer. I reached out to the seller requesting a partial refund to at least compensate for the poor quality, but I never got a response. Although I kept them, I wouldn’t recommend these rugs to anyone. They just don’t hold up.",
+   "zh": "之前在别家买过同款另一色，这次买来发现绒毛偏矮，几天后开始掉毛、变得更薄更不蓬松，联系卖家要部分退款也没人回复，不推荐。",
+   "tags": [
+    "洗后变形、掉毛",
+    "太薄、没脚感",
+    "退货退款麻烦"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794758400000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Horrible cheap made",
+   "en": "It was delivered in a small plastic bag, I took it out and it smelled like rubber, it was rolled up and the Mat bottom was stuck together, I would not recommend this.",
+   "zh": "垫子装在小塑料袋里寄来，打开一股橡胶味，卷着且底部粘在一起，不推荐。",
+   "tags": [
+    "有异味",
+    "物流慢、包装破"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794758400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Product photo it’s not even close",
+   "en": "Product photo it’s not even close, poor quality!",
+   "zh": "实物和产品照片差很远，质量差。",
+   "tags": [
+    "和视频或图片不一样",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1794758400000,
+   "sku": "59\" X 24\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Didn’t last a year",
+   "en": "It’s ok. Doesn’t get lumpy with regular use. Seems absorbent enough, but takes a bit to dry if really drenched. Rubber backing failed after 9 months of use, washed regularly every 2 weeks on gentle, dry on low heat.",
+   "zh": "日常用不起球，吸水还行，但泡透后干得慢；每两周按轻柔档机洗、低温烘干，用了9个月后橡胶底失效了。",
+   "tags": [
+    "耐用",
+    "不吸水、干得慢",
+    "不耐用、开裂掉渣"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1794758400000,
+   "sku": "24\" X 16\" · Purple",
+   "vine": false,
+   "verified": true,
+   "title": "Nice colorful",
+   "en": "Pretty",
+   "zh": "就是觉得挺好看的。",
+   "tags": [
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794758400000,
+   "sku": "44\" X 32\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Perfectly Huge, thick, and soft",
+   "en": "Actually Huge and soft. Nice and thick. Still can close the bathroom door. Exactly as described and possibly better quality than expected. Nice slate gray color.",
+   "zh": "真的大、软、厚，还能关上浴室门，和描述完全一致，质量甚至超预期，岩灰色很好看。",
+   "tags": [
+    "尺寸合适",
+    "脚感软舒服",
+    "和描述一致",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794758400000,
+   "sku": "30\" X 20\" · Tan",
+   "vine": false,
+   "verified": true,
+   "title": "I love these rugs",
+   "en": "I love these rugs. It's like they never get wet. It's so cool. I've had this one for a very long time. I thought that I'd had already gave a review on it. Other than that I bought my mom one too just not too long ago so that tells you something about these rugs. I like them. They work. Anything that works. It's good you got to have it to work.",
+   "zh": "太喜欢了，就像永远不会湿一样，用了很久，最近还给妈妈也买了一块。",
+   "tags": [
+    "吸水快干",
+    "耐用",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794758400000,
+   "sku": "24\" X 16\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "These small bathroom rugs are so cute and practical",
+   "en": "These small bathroom rugs are so cute and practical! I love how they add a soft, cozy touch to the bathroom without taking up too much space. They’re perfect for placing in front of the sink, toilet, or shower. Such a nice little addition to any bathroom!",
+   "zh": "小浴室垫又可爱又实用，软软的很温馨、不占地方，放洗手台、马桶或淋浴房前都合适。",
+   "tags": [
+    "好看、配浴室",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794758400000,
+   "sku": "70\" X 24\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Excellent Quality...so far!",
+   "en": "Okay! I am pleasantly surprised at the quality and the plushness of the rugs...They are the perfect sizes as shown for my vanity and shower...love them. Will update this review after my first machine washing and drying....",
+   "zh": "质量和绒毛厚度让人惊喜，尺寸和展示的一样，适合洗手台和淋浴房，等第一次机洗后再更新。",
+   "tags": [
+    "和描述一致",
+    "尺寸合适",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794758400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Muy Absorbente.  5 estrellas.",
+   "en": "Me encantó ya que es muy absorbente, se puede lavar a maquina y poner en la secadora.",
+   "zh": "很喜欢，非常吸水，可以机洗还能放烘干机。",
+   "tags": [
+    "吸水快干",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794758400000,
+   "sku": "24\" X 16\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Mamiebee",
+   "en": "I love this bathroom rug the price is right for the size",
+   "zh": "喜欢这块浴室地垫，这个尺寸配这个价格很划算。",
+   "tags": [
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794758400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Nice mat well worth the money",
+   "en": "Nice mat well worth the money",
+   "zh": "垫子不错，很值这个钱。",
+   "tags": [
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794758400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Comfortable",
+   "en": "It was comfortable",
+   "zh": "踩着很舒服。",
+   "tags": [
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794672000000,
+   "sku": "30\" X 20\" · Brown",
+   "vine": false,
+   "verified": true,
+   "title": "Skip the Vendor",
+   "en": "Obviously I should have verified the size, but the product page is set up to make you think you're getting the size clearly displayed in pictures, when in reality the standard selection is a baby wipe-sized one",
+   "zh": "没仔细核对尺寸，但商品页面设计得让人以为会拿到图片里展示的尺寸，实际默认款只有湿巾那么小。",
+   "tags": [
+    "尺寸比想的小",
+    "和视频或图片不一样"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794672000000,
+   "sku": "20\" X 20\" Contour Rug · Ivory",
+   "vine": false,
+   "verified": true,
+   "title": "Does not have good grip",
+   "en": "Does not have good grip. Moves around on a hard surface.  Not very cushiony.",
+   "zh": "抓地力不好，在硬地面上会滑动移位，垫得也不够软。",
+   "tags": [
+    "会滑、垫子会跑",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1794672000000,
+   "sku": "24\" X 20\" Contour Rug · Orange",
+   "vine": false,
+   "verified": true,
+   "title": "This is small.  color is nice.",
+   "en": "This is a little small.  The color is so nice and the rug is soft and durable.  BUT it is too small it needs to be longer all the way around.",
+   "zh": "颜色很好看、垫子软又耐用，但太小了，四周都还需要再加长。",
+   "tags": [
+    "颜色不对",
+    "尺寸比想的小",
+    "好看、配浴室",
+    "耐用"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1794672000000,
+   "sku": "30\" X 20\" · Sage Green",
+   "vine": false,
+   "verified": true,
+   "title": "Safety concerns",
+   "en": "The color was perfect but the size is small, and the rubber backing is poor quality, it moves around. Not recommended for safety",
+   "zh": "颜色很完美，但尺寸偏小，橡胶底质量差、会移位，有安全隐患不推荐。",
+   "tags": [
+    "尺寸比想的小",
+    "会滑、垫子会跑",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794672000000,
+   "sku": "36\" X 24\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Great bathroom rug",
+   "en": "Super soft and absorbent. The chenille pile is much softer and more absorbent than the shag type, and I like the look better.  I washed it before using and there was no sign of falling apart.",
+   "zh": "超级软又吸水，雪尼尔绒比长绒款更软更吸水，外观也更喜欢，用前先洗过没有散架迹象。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干",
+    "洗了不变形"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794672000000,
+   "sku": "30\" X 20\" · Burgundy",
+   "vine": false,
+   "verified": true,
+   "title": "Sturdy but yet soft",
+   "en": "Sturdy but yet soft. I’m happy with my purchase. The color is perfect- deep and burgundy.",
+   "zh": "结实又柔软，酒红色很正，买家很满意。",
+   "tags": [
+    "脚感软舒服",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794672000000,
+   "sku": "30\" X 20\" · Teal",
+   "vine": false,
+   "verified": true,
+   "title": "Fast delivery. Great value",
+   "en": "These are so soft. Love the chenille. Great value. Cool colors.",
+   "zh": "雪尼尔很软，颜色好看，性价比高，到货也快。",
+   "tags": [
+    "脚感软舒服",
+    "好看、配浴室",
+    "便宜划算",
+    "到货快"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794672000000,
+   "sku": "40\" X 32\" · Sage Green",
+   "vine": false,
+   "verified": true,
+   "title": "Thick and lush.",
+   "en": "Haven’t washed it yet. So far really good quality.",
+   "zh": "厚实浓密，还没洗过，目前质量很好。",
+   "tags": [
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794585600000,
+   "sku": "59\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "did not work for me.",
+   "en": "Felt funny on my feet like there was something pocking me like a thistle or a stiff piece of thread. I stopped using it and went back to my old one.  Might be good for dog bowl to soak up water because it did do that well.",
+   "zh": "踩上去硌脚像有硬刺，放弃使用换回旧垫；但承认吸水不错，可考虑放狗碗下。",
+   "tags": [
+    "硌脚、脚感怪",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794585600000,
+   "sku": "30\" X 20\" · Deep Plum",
+   "vine": false,
+   "verified": true,
+   "title": "Poor quality",
+   "en": "Thin not very fluffy",
+   "zh": "质量差，很薄也不蓬松。",
+   "tags": [
+    "太薄、没脚感",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1794585600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Nice",
+   "en": "Good quality",
+   "zh": "质量不错。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794585600000,
+   "sku": "30\" X 20\" · Sand",
+   "vine": false,
+   "verified": true,
+   "title": "I truly love the comfort of this rug",
+   "en": "I truly love the comfort of this rug. They have a nice grip so they don’t slough around and they are easy to clean. I shake them out often and they look fresh, but I also have washed them in my washing machine. They are easy to clean. I love the style.",
+   "zh": "脚感舒服，防滑不乱跑，可机洗好清洁，样子也好看。",
+   "tags": [
+    "脚感软舒服",
+    "防滑不跑",
+    "好清洗",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794585600000,
+   "sku": "30\" X 20\" · Dusty Rose",
+   "vine": false,
+   "verified": true,
+   "title": "Good look and quality",
+   "en": "Good look and quality.  Just make sure you measure the area you want to cover.  I had to return because I ordered to small but plan on ordering the correct size!",
+   "zh": "好看质量好，但下单尺寸买小了只能退货，打算重新买对的尺寸。",
+   "tags": [
+    "好看、配浴室",
+    "尺寸比想的小",
+    "退货退款麻烦"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794585600000,
+   "sku": "36\" X 24\" · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "It’s lovely",
+   "en": "Very lovely, perfect to step on outside your shower.  Color is as pictured, also good quality",
+   "zh": "很漂亮，颜色和图片一致，铺在淋浴外踩很合适，质量好。",
+   "tags": [
+    "好看、配浴室",
+    "和描述一致"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794585600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Soft and doesn't slide when stepped on",
+   "en": "Works great in bathroom with tile floor doesn't slide around",
+   "zh": "瓷砖浴室里用着很好，踩上去不打滑不乱跑。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794499200000,
+   "sku": "36\" X 24\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "don’t waste your money vey thin and not mich cushion",
+   "en": "Not what I expected, don’t waste your money, very thin and not very comfortable to stand on tile flooring.",
+   "zh": "和预期不符，太薄，踩在瓷砖地上不舒服，别浪费钱。",
+   "tags": [
+    "太薄、没脚感",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794499200000,
+   "sku": "30\" X 18\" · Coral",
+   "vine": false,
+   "verified": true,
+   "title": "Very small",
+   "en": "Muy pequeño, very small",
+   "zh": "垫子非常小。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794499200000,
+   "sku": "32\" X 20\" · Dark Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Not for me!! These rugs are not comfy at all",
+   "en": "Not for me!! These rugs are not comfy at all there is no kind of padding. I wasted my money they were not worth it",
+   "zh": "完全不舒适，一点缓冲都没有，感觉钱白花了不值。",
+   "tags": [
+    "太薄、没脚感",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794499200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Disappointed",
+   "en": "This was very disappointing. It looks really thick but isn't. I won't buy again.",
+   "zh": "很失望，看着厚实际不厚，不会再买。",
+   "tags": [
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1794499200000,
+   "sku": "30\" X 20\" · Brown",
+   "vine": false,
+   "verified": true,
+   "title": "A duras penas con lo prometido.",
+   "en": "Suave y práctico",
+   "zh": "勉强符合承诺，柔软又实用。",
+   "tags": [
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794499200000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Love these.  Perfect size and fit for bathroom shower area.",
+   "en": "Love these.  Perfect size and fit for bathroom shower area.  Wash well.  Lasts well.  Does not slip badly.  Is a proper weight.  Definitely comfy to stand on.",
+   "zh": "尺寸正好适合淋浴区，洗后好、耐用、不打滑、有分量、站着舒服。",
+   "tags": [
+    "尺寸合适",
+    "洗了不变形",
+    "耐用",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794412800000,
+   "sku": "24\" X 20\" Contour Rug · Rustic Terracotta",
+   "vine": false,
+   "verified": true,
+   "title": "No cushion",
+   "en": "They have lied about the cushion this barely has any cushion at all",
+   "zh": "宣传的缓冲是骗人的，几乎没有衬垫。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1794412800000,
+   "sku": "40\" X 24\" · Dusty Rose",
+   "vine": false,
+   "verified": true,
+   "title": "Beware if ordering more than one in same color!  AND don't expect them to be the right shape!",
+   "en": "I bought two sizes in the Dusty Rose color and they don't match!  I guess I should have just ordered the same size for both!  😕Edit:  I ordered another one in the size that I had been using, thinking two of the same size would be the same color.  NOPE!  The latest one does however match the other size!Bottom line now ... Buying multiples of ANY size does not mean they will be the same color!",
+   "zh": "买的Dusty Rose色两个尺寸颜色不匹配，再买同尺寸颜色也不一致，多买同色别指望颜色统一。",
+   "tags": [
+    "颜色不对"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1794412800000,
+   "sku": "24\" X 16\" · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "Love it good and soft",
+   "en": "Love it good and soft.  Absorbs  water well",
+   "zh": "很喜欢，柔软，吸水很好。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794412800000,
+   "sku": "32\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Bathroom Rugs 32x20",
+   "en": "The grip is perfect, doesn’t slide or move around and catches all the water, easy to clean and matches my bathroom perfectly, size was great. No shedding yet.",
+   "zh": "防滑很到位不跑，吸水好，好清洗，和浴室很搭，尺寸合适，目前不掉毛。",
+   "tags": [
+    "防滑不跑",
+    "吸水快干",
+    "好清洗",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794412800000,
+   "sku": "34\" X 21\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Absorbency",
+   "en": "Awesome it absolutely absorbs all the water from shower abd it is beautiful in ny vathroom",
+   "zh": "超赞，能吸干淋浴后所有的水，放在浴室里也好看。",
+   "tags": [
+    "吸水快干",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794412800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Love the mat fits perfect not to big just right size",
+   "en": "Love the mat fits perfect not to big just right size. Easy to was and clean",
+   "zh": "垫子大小正合适，不大不小，还好清洗好打理。",
+   "tags": [
+    "尺寸合适",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794412800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "A useful bathroom rug",
+   "en": "Very soft, long and absorbent and simple washing instructions, good price and has grip.",
+   "zh": "很软、吸水、清洗说明简单，价格实惠还防滑。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干",
+    "好清洗",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794412800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "The grip",
+   "en": "I client like it",
+   "zh": "买家表示喜欢这个抓地力。",
+   "tags": [
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794326400000,
+   "sku": "30\" X 20\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Backing started falling apart with 3 washings",
+   "en": "Backing started falling apart with 3 washings. I did not put in dryer just washed 3 times and it’s falling apart. Definitely not purchasing a replacement.",
+   "zh": "垫子背胶只机洗了三次就开始开裂脱落，没用烘干机，不会再买。",
+   "tags": [
+    "不耐用、开裂掉渣"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794326400000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Not good on my bathroom floor it slides making it possible to fall",
+   "en": "Not good on my bathroom floor it slides making it possible to fall definitely need to add some grip using on floors",
+   "zh": "在浴室地板上会打滑，容易让人摔倒，必须自己加防滑措施。",
+   "tags": [
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794326400000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "The rugs look nice but they have a terrible smell",
+   "en": "The rugs look nice, but they have a terrible smell! After wrapping, the smelt very strong of cat urine?!",
+   "zh": "垫子好看但味道难闻，打开包装后有股像猫尿的强烈气味。",
+   "tags": [
+    "有异味"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1794326400000,
+   "sku": "34\" X 21\" · Lavender",
+   "vine": false,
+   "verified": true,
+   "title": "Less attractive",
+   "en": "Much smaller and less attractive than shown",
+   "zh": "实物比图片展示的更小、更不好看。",
+   "tags": [
+    "和视频或图片不一样",
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794326400000,
+   "sku": "59\" X 35\" · Aqua Sky",
+   "vine": false,
+   "verified": true,
+   "title": "My great grandson loves this bath mat in his bathroom",
+   "en": "My great grandson loves this bath mat in his bathroom.",
+   "zh": "曾孙非常喜欢他浴室里的这块地垫。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794326400000,
+   "sku": "24\" X 16\" · Blackish Green",
+   "vine": false,
+   "verified": true,
+   "title": "Excellent!",
+   "en": "Just right texture for bath mat!",
+   "zh": "作为浴室地垫，脚感质地刚刚好。",
+   "tags": [
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794326400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Quick drying, absorbent and soft",
+   "en": "Love this item",
+   "zh": "干得快、吸水又柔软，很喜欢。",
+   "tags": [
+    "吸水快干",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794240000000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Fred",
+   "en": "It’s not quality. I cancel one of them  but  I will return .",
+   "zh": "质量不行，取消了一件，还要退货。",
+   "tags": [
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794240000000,
+   "sku": "47\" X 32\" · Brown",
+   "vine": false,
+   "verified": true,
+   "title": "Not worth it.",
+   "en": "Slid across a clean, dry floor. Like, what's the point?",
+   "zh": "在干净干燥的地板上照样打滑，完全不知道买它干嘛。",
+   "tags": [
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1794240000000,
+   "sku": "40\" X 24\" · Dark Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Mediocre",
+   "en": "Great color. Arrived exactly as pictured. However, they are not very thick. For the price, I expected a better quality",
+   "zh": "颜色好看、和图片一致，但不够厚，这个价位本该品质更好。",
+   "tags": [
+    "好看、配浴室",
+    "和描述一致",
+    "太薄、没脚感",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1794240000000,
+   "sku": "30\" X 18\" · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "Ok but not as thick as it appears on the picture",
+   "en": "Ok but not as thick as it appears on the picture",
+   "zh": "还行，但没有图片上看起来那么厚。",
+   "tags": [
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794240000000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "KITTY LOVING THROW RUG FOR BATH",
+   "en": "I THOUGHT WHEN I RECEIVED THIS ITEM THAT IT WAS NOT GOING TO WORK. BUT I HAD TO EAT MY THOUGHTS. IT TURNS OUT THAT I TOOK MY TIME OPENING IT. AND LOW AND BEHOLD IT IS PERFECT AND TIKI MY KITTY LOVES THE WAY THE GRAIN GOES FIRST ONE WAY AND THEN THE OTHER! SOLD",
+   "zh": "本来以为不行，慢慢打开后发现很完美，猫咪喜欢绒毛的方向变化，很满意。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794240000000,
+   "sku": "40\" X 32\" · Ivory",
+   "vine": false,
+   "verified": true,
+   "title": "Perfect.",
+   "en": "Love it.  Great color, nice and thick and large enough for my bathroom",
+   "zh": "很喜欢，颜色好看，又厚又大，够铺浴室。",
+   "tags": [
+    "好看、配浴室",
+    "脚感软舒服",
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794240000000,
+   "sku": "30\" X 20\" · Deep Navy Blue",
+   "vine": false,
+   "verified": true,
+   "title": "Great buy",
+   "en": "Well constructed soft and fits well",
+   "zh": "做工不错、很软、尺寸也合适。",
+   "tags": [
+    "脚感软舒服",
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794240000000,
+   "sku": "70\" X 24\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Water Absorbing Runner.",
+   "en": "Great runner for a bathroom..",
+   "zh": "很适合浴室的吸水走廊垫。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794153600000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Quite possibly the worst rug I've ever purchased",
+   "en": "Quite possibly the worst rug I've ever purchased, I expected even a little bit of padding in the rug but there's none & several areas you see open lines to the bottom of the backing. Honestly feels like stepping on something somebody dropped on the floor, nothing at all like a rug & so disappointing",
+   "zh": "几乎没有一点缓冲，背胶处有裂缝透底，踩上去完全不像地垫，太失望了。",
+   "tags": [
+    "太薄、没脚感",
+    "到手有破损"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1794153600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Just ok quality",
+   "en": "Didn’t like quality felt little hardGray color wasn’t pretty",
+   "zh": "不喜欢质量，垫子有点硬，灰色也不好看。",
+   "tags": [
+    "看着廉价、做工差",
+    "颜色不对"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1794153600000,
+   "sku": "24\" X 16\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Nice rug but didn’t realizes  how small it was",
+   "en": "Nice rug.. didn’t realize how small it was",
+   "zh": "垫子不错，但没料到这么小。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1794153600000,
+   "sku": "30\" X 20\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Looks nothing like advertised",
+   "en": "Not cushioned or thick as advertised.",
+   "zh": "和广告里完全不一样，没有宣传的那么厚实有缓冲。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1794153600000,
+   "sku": "47\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Exactly as ordered",
+   "en": "Nice rug.",
+   "zh": "和订购的一样，是块不错的地垫。",
+   "tags": [
+    "和描述一致"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794153600000,
+   "sku": "59\" X 20\" · Aqua Sky",
+   "vine": false,
+   "verified": true,
+   "title": "Vibrant color, plush texture.",
+   "en": "I was thrilled to find this beautiful runner for my bathroom. The color, size, and absorbency are just what I was looking for.The color is so pretty. It makes me smile when I walk into the room, and its great quality and perfect fit will keep me smiling.",
+   "zh": "浴室长条垫颜色鲜艳、脚感蓬松，尺寸吸水性都符合期待，质量好很合意。",
+   "tags": [
+    "好看、配浴室",
+    "吸水快干",
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1794067200000,
+   "sku": "24\" X 16\" · Airy Blue",
+   "vine": false,
+   "verified": true,
+   "title": "Quality is good but much smaller than I thought it would be",
+   "en": "Quality is good but much smaller than I thought it would be!",
+   "zh": "质量不错，但比想象中小很多。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1794067200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Good for price!",
+   "en": "Very soft material, it does feel a little on the thin side and could probably tarnish easily. Doesn’t leak through after showers, it adheres to the floor well and doesn’t slide. Good for the price. I bought 2",
+   "zh": "材质很软但略薄、可能容易显旧，淋浴后不渗水、贴地不滑，价格划算买了两块。",
+   "tags": [
+    "脚感软舒服",
+    "防滑不跑",
+    "吸水快干",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794067200000,
+   "sku": "24\" X 16\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Worth the money!",
+   "en": "Soft bathroom rugs that stay in place.",
+   "zh": "柔软的浴室垫，用着值这个价，还能稳稳待在原地。",
+   "tags": [
+    "脚感软舒服",
+    "防滑不跑",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1794067200000,
+   "sku": "30\" X 20\" · Red",
+   "vine": false,
+   "verified": true,
+   "title": "The rugs are working out fine.",
+   "en": "The rugs are working out fine.",
+   "zh": "垫子用起来挺好的。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793980800000,
+   "sku": "30\" X 20\" · White",
+   "vine": false,
+   "verified": true,
+   "title": "they have completely fallen apart",
+   "en": "I bought two of these and they have completely fallen apart. Soft but not worth it.",
+   "zh": "买了两块都完全散架了，虽然软但不值。",
+   "tags": [
+    "不耐用、开裂掉渣",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793980800000,
+   "sku": "30\" X 20\" · Pink",
+   "vine": false,
+   "verified": true,
+   "title": "Color not as advertised",
+   "en": "The color was not as pictured, I ordered the bright pink one but what I received was a light pastel pink. Otherwise the product is acceptable, but when decorating my bathroom I was going for a a brighter pink. I ended up just working around this color because returning items is a pain in the butt lol. Would be nice if they added like foam or something to make it more comfortable, I just put it over my old memory foam bath mat to make it more comfortable to step on. This lighter pink color shows dirt easily.",
+   "zh": "颜色和图片不符，订的亮粉收到的是浅粉；太薄只能垫旧记忆棉垫上用，浅粉色显脏，退货麻烦只能凑合。",
+   "tags": [
+    "颜色不对",
+    "太薄、没脚感",
+    "容易脏、粘毛",
+    "退货退款麻烦"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793980800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Washes perfectly and is wearing wonderfully",
+   "en": "I was expecting to be disappointed with this rug, because I had been with so many others I tried. This rug has held up to all the visiting grandchildren (they don’t do anything softly as we play hard with them in this house). It washes up perfectly after each visit.",
+   "zh": "原本担心会失望，结果垫子经住了孙辈们折腾，每次玩闹后机洗都完好如新。",
+   "tags": [
+    "耐用",
+    "洗了不变形",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793980800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "I really love it great absorption , and feels wonderful to walk upon after ya shower",
+   "en": "I really love it great absorption , and feels wonderful to walk upon after ya shower. Pleased with it .",
+   "zh": "很喜欢，吸水很棒，洗完澡踩上去脚感很舒服。",
+   "tags": [
+    "吸水快干",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793980800000,
+   "sku": "40\" X 24\" · Aqua Sky",
+   "vine": false,
+   "verified": true,
+   "title": "Fits nicely by shower door and nice to step on",
+   "en": "Fits nicely by shower door and nice to step on",
+   "zh": "铺在淋浴房门口尺寸刚好，踩上去很舒服。",
+   "tags": [
+    "尺寸合适",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793980800000,
+   "sku": "30\" X 20\" · Warm Taupe",
+   "vine": false,
+   "verified": true,
+   "title": "Great buy!",
+   "en": "Comfortable and the bottom grips the tile well!",
+   "zh": "踩着舒服，底部在瓷砖上抓得很牢。",
+   "tags": [
+    "脚感软舒服",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793980800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Nice little rug for the price!",
+   "en": "Nice little rug for the price!",
+   "zh": "这个价格买块小地垫很划算。",
+   "tags": [
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793894400000,
+   "sku": "30\" X 20\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Nice Rugs Poor Service",
+   "en": "Horrible sent it back and in same packaging no refund! What's going wrong with customer service!!!",
+   "zh": "垫子不错但服务糟糕，原包装退回后一直没退款，客服有问题。",
+   "tags": [
+    "退货退款麻烦"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1793894400000,
+   "sku": "47\" X 24\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Color does not match",
+   "en": "The color is soooooo offf. It’s like a green/grey? Tbh I’ve never seen this color before so I don’t know if I just got a bad batch. The material is soft, but there is ZERO cushion. It’s basically like having something soft under your feet but is just as hard as the floor.",
+   "zh": "颜色差得离谱，像绿灰色；材质软但完全没有缓冲，和踩地板一样硬。",
+   "tags": [
+    "颜色不对",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1793894400000,
+   "sku": "40\" X 24\" · Deep Lake",
+   "vine": false,
+   "verified": true,
+   "title": "Ehh",
+   "en": "Ehh... the mat was a lot thinner than I expected. Feels cheap, like as if I purchased it off of Temu or something. Very disappointing. The color was off as well. On Amazon, it looks more dark teal but in person it looks very blue. So.. big disappointment",
+   "zh": "垫子比预期薄很多，感觉廉价像Temu货，颜色也偏了：图上深青实际很蓝。",
+   "tags": [
+    "太薄、没脚感",
+    "看着廉价、做工差",
+    "颜色不对"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793894400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Not good quality",
+   "en": "Thin, not thick",
+   "zh": "薄，不够厚。",
+   "tags": [
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793894400000,
+   "sku": "59\" X 24\" · Red",
+   "vine": false,
+   "verified": true,
+   "title": "Pleasingly Plush",
+   "en": "This is my first time purchasing this particular size, but I've bought several others, and I keep coming back for more! These rugs are wonderfully plush, look so elegant, and hold up beautifully. The rubber backing is another big plus. They stay exactly where I put them, and even my iRobot glides right over them without getting hung up! They also clean up beautifully, which makes them as practical as they are attractive. It's not often I find something that checks all the boxes, but these rugs certainly do. There's a reason I keep buying them!",
+   "zh": "多次回购的老买家，夸垫子绒厚优雅、耐用、橡胶背防滑不移位，扫地机器人都能顺利碾过，还好清洗。",
+   "tags": [
+    "回购、推荐",
+    "脚感软舒服",
+    "防滑不跑",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793894400000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "This is a really good bath mat",
+   "en": "This is a really good bath mat. The grip on the bottom that sticks to the floor so well so I don't have to worry about slippage and it's fairly absorbentNot really sure what more you could need out of a bath mat, but there are some perks to the fact that it feels nice under my feet",
+   "zh": "夸地垫底部抓地力强不用担心打滑，吸水性不错，踩上去脚感也很舒服。",
+   "tags": [
+    "防滑不跑",
+    "吸水快干",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793894400000,
+   "sku": "30\" X 20\" · Deep Plum",
+   "vine": false,
+   "verified": true,
+   "title": "Cheap but decent",
+   "en": "The color isn’t as dull as I wanted If you know what I’m saying.. very soft and seems durable good grip and material is decent. Kinda cheap tho",
+   "zh": "颜色没有想象中那么暗沉，很软、抓地好、材质不错看着耐用，但感觉有点廉价。",
+   "tags": [
+    "和描述一致",
+    "脚感软舒服",
+    "防滑不跑",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793894400000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Really, really nice thick bath mat for the price",
+   "en": "Really, really nice thick bath mat for the price. Does not shed and stays put on the floor. Highly recommend.",
+   "zh": "夸这个价格买到厚实的地垫很值，不掉毛、在地上不移位，强烈推荐。",
+   "tags": [
+    "便宜划算",
+    "洗了不变形",
+    "防滑不跑",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793808000000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Doesn't hold.watwr",
+   "en": "This rug is terrible. It doesnt absorb moisture, in fact it seeped eight through To my floor",
+   "zh": "地垫不吸水，水分直接渗到地板上了，买家很不满。",
+   "tags": [
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793808000000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Smells bad!",
+   "en": "The rug smelled terrible! I tried washing it and it still stunk.",
+   "zh": "垫子异味很重，洗过之后依然发臭。",
+   "tags": [
+    "有异味"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793808000000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Definitely not as plush as it looks in the pictures but Still good quality and worth the price",
+   "en": "Definitely not as plush as it looks in the pictures. Still good quality and worth the price.",
+   "zh": "没图片里看着那么蓬松厚实，但质量还是不错、价格也值。",
+   "tags": [
+    "和视频或图片不一样",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1793808000000,
+   "sku": "36\" X 24\" · Dark Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Anti fatigue kitchen mat",
+   "en": "Thick anti fatigue kitchen mat is very nice.  You can feel the relief when stepping or standing on it.  Durable, easy to clean.  Only con is it moves after two weeks.  Loses the grip.  Also needs larger size capabilities.",
+   "zh": "厚实的抗疲劳垫踩上去很解乏、耐用易清洗，但用两周后会移位失去抓地力，希望能有更大的尺寸。",
+   "tags": [
+    "脚感软舒服",
+    "好清洗",
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793721600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Don’t buy",
+   "en": "Don’t buy this…. The picture is a misleading image of the horrible,Cheap piece was sent .",
+   "zh": "说图片误导人，实际收到的是廉价糟糕的东西，劝大家别买。",
+   "tags": [
+    "和视频或图片不一样",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1793721600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Not Fall Proof",
+   "en": "it's attractive and a great price but it is not heavy enough.  It could cause either a  trip and fall or slip hazard.",
+   "zh": "垫子好看价格也好，但太轻不够重，可能造成绊倒或滑倒的风险。",
+   "tags": [
+    "好看、配浴室",
+    "便宜划算",
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1793721600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Tiny",
+   "en": "Tiny",
+   "zh": "只说了「太小」。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1793721600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Cheap",
+   "en": "Cheap",
+   "zh": "只说了一个词「廉价」。",
+   "tags": [
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1793721600000,
+   "sku": "24\" X 24\" Contour Rug · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Nice rug",
+   "en": "I thought it was going to go around my toilet more. Nice rug, but too short for around the toilet.",
+   "zh": "本以为能围着马桶铺一圈，但垫子太短不够长，东西本身还不错。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793635200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Not super plush",
+   "en": "Not as thick & plush as the photo appears your foot is sinking into a comfy, thick mat, but not what we received.",
+   "zh": "没照片里那么厚实蓬松，脚踩上去不是想象中陷进柔软厚垫的感觉。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793635200000,
+   "sku": "59\" X 20\" · Peacock Blue",
+   "vine": false,
+   "verified": true,
+   "title": "Vibrant but too thick for my door. Keeps getting stuck",
+   "en": "Vibrant but too thick for my door. Keeps getting stuck",
+   "zh": "颜色鲜艳好看，但太厚导致门老是被卡住。",
+   "tags": [
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1793635200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "The grip on the backside is great. Not much padding though.",
+   "en": "Not a soft as the images make it appear. The grip on the backside is great. It holds its place on a tile floor. Fabric is okay. Color looks just like the photos . Overall it’s good but if you are looking for a mat with padding this one doesn’t have much.",
+   "zh": "没图片看着那么软、缓冲不多，但背面抓地力很好在瓷砖上不移位，颜色和照片一致，总体不错。",
+   "tags": [
+    "和视频或图片不一样",
+    "防滑不跑",
+    "和描述一致"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793635200000,
+   "sku": "20\" X 20\" Contour Rug · Twilight Sapphire",
+   "vine": false,
+   "verified": true,
+   "title": "Soft, rich and washes up beautifully",
+   "en": "Soft, rich and washes up beautifully.  Great price!  Planning to purchase a few more to keep the guest bath fresh.  You won’t be disappointed!",
+   "zh": "柔软饱满、洗后依然漂亮、价格实惠，打算再买几块保持客用浴室常新。",
+   "tags": [
+    "脚感软舒服",
+    "洗了不变形",
+    "便宜划算",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793635200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Nice matt",
+   "en": "Very fast delivery and a very nice matt or rug should work out just fine overall. Thanks to all!!",
+   "zh": "送货很快，垫子很好，用起来应该没问题。",
+   "tags": [
+    "到货快"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793548800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Much thinner than the pic.",
+   "en": "The picture makes it look thicker and bigger than it is. Going back to IKEA for the best bang for the buck mats.",
+   "zh": "实物比图片显得又薄又小，决定退回宜家买性价比更高的垫子。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感",
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793548800000,
+   "sku": "36\" X 24\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "The rug is not as thick or plush as described",
+   "en": "Don't be fooled by the pictures here.  The rug is not as thick or plush as described.  And it does mat down when stepped on.  I will keep these rugs because I have given up trying to find a thick and plush rug to replace the nice ones I have in the bathroom now.  I forgot where I got them (as it was at least a decade ago) and they are just now starting to crumble on the non-slip back side.",
+   "zh": "别被图片骗了，实际厚度和蓬松度不如描述，踩上去会被压扁；但懒得再找替代就留下了，感叹十几年前买的旧垫才刚开始开裂。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793548800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Certainly not as plush or thick as photo shows",
+   "en": "Certainly not as plush or thick as photo shows.  Will keep anyway",
+   "zh": "实物不如图片那么厚实蓬松，但买家还是决定留着用。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793548800000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Alfombra",
+   "en": "No es muy buena para el baño",
+   "zh": "买家觉得这块地垫不太适合浴室用。",
+   "tags": [
+    "总体不满"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1793548800000,
+   "sku": "59\" X 20\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Worth it but just know",
+   "en": "Love the softness of this rug and it does absorb water well, however the bottom plastic has torn making impossible to wash without tearing more. I have had the rug for 2 years",
+   "zh": "很喜欢柔软度和吸水性，但用了两年后底部塑料层撕裂，没法再洗。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干",
+    "不耐用、开裂掉渣"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1793548800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Doesn’t really look like the photos but super soft and absorbent",
+   "en": "Doesn’t really look like the photos but super soft and absorbent",
+   "zh": "实物和照片不太一样，但非常柔软又吸水。",
+   "tags": [
+    "和视频或图片不一样",
+    "脚感软舒服",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793548800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Thick, fluffy rug you can use in many places",
+   "en": "Thick, fluffy rug you can use in many places - including the bathroom. Also, makes a great throw for your pet. Loved how affordable it was, too!",
+   "zh": "厚实蓬松，浴室等多处都能用，还能给宠物当垫子，价格实惠很喜欢。",
+   "tags": [
+    "脚感软舒服",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793548800000,
+   "sku": "36\" X 24\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Very fluffy and absorbent, and easy to clean",
+   "en": "I've bought several of these rugs and they're great. Very fluffy and absorbent, and easy to clean. Will probably buy more in the future!",
+   "zh": "买过好几块都很好，蓬松吸水又好清洗，以后还会再买。",
+   "tags": [
+    "吸水快干",
+    "好清洗",
+    "回购、推荐",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793548800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "A must for bathrooms",
+   "en": "Love these. Soft. Absorbent.  Wash and dries easy. Comes out new looking every time. Great buy.",
+   "zh": "柔软吸水，容易清洗晾干，每次洗完都像新的一样，很值。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793548800000,
+   "sku": "24\" X 16\" · Burgundy",
+   "vine": false,
+   "verified": true,
+   "title": "My rug was true to picture",
+   "en": "My rug was true to picture. I will purchase another one in a different color.",
+   "zh": "实物和图片一致，还会再买一块不同颜色的。",
+   "tags": [
+    "和描述一致",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793548800000,
+   "sku": "40\" X 24\" · Golden Yellow",
+   "vine": false,
+   "verified": true,
+   "title": "Very happy with this purchase",
+   "en": "This worked out great. I love the color and it’s vibrant. I love the size and the absorbency. I have a 48 inch shower stall.",
+   "zh": "很满意颜色鲜艳、尺寸合适、吸水好，配48寸淋浴房正合适。",
+   "tags": [
+    "好看、配浴室",
+    "尺寸合适",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793462400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Terrible product",
+   "en": "Regret this purchase. I used it for maybe two weeks, and it got extremely smelly! Literally had to put it through the wash 3 times, once just by itself to finally get the smell out. Then I hung it to dry, and it took days! A bath mat should dry quickly, not hold water like this, completely defeats the purpose. Had a similar style before that worked great for years, so it's definitely this mat in particular",
+   "zh": "用了两周就严重发臭，洗了三次才去掉味道，挂晾好几天都干不透，完全失去地垫意义。",
+   "tags": [
+    "有异味",
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793462400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Don't recommend",
+   "en": "There is no grip I almost fell three times stepping on it and it slid",
+   "zh": "完全没有防滑，踩上去垫子打滑，差点摔了三次。",
+   "tags": [
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793462400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Not thicker",
+   "en": "It's not as thick as it shows in picture, but grip is good  , keeping it as got in deal.",
+   "zh": "不如图片厚，但防滑不错，因为打折买的就留着了。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感",
+    "防滑不跑",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793462400000,
+   "sku": "24\" X 16\" · Light Grey",
+   "vine": false,
+   "verified": true,
+   "title": "It is just okay. I will look fir something with a softer feel.",
+   "en": "Does not have the softness and  cushion i had expected.",
+   "zh": "没有期望的柔软度和缓冲感，一般般，之后会找脚感更软的。",
+   "tags": [
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793462400000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "It's soft, absorbent, and feels great under my feet",
+   "en": "I really like this bathroom rug! It's soft, absorbent, and feels great under my feet. It also looks beautiful in the bathroom and has held up well so far. Very happy with my purchase!",
+   "zh": "柔软吸水，脚感舒服，放在浴室里好看，目前也很耐用，非常满意。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干",
+    "好看、配浴室",
+    "耐用"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793462400000,
+   "sku": "44\" X 24\" · Sage Green",
+   "vine": false,
+   "verified": true,
+   "title": "Was what is was advertised as",
+   "en": "Just got it but is what i expected. Non skid was what I needed and it works fine",
+   "zh": "刚收到，和广告说的一样，防滑功能也如预期有效。",
+   "tags": [
+    "和描述一致",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793376000000,
+   "sku": "44\" X 24\" · Peacock Blue",
+   "vine": false,
+   "verified": true,
+   "title": "Not! Non slip",
+   "en": "Almost slipped twice, slides on my tile when I step on it…..I want to return it but I hate going through the hassle of taking it to the mail facility",
+   "zh": "踩上去在瓷砖上打滑，差点滑倒两次，想退货又嫌寄回麻烦。",
+   "tags": [
+    "会滑、垫子会跑",
+    "退货退款麻烦"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793376000000,
+   "sku": "30\" X 20\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "Really poor quality",
+   "en": "The rubber backing is only sewn to the edges and bunches up on the floor and the edges curl. Poor quality and not worth the money.",
+   "zh": "底部橡胶层只缝在边缘，在地上起皱、边缘卷曲，质量差不值这个钱。",
+   "tags": [
+    "看着廉价、做工差",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793376000000,
+   "sku": "59\" X 24\" · Sage Green",
+   "vine": false,
+   "verified": true,
+   "title": "Bathroom rug",
+   "en": "This is Garbage. You would be better off just putting down a towel. Thinnest piece of crap to be a bath rug.",
+   "zh": "质量太差太薄，还不如直接铺条毛巾。",
+   "tags": [
+    "太薄、没脚感",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793376000000,
+   "sku": "24\" X 16\" · Orange",
+   "vine": false,
+   "verified": true,
+   "title": "It’s smaller than I thought",
+   "en": "It’s smaller than I thought",
+   "zh": "实物比想象中小。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793376000000,
+   "sku": "24\" X 16\" · Sage Green",
+   "vine": false,
+   "verified": true,
+   "title": "Regular",
+   "en": "Too small",
+   "zh": "尺寸太小。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1793376000000,
+   "sku": "20\" X 20\" Contour Rug · Sand",
+   "vine": false,
+   "verified": true,
+   "title": "Not as good quality. Not thick.",
+   "en": "I felt they could have been better quality but overall a nice product.",
+   "zh": "觉得质量可以更好、不够厚，但总体还是不错的产品。",
+   "tags": [
+    "太薄、没脚感",
+    "看着廉价、做工差"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1793376000000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Great mat",
+   "en": "Thick and plush.",
+   "zh": "垫子又厚又软。",
+   "tags": [
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793376000000,
+   "sku": "44\" X 24\" · Dark Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Great product!",
+   "en": "I have had these rugs for a while now. Absolutely love them! They wash well and keep their softness and shape. What I really love is that they do not slip at all on my shiny tile floors. Great product!",
+   "zh": "用了很久，机洗后仍柔软不变形，在光滑瓷砖上完全不打滑，很满意。",
+   "tags": [
+    "洗了不变形",
+    "防滑不跑",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793376000000,
+   "sku": "47\" X 17\" · Pink",
+   "vine": false,
+   "verified": true,
+   "title": "These are gorgeous",
+   "en": "These are gorgeous bought about 4 different sizes and they are soft and comfy on the feet and very warm as we are starting to hit the fall and winter season. Would highly recommend",
+   "zh": "买了四个尺寸，软又暖脚，秋冬用很舒服，强烈推荐。",
+   "tags": [
+    "脚感软舒服",
+    "回购、推荐"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793289600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "small, does not dry well",
+   "en": "small, does not dry well. collects water and will stay wet for days on end. Only get if you like to grow mold and step into a cold wet puddle after a show.",
+   "zh": "尺寸小且干得慢，积水几天不干，容易发霉，洗完澡踩到又冷又湿。",
+   "tags": [
+    "尺寸比想的小",
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793289600000,
+   "sku": "35\" X 24\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Lint magnet",
+   "en": "Every thing sticks to this rug and gets matted after a little use.  Black shows every piece of lint in the room.",
+   "zh": "黑色款特别粘毛粘灰，用一会儿就结块。",
+   "tags": [
+    "容易脏、粘毛"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1793289600000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Better than ok, but not quite amazing",
+   "en": "Absorbent and soft, but smaller than expected and not nearly as luxurious as the stock picture. Still, helps keeps my kids warm and their bathroom neater!",
+   "zh": "吸水又软，但比预期小，也不像商品图那么高级，好在让浴室更整洁。",
+   "tags": [
+    "吸水快干",
+    "脚感软舒服",
+    "尺寸比想的小",
+    "和视频或图片不一样"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793289600000,
+   "sku": "24\" X 16\" · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "Gorgeous Deep Blue Bath Rug",
+   "en": "A bath rug like this should last for a good long while.  Some of the bath mats we've had in our guest bath have served us for years.  I was ready to shake up the color scheme, so found this navy microfiber chenille rug as an option for something different.The color is a deep, rich shade of navy, which I really like.  It goes very well with a fun Disney-themed Halloween scene shower curtain which has a lot of orange pumpkins and dark blue skies in the print.  I already had some orange bath towels, and wanted a contrast for the floor.  This rug is perfect.Haven't washed it yet, but I can tell by the soft feel on my bare feet that it should come through washing and drying like a champ.  It's thick and plushy.  Microfiber also dries quickly, which is a quality you want in a bathroom setting.  It's not so thick that it impedes the door opening and closing, so it's a good fit in all ways.",
+   "zh": "深海军蓝颜色漂亮，配浴室效果好，厚实柔软又快干，也不厚到挡门，很满意。",
+   "tags": [
+    "好看、配浴室",
+    "脚感软舒服",
+    "吸水快干",
+    "薄、不挡门"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793203200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Hunting for bath mats.",
+   "en": "Way smaller then the photos. Soft rug, but also not plush like the photos.",
+   "zh": "比图片小很多，虽然软但不像图片那么厚实。",
+   "tags": [
+    "和视频或图片不一样",
+    "尺寸比想的小",
+    "太薄、没脚感"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793203200000,
+   "sku": "24\" X 16\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Size",
+   "en": "Smaller than I expected",
+   "zh": "比预期小。",
+   "tags": [
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793203200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Amazing rug",
+   "en": "I love this rug!  Perfect size and it's made with good material.  Helps with dirty paws not getting on my floor m. I have ordered several rugs because they are awesome.  My mother saw mine and had me order her one. I highly recommend this rug. It does take a little long to dry because it is thick.",
+   "zh": "尺寸完美材质好，还能挡住狗爪带出的脏水，已回购多个还帮妈妈买，就是厚所以干得稍慢。",
+   "tags": [
+    "尺寸合适",
+    "回购、推荐",
+    "不吸水、干得慢"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793203200000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Soft Comfy Rugs, Priced Fairly",
+   "en": "The rugs are very comfortable and cushy soft. They are also durable and wash well. They are priced fairly, much lower and better than their competition allowing me to return multiple times for additional purchases.",
+   "zh": "软又耐用、洗得干净，价格比竞品便宜很多，多次回购。",
+   "tags": [
+    "脚感软舒服",
+    "耐用",
+    "好清洗",
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793116800000,
+   "sku": "36\" X 24\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Moisture captured underneath rug over time and molded the tile grouht",
+   "en": "I am not a fan of leaving. Bad reviews. I purchased this rug and used it on tile. It didn't slip for me too much. It was okay, but after a week or so, mold was growing on the bottom of the rug and my tile grout was moldy. Also it trapped in moisture. Perhaps it works better on wood floors. It's plush and comfy on your feet.  Now I'm gonna have to bleach my grout, and tile.  I have never seen moisture trap underneath a rug before. I used it in the bathroom and the master bedroom. My review is not positive and maybe you can rely on other people's reviews two see if it meets your expectations.",
+   "zh": "铺瓷砖上一周后垫子底部和瓷砖缝发霉，湿气憋在垫下，得漂白瓷砖缝，虽然脚感软也不推荐。",
+   "tags": [
+    "发霉发黑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1793116800000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Rug folds",
+   "en": "The rug seems to walk along the floor and has folds when it reaches the wall.What do you recommend to stop this from happening?thanks,Philip Rayburg",
+   "zh": "垫子会在地上跑，顶到墙就折出褶皱，问卖家怎么解决。",
+   "tags": [
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793116800000,
+   "sku": "",
+   "vine": false,
+   "verified": true,
+   "title": "Material and color…happy with color",
+   "en": "Did not care for the material..it reminds me of the old shag rug….however it did wash and dry nicelym",
+   "zh": "不喜欢材质，像老式雪尼尔地毯，不过洗烘后效果不错。",
+   "tags": [
+    "好清洗",
+    "洗了不变形"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793116800000,
+   "sku": "24\" X 20\" Contour Rug · Coral",
+   "vine": false,
+   "verified": true,
+   "title": "Nice matt",
+   "en": "Just wrong color",
+   "zh": "垫子不错，但发错了颜色。",
+   "tags": [
+    "颜色不对"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1793116800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "The feel of the thickness",
+   "en": "Decent product at a good price.",
+   "zh": "价格实惠，产品还不错。",
+   "tags": [
+    "便宜划算"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1793116800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "bathroom rug.",
+   "en": "Like the rug.",
+   "zh": "喜欢这个垫子。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793116800000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Soft and cozy, looks great",
+   "en": "Soft and comfy under my feet, and it looks nice. It lies flat with no curled edges. Good size and holds up well. Happy with it.",
+   "zh": "脚感软，好看，铺得平不卷边，尺寸合适也耐用。",
+   "tags": [
+    "脚感软舒服",
+    "好看、配浴室",
+    "尺寸合适",
+    "耐用"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1793030400000,
+   "sku": "24\" X 16\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Slippery",
+   "en": "Very slippery",
+   "zh": "很滑。",
+   "tags": [
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1793030400000,
+   "sku": "24\" X 16\" · Beige",
+   "vine": false,
+   "verified": true,
+   "title": "its just ok not as soft as expeced and smaller",
+   "en": "it was smaller and a bit thicker than what I thought I was ordering and when I first saw it the ad appeared to be advertising 3 different sizerugs in 1 order 1 price annd it was just this one. Its ok.",
+   "zh": "垫子比想象的小且稍厚，广告看起来像3块一组，实际只有一块，感觉一般。",
+   "tags": [
+    "和视频或图片不一样",
+    "尺寸比想的小"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1793030400000,
+   "sku": "30\" X 18\" · Teal",
+   "vine": false,
+   "verified": true,
+   "title": "Decent",
+   "en": "4 stars instead of 5 just because it’s pretty pricey for this little rug. However, it was the only decent quality bath rug I could find in the size & color I was looking for.",
+   "zh": "只给4星是因为这么小一块垫子价格偏贵，但尺寸和颜色符合需求，质量还行。",
+   "tags": [
+    "偏贵、不值",
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793030400000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Soft and absorbant",
+   "en": "Great quality, nice backing.  Easy to launder, drys quickly.  Soft material, holds is shape.  I would not use it outdoors, but I also didn’t try.",
+   "zh": "质量好、背面不错，好洗快干，材质柔软且不变形，不建议户外用。",
+   "tags": [
+    "脚感软舒服",
+    "吸水快干",
+    "好清洗",
+    "洗了不变形"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793030400000,
+   "sku": "20\" X 20\" Contour Rug · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Great fuzzy rug for the bathroom",
+   "en": "Just as ordered. Soft absorbent just the right size quick shipping easy to shake out and keep clean.",
+   "zh": "和订单一致，柔软吸水、尺寸合适、发货快，抖一抖就能保持干净。",
+   "tags": [
+    "和描述一致",
+    "脚感软舒服",
+    "吸水快干",
+    "尺寸合适"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793030400000,
+   "sku": "30\" X 20\" · Lavender",
+   "vine": false,
+   "verified": true,
+   "title": "Perfect for me",
+   "en": "Love this it's thick and doesn't move when you step on it 💜",
+   "zh": "很喜欢，厚实而且踩上去不会移位。",
+   "tags": [
+    "脚感软舒服",
+    "防滑不跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1793030400000,
+   "sku": "40\" X 32\" · Brown",
+   "vine": false,
+   "verified": true,
+   "title": "No memory foam",
+   "en": "It doesn’t have any memory foam.",
+   "zh": "垫子里没有记忆棉。",
+   "tags": [
+    "总体不满"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1793030400000,
+   "sku": "30\" X 20\" · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Nice looking but it shrinks after washing",
+   "en": "It shrinks after you wash it(Hung up to air dry)",
+   "zh": "好看，但洗后（挂起来晾干）会缩水。",
+   "tags": [
+    "洗后变形、掉毛"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793030400000,
+   "sku": "70\" X 24\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Beautiful, durable, feel great and keep feet warm",
+   "en": "We live these rugs. We bought  the longest one to run in front of the counter top and sinks and a smaller rectangle for the bathtub. We’ve had them several months and they have held up very well. They still look new. The aren’t gripping as well as I’d like on the tile floor. We just moved and hadn’t had tile in a long time. But we plan on putting double sided tape all the way around. We are having that problem in every room with every carpet and rug. I’d just thought bath mats might stick better. Our old ones worked on hard wood floors but slide really bad on tile. Lol.These are heavy and feel expensive. I’d buy these again.",
+   "zh": "买了多块用了几个月依然如新、耐用有分量，在瓷砖上不太防滑打算贴双面胶，会回购。",
+   "tags": [
+    "耐用",
+    "回购、推荐",
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793030400000,
+   "sku": "30\" X 18\" · Navy",
+   "vine": false,
+   "verified": true,
+   "title": "Love it",
+   "en": "I was looking for a new bathroom rug because everything used to stick to my old one. Even just a minute after placing it down, it would already look completely dirty. So, I took a chance on this one, and I absolutely love it—I was genuinely surprised! It’s very soft, nothing sticks to it, and if any bits of debris do get on it, you just give it a shake and it’s as good as new. It’s also very soft and dries super quickly. Perfect addition to your bathroom",
+   "zh": "旧垫容易粘脏东西，换这款后很惊喜：非常软、不粘毛、抖一抖就干净、干得超快。",
+   "tags": [
+    "脚感软舒服",
+    "容易脏、粘毛",
+    "吸水快干"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1793030400000,
+   "sku": "24\" X 20\" Contour Rug · Black",
+   "vine": false,
+   "verified": true,
+   "title": "Perfect around the toilet rug!",
+   "en": "Small width, long length, it fit perfectly in my apartments main bathroom.  I have it under my squatty potty so it gives you some extra cushioning when doing the deed.  It was the same brand as my shower rug so it matched perfectly even having bought them years apart.  It does not slip and slide around, staying in place and is easy to toss in the washer when it needs a cleaning.",
+   "zh": "窄长款正好铺在马桶边squatty potty下，垫脚有缓冲，和旧淋浴垫同品牌颜色也搭，防滑好且能机洗。",
+   "tags": [
+    "尺寸合适",
+    "好看、配浴室",
+    "防滑不跑",
+    "好清洗"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1792944000000,
+   "sku": "36\" X 24\" · Dark Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Waste of money",
+   "en": "What a sorry excuse for a rug. The photo shows a nice plush mat. This thing is thin, so thin the little nubs won’t stand up! $30+ is a joke! I can get a better mat at dollar general!",
+   "zh": "图片看着是厚绒垫，实物很薄连绒头都立不起来，30多美元太不值。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1792944000000,
+   "sku": "32\" X 20\" · Clay",
+   "vine": false,
+   "verified": true,
+   "title": "Garbage bath rug. Thin, Hard and Rough!!! Not worth $30!!!!",
+   "en": "Utter garbage. Cheap, thin, and rough feel. Piles are widely separated. This will NOT LAST, move on and spend your $30 elsewhere.",
+   "zh": "又薄又硬又粗糙，绒毛稀疏，感觉不耐用，30美元不值。",
+   "tags": [
+    "太薄、没脚感",
+    "看着廉价、做工差",
+    "偏贵、不值",
+    "不耐用、开裂掉渣"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 1,
+   "t": 1792944000000,
+   "sku": "24\" X 16\" · Hot Pink",
+   "vine": false,
+   "verified": true,
+   "title": "Wrong size",
+   "en": "Not worth the money I payed, too small for my bathtoo.",
+   "zh": "不值这个价，对我的浴缸来说太小了。",
+   "tags": [
+    "尺寸比想的小",
+    "偏贵、不值"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 2,
+   "t": 1792944000000,
+   "sku": "24\" X 24\" Contour Rug · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Not the same as advertised.",
+   "en": "Very thin and not the thick dense product advertised. Will not stay in place. Not happy with this .",
+   "zh": "和广告宣传的不一样，很薄不厚实，还会移位，不满意。",
+   "tags": [
+    "和视频或图片不一样",
+    "太薄、没脚感",
+    "会滑、垫子会跑"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1792944000000,
+   "sku": "40\" X 32\" · Coral",
+   "vine": false,
+   "verified": true,
+   "title": "Colors are off, I couldn’t find a match for my bathroom decor",
+   "en": "Sadly, the color photos and description are inaccurate. I tried a couple of times order/return/order each time the color was inaccurate. I actually liked the rug and thought it was perfect for my needs. If only I could get the color right. The third time I ordered I tried the blue and the blue was more teal than blue and that’s when I gave up.I don’t recommend you follow the color description or the images on Amazon if you’re trying to buy something that matches your bathroom decor.If you’re starting from scratch, go for it.",
+   "zh": "反复换色三次都对不上，蓝色偏蓝绿色，图片和描述的颜色不准，无法搭配浴室，垫子本身其实不错。",
+   "tags": [
+    "颜色不对",
+    "退货退款麻烦"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 3,
+   "t": 1792944000000,
+   "sku": "59\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "not 59\" more like 57\"",
+   "en": "nice but lenght off by about 2\" not 59 more like 57",
+   "zh": "垫子不错，但长度差了约2英寸，标称59英寸实际只有57英寸。",
+   "tags": [
+    "总体满意"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1792944000000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Great rug for the price!",
+   "en": "Really great bathroom rug for the price! Looks nice and does exactly what I need it to do. An affordable way to update a bathroom without spending a lot. Happy with this purchase!",
+   "zh": "价格实惠，好看又满足需求，是低成本更新浴室的好选择，很满意。",
+   "tags": [
+    "便宜划算",
+    "好看、配浴室"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 4,
+   "t": 1792944000000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "Works good!",
+   "en": "It was what I expected. No problems🙂",
+   "zh": "和预期一样，没有任何问题。",
+   "tags": [
+    "和描述一致"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1792944000000,
+   "sku": "30\" X 20\" · Grey",
+   "vine": false,
+   "verified": true,
+   "title": "2nd purchase",
+   "en": "This is an excellent mat. No slipping on the floor, absorbent and looks great. I’ve not tried to wash it yet but it sits immediately flat on the floor.Plush on your feet and dries very quickly",
+   "zh": "第二次回购：不滑、吸水、好看、铺上即平整、脚感软 plush 且干得快，还没洗过。",
+   "tags": [
+    "回购、推荐",
+    "防滑不跑",
+    "吸水快干",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  },
+  {
+   "star": 5,
+   "t": 1792944000000,
+   "sku": "30\" X 20\" · White",
+   "vine": false,
+   "verified": true,
+   "title": "So soft!",
+   "en": "As stated online. This is so soft and plush. I bought another one that said it was gorilla grip and plush. It was neither. That’s when I bought this one and it’s a keeper.",
+   "zh": "和描述一致，非常软而 plush；之前买的号称 gorilla grip 的两样都不是，这款留下不退了。",
+   "tags": [
+    "和描述一致",
+    "脚感软舒服"
+   ],
+   "src": "amazon",
+   "tagger": "tag.py/glm-5.2@2026-12-10"
+  }
+ ],
+ "events": [],
+ "tagsNeg": [
+  "太薄、没脚感",
+  "和视频或图片不一样",
+  "尺寸比想的小",
+  "看着廉价、做工差",
+  "偏贵、不值",
+  "会滑、垫子会跑",
+  "颜色不对",
+  "洗后变形、掉毛",
+  "不耐用、开裂掉渣",
+  "退货退款麻烦",
+  "不吸水、干得慢",
+  "有异味",
+  "容易脏、粘毛",
+  "折痕压不平",
+  "总体不满",
+  "硌脚、脚感怪",
+  "少发、发错",
+  "物流慢、包装破",
+  "到手有破损",
+  "不好清洗",
+  "发霉发黑"
+ ],
+ "tagsPos": [
+  "脚感软舒服",
+  "好看、配浴室",
+  "吸水快干",
+  "防滑不跑",
+  "便宜划算",
+  "尺寸合适",
+  "回购、推荐",
+  "好清洗",
+  "总体满意",
+  "和描述一致",
+  "耐用",
+  "洗了不变形",
+  "到货快",
+  "薄、不挡门"
+ ],
+ "problems": [
+  {
+   "name": "太薄、没脚感",
+   "stage": "日常使用",
+   "owner": "产品 · 视频脚本",
+   "fix": "两条路：产品加厚 / 加回弹层；或者视频和商品卡直接讲「薄、不挡门、干得快」，别让买家以为是厚绒垫",
+   "count": 54,
+   "hidden": 3
+  },
+  {
+   "name": "和视频或图片不一样",
+   "stage": "内容触达",
+   "owner": "视频脚本 · 商品卡",
+   "fix": "拿成交最高的几条视频和主图逐一对实物：尺寸参照物、颜色、厚度，哪条夸大了就换",
+   "count": 41,
+   "hidden": 3
+  },
+  {
+   "name": "尺寸比想的小",
+   "stage": "收货开箱",
+   "owner": "商品卡 · 视频脚本",
+   "fix": "主图和视频加参照物（门、马桶、人脚），SKU 名写英寸和厘米，默认选中卖得最多的尺寸",
+   "count": 31,
+   "hidden": 4
+  },
+  {
+   "name": "看着廉价、做工差",
+   "stage": "收货开箱",
+   "owner": "产品 · 供应链",
+   "fix": "查锁边、印花和背胶的品控；商品卡用近景实拍，不用渲染图",
+   "count": 26,
+   "hidden": 2
+  },
+  {
+   "name": "偏贵、不值",
+   "stage": "为什么买",
+   "owner": "定价",
+   "fix": "",
+   "count": 19,
+   "hidden": 1
+  },
+  {
+   "name": "会滑、垫子会跑",
+   "stage": "日常使用",
+   "owner": "产品",
+   "fix": "查底部防滑层；页面写清适用地面（瓷砖 / 木地板），湿地面先擦干再铺",
+   "count": 18,
+   "hidden": 4
+  },
+  {
+   "name": "颜色不对",
+   "stage": "收货开箱",
+   "owner": "商品卡 · 供应链",
+   "fix": "色卡用实拍、同一光源；SKU 名别只写 Gray，写 Dark Gray / Light Gray",
+   "count": 12
+  },
+  {
+   "name": "洗后变形、掉毛",
+   "stage": "用了很久",
+   "owner": "产品",
+   "fix": "",
+   "count": 10,
+   "hidden": 2
+  },
+  {
+   "name": "不耐用、开裂掉渣",
+   "stage": "用了很久",
+   "owner": "产品 · 供应链",
+   "fix": "硅藻土硬垫天生怕摔怕潮，页面要写使用和晾干方法；软垫查洗后变形",
+   "count": 8,
+   "hidden": 1
+  },
+  {
+   "name": "退货退款麻烦",
+   "stage": "再买或退掉",
+   "owner": "客服",
+   "fix": "客服话术和退款时效单独过一遍",
+   "count": 8,
+   "hidden": 1
+  },
+  {
+   "name": "不吸水、干得慢",
+   "stage": "日常使用",
+   "owner": "产品",
+   "fix": "先核对材质和克重；视频里别用「秒干」这类说满的话，换成实拍倒水计时",
+   "count": 6,
+   "hidden": 1
+  },
+  {
+   "name": "有异味",
+   "stage": "收货开箱",
+   "owner": "供应链",
+   "fix": "",
+   "count": 5
+  },
+  {
+   "name": "容易脏、粘毛",
+   "stage": "日常使用",
+   "owner": "产品 · 商品卡",
+   "fix": "深色款更显毛，页面上写清怎么洗、能不能机洗；养宠家庭推浅色或短绒",
+   "count": 4,
+   "hidden": 1
+  },
+  {
+   "name": "折痕压不平",
+   "stage": "收货开箱",
+   "owner": "包装",
+   "fix": "",
+   "count": 3
+  },
+  {
+   "name": "总体不满",
+   "stage": "日常使用",
+   "owner": "",
+   "fix": "",
+   "count": 3
+  },
+  {
+   "name": "硌脚、脚感怪",
+   "stage": "日常使用",
+   "owner": "产品",
+   "fix": "",
+   "count": 2
+  },
+  {
+   "name": "少发、发错",
+   "stage": "收货开箱",
+   "owner": "仓储物流",
+   "fix": "套装的件数和每件尺寸写进标题和第一张图；仓库按 SKU 贴色标复核",
+   "count": 1
+  },
+  {
+   "name": "物流慢、包装破",
+   "stage": "收货开箱",
+   "owner": "仓储物流 · 包装",
+   "fix": "换结实一点的外袋；承诺时效别写满",
+   "count": 1
+  },
+  {
+   "name": "到手有破损",
+   "stage": "收货开箱",
+   "owner": "供应链 · 包装",
+   "fix": "",
+   "count": 1
+  },
+  {
+   "name": "不好清洗",
+   "stage": "日常使用",
+   "owner": "产品 · 商品卡",
+   "fix": "",
+   "count": 1
+  },
+  {
+   "name": "发霉发黑",
+   "stage": "用了很久",
+   "owner": "产品",
+   "fix": "",
+   "count": 1
+  }
+ ],
+ "praises": [
+  {
+   "name": "脚感软舒服",
+   "use": "近景按压回弹",
+   "count": 86
+  },
+  {
+   "name": "好看、配浴室",
+   "use": "用买家浴室实拍做主图",
+   "count": 45
+  },
+  {
+   "name": "吸水快干",
+   "use": "放进视频前 3 秒和主图第一张：实拍倒水、踩上去",
+   "count": 42
+  },
+  {
+   "name": "防滑不跑",
+   "use": "拍一段脚踩滑动测试",
+   "count": 39
+  },
+  {
+   "name": "便宜划算",
+   "use": "和线下超市价对比",
+   "count": 27
+  },
+  {
+   "name": "尺寸合适",
+   "use": "尺寸图配参照物",
+   "count": 25
+  },
+  {
+   "name": "回购、推荐",
+   "use": "引导晒图返评",
+   "count": 24
+  },
+  {
+   "name": "好清洗",
+   "use": "拍机洗后的样子",
+   "count": 21
+  },
+  {
+   "name": "总体满意",
+   "use": "",
+   "count": 20
+  },
+  {
+   "name": "和描述一致",
+   "use": "评论区置顶买家实拍",
+   "count": 16
+  },
+  {
+   "name": "耐用",
+   "use": "用了多久的买家原话",
+   "count": 15
+  },
+  {
+   "name": "洗了不变形",
+   "use": "",
+   "count": 11
+  },
+  {
+   "name": "到货快",
+   "use": "",
+   "count": 2
+  },
+  {
+   "name": "薄、不挡门",
+   "use": "拍开关门不卡垫子",
+   "count": 1
+  }
+ ],
+ "summary": "读了 300 条亚马逊评论，45% 是 1–3 星。最伤评分的是「太薄、没脚感」（18.0% 的人提到）、「和视频或图片不一样」（13.7% 的人提到）、「尺寸比想的小」（10.3% 的人提到）。买家最认的是「脚感软舒服」（86 人）、「好看、配浴室」（45 人）。",
+ "insight": "",
+ "stages": [
+  "内容触达",
+  "为什么买",
+  "选购比较",
+  "收货开箱",
+  "日常使用",
+  "用了很久",
+  "再买或退掉"
+ ],
+ "tagStage": {
+  "太薄、没脚感": "日常使用",
+  "和视频或图片不一样": "内容触达",
+  "尺寸比想的小": "收货开箱",
+  "看着廉价、做工差": "收货开箱",
+  "偏贵、不值": "为什么买",
+  "会滑、垫子会跑": "日常使用",
+  "颜色不对": "收货开箱",
+  "洗后变形、掉毛": "用了很久",
+  "不耐用、开裂掉渣": "用了很久",
+  "退货退款麻烦": "再买或退掉",
+  "不吸水、干得慢": "日常使用",
+  "有异味": "收货开箱",
+  "容易脏、粘毛": "日常使用",
+  "折痕压不平": "收货开箱",
+  "总体不满": "日常使用",
+  "硌脚、脚感怪": "日常使用",
+  "少发、发错": "收货开箱",
+  "物流慢、包装破": "收货开箱",
+  "到手有破损": "收货开箱",
+  "不好清洗": "日常使用",
+  "发霉发黑": "用了很久",
+  "脚感软舒服": "日常使用",
+  "好看、配浴室": "日常使用",
+  "吸水快干": "日常使用",
+  "防滑不跑": "日常使用",
+  "便宜划算": "为什么买",
+  "尺寸合适": "收货开箱",
+  "回购、推荐": "再买或退掉",
+  "好清洗": "日常使用",
+  "总体满意": "日常使用",
+  "和描述一致": "收货开箱",
+  "耐用": "用了很久",
+  "洗了不变形": "用了很久",
+  "到货快": "收货开箱",
+  "薄、不挡门": "日常使用"
+ },
+ "journey": [
+  {
+   "n": "内容触达",
+   "pos": [],
+   "neg": [
+    [
+     "和视频或图片不一样",
+     41
+    ]
+   ],
+   "good": 0,
+   "bad": 41,
+   "talked": 41,
+   "score": -100
+  },
+  {
+   "n": "为什么买",
+   "pos": [
+    [
+     "便宜划算",
+     27
+    ]
+   ],
+   "neg": [
+    [
+     "偏贵、不值",
+     19
+    ]
+   ],
+   "good": 27,
+   "bad": 19,
+   "talked": 46,
+   "score": 17
+  },
+  {
+   "n": "收货开箱",
+   "pos": [
+    [
+     "尺寸合适",
+     25
+    ],
+    [
+     "和描述一致",
+     16
+    ],
+    [
+     "到货快",
+     2
+    ]
+   ],
+   "neg": [
+    [
+     "尺寸比想的小",
+     31
+    ],
+    [
+     "看着廉价、做工差",
+     26
+    ],
+    [
+     "颜色不对",
+     12
+    ],
+    [
+     "有异味",
+     5
+    ],
+    [
+     "折痕压不平",
+     3
+    ],
+    [
+     "少发、发错",
+     1
+    ],
+    [
+     "物流慢、包装破",
+     1
+    ],
+    [
+     "到手有破损",
+     1
+    ]
+   ],
+   "good": 40,
+   "bad": 71,
+   "talked": 109,
+   "score": -28
+  },
+  {
+   "n": "日常使用",
+   "pos": [
+    [
+     "脚感软舒服",
+     86
+    ],
+    [
+     "好看、配浴室",
+     45
+    ],
+    [
+     "吸水快干",
+     42
+    ],
+    [
+     "防滑不跑",
+     39
+    ],
+    [
+     "好清洗",
+     21
+    ],
+    [
+     "总体满意",
+     20
+    ],
+    [
+     "薄、不挡门",
+     1
+    ]
+   ],
+   "neg": [
+    [
+     "太薄、没脚感",
+     54
+    ],
+    [
+     "会滑、垫子会跑",
+     18
+    ],
+    [
+     "不吸水、干得慢",
+     6
+    ],
+    [
+     "容易脏、粘毛",
+     4
+    ],
+    [
+     "总体不满",
+     3
+    ],
+    [
+     "硌脚、脚感怪",
+     2
+    ],
+    [
+     "不好清洗",
+     1
+    ]
+   ],
+   "good": 158,
+   "bad": 85,
+   "talked": 231,
+   "score": 32
+  },
+  {
+   "n": "用了很久",
+   "pos": [
+    [
+     "耐用",
+     15
+    ],
+    [
+     "洗了不变形",
+     11
+    ]
+   ],
+   "neg": [
+    [
+     "洗后变形、掉毛",
+     10
+    ],
+    [
+     "不耐用、开裂掉渣",
+     8
+    ],
+    [
+     "发霉发黑",
+     1
+    ]
+   ],
+   "good": 24,
+   "bad": 19,
+   "talked": 42,
+   "score": 12
+  },
+  {
+   "n": "再买或退掉",
+   "pos": [
+    [
+     "回购、推荐",
+     24
+    ]
+   ],
+   "neg": [
+    [
+     "退货退款麻烦",
+     8
+    ]
+   ],
+   "good": 24,
+   "bad": 8,
+   "talked": 32,
+   "score": 50
+  }
+ ],
+ "calc": {
+  "check": {
+   "read": 300,
+   "vine": 0,
+   "analyzed": 300,
+   "untagged": 1,
+   "unknownTags": [],
+   "notInVocab": [],
+   "noStage": [],
+   "badOwner": [],
+   "countFixed": [],
+   "taggedPct": 99.7
+  },
+  "pareto": {
+   "mentions": 255,
+   "rows": [
+    {
+     "name": "太薄、没脚感",
+     "count": 54,
+     "ofReviews": 18.0,
+     "ofComplaints": 21.2,
+     "cum": 21.2,
+     "avgStar": 2.02,
+     "lowStar": 94.4,
+     "priority": 17.0,
+     "core": true
+    },
+    {
+     "name": "和视频或图片不一样",
+     "count": 41,
+     "ofReviews": 13.7,
+     "ofComplaints": 16.1,
+     "cum": 37.3,
+     "avgStar": 2.02,
+     "lowStar": 92.7,
+     "priority": 12.7,
+     "core": true
+    },
+    {
+     "name": "尺寸比想的小",
+     "count": 31,
+     "ofReviews": 10.3,
+     "ofComplaints": 12.2,
+     "cum": 49.4,
+     "avgStar": 2.29,
+     "lowStar": 87.1,
+     "priority": 9.0,
+     "core": true
+    },
+    {
+     "name": "看着廉价、做工差",
+     "count": 26,
+     "ofReviews": 8.7,
+     "ofComplaints": 10.2,
+     "cum": 59.6,
+     "avgStar": 1.58,
+     "lowStar": 92.3,
+     "priority": 8.0,
+     "core": true
+    },
+    {
+     "name": "偏贵、不值",
+     "count": 19,
+     "ofReviews": 6.3,
+     "ofComplaints": 7.5,
+     "cum": 67.1,
+     "avgStar": 1.79,
+     "lowStar": 94.7,
+     "priority": 6.0,
+     "core": true
+    },
+    {
+     "name": "会滑、垫子会跑",
+     "count": 18,
+     "ofReviews": 6.0,
+     "ofComplaints": 7.1,
+     "cum": 74.1,
+     "avgStar": 2.33,
+     "lowStar": 77.8,
+     "priority": 4.7,
+     "core": true
+    },
+    {
+     "name": "颜色不对",
+     "count": 12,
+     "ofReviews": 4.0,
+     "ofComplaints": 4.7,
+     "cum": 78.8,
+     "avgStar": 2.33,
+     "lowStar": 100.0,
+     "priority": 4.0,
+     "core": true
+    },
+    {
+     "name": "洗后变形、掉毛",
+     "count": 10,
+     "ofReviews": 3.3,
+     "ofComplaints": 3.9,
+     "cum": 82.7,
+     "avgStar": 2.3,
+     "lowStar": 80.0,
+     "priority": 2.6,
+     "core": true
+    },
+    {
+     "name": "不耐用、开裂掉渣",
+     "count": 8,
+     "ofReviews": 2.7,
+     "ofComplaints": 3.1,
+     "cum": 85.9,
+     "avgStar": 1.62,
+     "lowStar": 87.5,
+     "priority": 2.4,
+     "core": false
+    },
+    {
+     "name": "退货退款麻烦",
+     "count": 8,
+     "ofReviews": 2.7,
+     "ofComplaints": 3.1,
+     "cum": 89.0,
+     "avgStar": 2.0,
+     "lowStar": 87.5,
+     "priority": 2.4,
+     "core": false
+    },
+    {
+     "name": "不吸水、干得慢",
+     "count": 6,
+     "ofReviews": 2.0,
+     "ofComplaints": 2.4,
+     "cum": 91.4,
+     "avgStar": 2.0,
+     "lowStar": 83.3,
+     "priority": 1.7,
+     "core": false
+    },
+    {
+     "name": "有异味",
+     "count": 5,
+     "ofReviews": 1.7,
+     "ofComplaints": 2.0,
+     "cum": 93.3,
+     "avgStar": 1.6,
+     "lowStar": 100.0,
+     "priority": 1.7,
+     "core": false
+    },
+    {
+     "name": "容易脏、粘毛",
+     "count": 4,
+     "ofReviews": 1.3,
+     "ofComplaints": 1.6,
+     "cum": 94.9,
+     "avgStar": 3.0,
+     "lowStar": 75.0,
+     "priority": 1.0,
+     "core": false
+    },
+    {
+     "name": "折痕压不平",
+     "count": 3,
+     "ofReviews": 1.0,
+     "ofComplaints": 1.2,
+     "cum": 96.1,
+     "avgStar": 1.67,
+     "lowStar": 100.0,
+     "priority": 1.0,
+     "core": false
+    },
+    {
+     "name": "总体不满",
+     "count": 3,
+     "ofReviews": 1.0,
+     "ofComplaints": 1.2,
+     "cum": 97.3,
+     "avgStar": 2.33,
+     "lowStar": 100.0,
+     "priority": 1.0,
+     "core": false
+    },
+    {
+     "name": "硌脚、脚感怪",
+     "count": 2,
+     "ofReviews": 0.7,
+     "ofComplaints": 0.8,
+     "cum": 98.0,
+     "avgStar": 1.5,
+     "lowStar": 100.0,
+     "priority": 0.7,
+     "core": false
+    },
+    {
+     "name": "少发、发错",
+     "count": 1,
+     "ofReviews": 0.3,
+     "ofComplaints": 0.4,
+     "cum": 98.4,
+     "avgStar": 2.0,
+     "lowStar": 100.0,
+     "priority": 0.3,
+     "core": false
+    },
+    {
+     "name": "物流慢、包装破",
+     "count": 1,
+     "ofReviews": 0.3,
+     "ofComplaints": 0.4,
+     "cum": 98.8,
+     "avgStar": 1.0,
+     "lowStar": 100.0,
+     "priority": 0.3,
+     "core": false
+    },
+    {
+     "name": "到手有破损",
+     "count": 1,
+     "ofReviews": 0.3,
+     "ofComplaints": 0.4,
+     "cum": 99.2,
+     "avgStar": 1.0,
+     "lowStar": 100.0,
+     "priority": 0.3,
+     "core": false
+    },
+    {
+     "name": "不好清洗",
+     "count": 1,
+     "ofReviews": 0.3,
+     "ofComplaints": 0.4,
+     "cum": 99.6,
+     "avgStar": 1.0,
+     "lowStar": 100.0,
+     "priority": 0.3,
+     "core": false
+    },
+    {
+     "name": "发霉发黑",
+     "count": 1,
+     "ofReviews": 0.3,
+     "ofComplaints": 0.4,
+     "cum": 100.0,
+     "avgStar": 1.0,
+     "lowStar": 100.0,
+     "priority": 0.3,
+     "core": false
+    }
+   ],
+   "coreCount": 8,
+   "coreShare": 82.7,
+   "avgStarAll": 3.5
+  },
+  "drill": {
+   "skus": [
+    {
+     "sku": "30\" X 20\" · Grey",
+     "n": 95,
+     "share": 31.7,
+     "avgStar": 3.79,
+     "negShare": 33.7,
+     "top": [
+      {
+       "name": "和视频或图片不一样",
+       "count": 18,
+       "share": 18.9
+      },
+      {
+       "name": "太薄、没脚感",
+       "count": 14,
+       "share": 14.7
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "30\" X 20\" · Black",
+     "n": 23,
+     "share": 7.7,
+     "avgStar": 2.7,
+     "negShare": 69.6,
+     "top": [
+      {
+       "name": "有异味",
+       "count": 4,
+       "share": 17.4
+      },
+      {
+       "name": "太薄、没脚感",
+       "count": 3,
+       "share": 13.0
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "24\" X 16\" · Grey",
+     "n": 11,
+     "share": 3.7,
+     "avgStar": 3.55,
+     "negShare": 45.5,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 3,
+       "share": 27.3
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 2,
+       "share": 18.2
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "24\" X 20\" Contour Rug · Grey",
+     "n": 6,
+     "share": 2.0,
+     "avgStar": 3.33,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 16.7
+      },
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 16.7
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "30\" X 20\" · Beige",
+     "n": 5,
+     "share": 1.7,
+     "avgStar": 1.4,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 20.0
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 20.0
+      }
+     ],
+     "small": false
+    },
+    {
+     "sku": "24\" X 20\" Contour Rug · Navy",
+     "n": 4,
+     "share": 1.3,
+     "avgStar": 4.0,
+     "negShare": 25.0,
+     "top": [
+      {
+       "name": "会滑、垫子会跑",
+       "count": 2,
+       "share": 50.0
+      },
+      {
+       "name": "看着廉价、做工差",
+       "count": 1,
+       "share": 25.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Dark Grey",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 2.33,
+     "negShare": 66.7,
+     "top": [
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 33.3
+      },
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "34\" X 21\" · Beige",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 4.0,
+     "negShare": 33.3,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Beige",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 3.67,
+     "negShare": 66.7,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 2,
+       "share": 66.7
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Tan",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 3.0,
+     "negShare": 66.7,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 2,
+       "share": 66.7
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · White",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 2.33,
+     "negShare": 66.7,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 33.3
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "70\" X 24\" · Grey",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "会滑、垫子会跑",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "36\" X 24\" · Grey",
+     "n": 3,
+     "share": 1.0,
+     "avgStar": 3.0,
+     "negShare": 66.7,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 33.3
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 33.3
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 20\" Contour Rug · Beige",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 3.5,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 50.0
+      },
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "32\" X 20\" · Grey",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 4.5,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "会滑、垫子会跑",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "44\" X 32\" · Grey",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "40\" X 24\" · Dark Grey",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 4.0,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 50.0
+      },
+      {
+       "name": "偏贵、不值",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Light Grey",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 4.0,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "36\" X 24\" · Navy",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 3.0,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "看着廉价、做工差",
+       "count": 1,
+       "share": 50.0
+      },
+      {
+       "name": "退货退款麻烦",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Purple",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 4.5,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Navy",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 3.0,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 50.0
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "30\" X 18\" · Teal",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 4.5,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "偏贵、不值",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Orange",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 4.5,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "59\" X 24\" · Sage Green",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 2,
+       "share": 100.0
+      },
+      {
+       "name": "看着廉价、做工差",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Brown",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 2.5,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 50.0
+      },
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "59\" X 20\" · Grey",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 2.5,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "硌脚、脚感怪",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Deep Plum",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 3.5,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "看着廉价、做工差",
+       "count": 2,
+       "share": 100.0
+      },
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Navy",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 4.5,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "30\" X 18\" · Navy",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 4.5,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 50.0
+      },
+      {
+       "name": "容易脏、粘毛",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "36\" X 24\" · Dark Grey",
+     "n": 2,
+     "share": 0.7,
+     "avgStar": 2.5,
+     "negShare": 50.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 50.0
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 50.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "35\" X 24\" · Golden Yellow",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "36\" X 24\" · Light Grey",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Cornflower Blue",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "看着廉价、做工差",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "35\" X 24\" · Brown",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "70\" X 24\" · White",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 20\" Contour Rug · Burgundy",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "颜色不对",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "36\" X 24\" · Yellow",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "50\" X 30\" · Navy",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Golden Yellow",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "会滑、垫子会跑",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "洗后变形、掉毛",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "44\" X 24\" · Navy",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "40\" X 32\" · Black",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "59\" X 24\" · Black Cherry",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "47\" X 20\" · Teal",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "32\" X 20\" · Mint Green",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 4.0,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "70\" X 46\" · Burgundy",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "折痕压不平",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "47\" X 17\" · Golden Yellow",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Mocha",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "59\" X 24\" · Dark Grey",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "看着廉价、做工差",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 20\" Contour Rug · Airy Blue",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "24\" X 20\" Contour Rug · Dusty Rose",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "24\" X 20\" Contour Rug · Brown",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "会滑、垫子会跑",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "32\" X 20\" · Navy",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "47\" X 24\" · White",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "洗后变形、掉毛",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "70\" X 24\" · Sky Blue",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "总体不满",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "32\" X 20\" · Sage Green",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "容易脏、粘毛",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Coral",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "偏贵、不值",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "36\" X 24\" · Aqua Sky",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "44\" X 32\" · Black",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "偏贵、不值",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "不耐用、开裂掉渣",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "35\" X 24\" · White",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Sky Blue",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "看着廉价、做工差",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "硌脚、脚感怪",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Rustic Terracotta",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "36\" X 24\" · Brown",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "59\" X 20\" · Yellow",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "59\" X 35\" · Red",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "40\" X 24\" · Blackish Green",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "看着廉价、做工差",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "36\" X 24\" · Coral",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "36\" X 24\" · White",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "不耐用、开裂掉渣",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "30\" X 18\" · Grey",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "50\" X 30\" · Beige",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "59\" X 20\" · Red",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "32\" X 20\" · Deep Lake",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Teal",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "34\" X 21\" · Airy Blue",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 4.0,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "洗后变形、掉毛",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "59\" X 24\" · Ivory",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "59\" X 24\" · Beige",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "不耐用、开裂掉渣",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "不吸水、干得慢",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "20\" X 20\" Contour Rug · Ivory",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "会滑、垫子会跑",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 20\" Contour Rug · Orange",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "颜色不对",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Sage Green",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "看着廉价、做工差",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "36\" X 24\" · Beige",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Burgundy",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Teal",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "40\" X 32\" · Sage Green",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Sand",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Dusty Rose",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "退货退款麻烦",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "36\" X 24\" · Black",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "偏贵、不值",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "30\" X 18\" · Coral",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "32\" X 20\" · Dark Grey",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "偏贵、不值",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 20\" Contour Rug · Rustic Terracotta",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "40\" X 24\" · Dusty Rose",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "颜色不对",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "32\" X 20\" · Black",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "34\" X 21\" · Grey",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "34\" X 21\" · Lavender",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "59\" X 35\" · Aqua Sky",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Blackish Green",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "47\" X 32\" · Brown",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "会滑、垫子会跑",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "40\" X 32\" · Ivory",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Deep Navy Blue",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "47\" X 20\" · Grey",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 4.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "59\" X 20\" · Aqua Sky",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Airy Blue",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Red",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Pink",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "颜色不对",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "40\" X 24\" · Aqua Sky",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Warm Taupe",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "47\" X 24\" · Grey",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "颜色不对",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "40\" X 24\" · Deep Lake",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "看着廉价、做工差",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "59\" X 24\" · Red",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "24\" X 24\" Contour Rug · Black",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 4.0,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "59\" X 20\" · Peacock Blue",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "20\" X 20\" Contour Rug · Twilight Sapphire",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "59\" X 20\" · Beige",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 4.0,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "不耐用、开裂掉渣",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Burgundy",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "40\" X 24\" · Golden Yellow",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "44\" X 24\" · Sage Green",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "44\" X 24\" · Peacock Blue",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "会滑、垫子会跑",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "退货退款麻烦",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Orange",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Sage Green",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "20\" X 20\" Contour Rug · Sand",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 4.0,
+     "negShare": 0.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "看着廉价、做工差",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "44\" X 24\" · Dark Grey",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "47\" X 17\" · Pink",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "35\" X 24\" · Black",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "容易脏、粘毛",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 20\" Contour Rug · Coral",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "颜色不对",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "20\" X 20\" Contour Rug · Black",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "30\" X 20\" · Lavender",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "40\" X 32\" · Brown",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "总体不满",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 20\" Contour Rug · Black",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 5.0,
+     "negShare": 0.0,
+     "top": [],
+     "small": true
+    },
+    {
+     "sku": "32\" X 20\" · Clay",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "看着廉价、做工差",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 16\" · Hot Pink",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 1.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "尺寸比想的小",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "偏贵、不值",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "24\" X 24\" Contour Rug · Grey",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 2.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "太薄、没脚感",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "和视频或图片不一样",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "40\" X 32\" · Coral",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [
+      {
+       "name": "颜色不对",
+       "count": 1,
+       "share": 100.0
+      },
+      {
+       "name": "退货退款麻烦",
+       "count": 1,
+       "share": 100.0
+      }
+     ],
+     "small": true
+    },
+    {
+     "sku": "款式未标",
+     "n": 1,
+     "share": 0.3,
+     "avgStar": 3.0,
+     "negShare": 100.0,
+     "top": [],
+     "small": true
+    }
+   ],
+   "hot": [
+    {
+     "name": "有异味",
+     "sku": "30\" X 20\" · Black",
+     "count": 4,
+     "total": 5,
+     "skuShare": 17.4,
+     "allShare": 1.7,
+     "lift": 10.4
+    },
+    {
+     "name": "洗后变形、掉毛",
+     "sku": "24\" X 16\" · Grey",
+     "count": 2,
+     "total": 10,
+     "skuShare": 18.2,
+     "allShare": 3.3,
+     "lift": 5.5
+    },
+    {
+     "name": "不吸水、干得慢",
+     "sku": "30\" X 20\" · Black",
+     "count": 2,
+     "total": 6,
+     "skuShare": 8.7,
+     "allShare": 2.0,
+     "lift": 4.3
+    },
+    {
+     "name": "洗后变形、掉毛",
+     "sku": "30\" X 20\" · Black",
+     "count": 2,
+     "total": 10,
+     "skuShare": 8.7,
+     "allShare": 3.3,
+     "lift": 2.6
+    },
+    {
+     "name": "尺寸比想的小",
+     "sku": "24\" X 16\" · Grey",
+     "count": 2,
+     "total": 31,
+     "skuShare": 18.2,
+     "allShare": 10.3,
+     "lift": 1.8
+    },
+    {
+     "name": "太薄、没脚感",
+     "sku": "24\" X 16\" · Grey",
+     "count": 3,
+     "total": 54,
+     "skuShare": 27.3,
+     "allShare": 18.0,
+     "lift": 1.5
+    }
+   ],
+   "unlabeled": 1
+  },
+  "priority": [
+   {
+    "rank": 1,
+    "name": "太薄、没脚感",
+    "count": 54,
+    "ofReviews": 18.0,
+    "lowStar": 94.4,
+    "avgStar": 2.02,
+    "priority": 17.0
+   },
+   {
+    "rank": 2,
+    "name": "和视频或图片不一样",
+    "count": 41,
+    "ofReviews": 13.7,
+    "lowStar": 92.7,
+    "avgStar": 2.02,
+    "priority": 12.7
+   },
+   {
+    "rank": 3,
+    "name": "尺寸比想的小",
+    "count": 31,
+    "ofReviews": 10.3,
+    "lowStar": 87.1,
+    "avgStar": 2.29,
+    "priority": 9.0
+   },
+   {
+    "rank": 4,
+    "name": "看着廉价、做工差",
+    "count": 26,
+    "ofReviews": 8.7,
+    "lowStar": 92.3,
+    "avgStar": 1.58,
+    "priority": 8.0
+   },
+   {
+    "rank": 5,
+    "name": "偏贵、不值",
+    "count": 19,
+    "ofReviews": 6.3,
+    "lowStar": 94.7,
+    "avgStar": 1.79,
+    "priority": 6.0
+   },
+   {
+    "rank": 6,
+    "name": "会滑、垫子会跑",
+    "count": 18,
+    "ofReviews": 6.0,
+    "lowStar": 77.8,
+    "avgStar": 2.33,
+    "priority": 4.7
+   },
+   {
+    "rank": 7,
+    "name": "颜色不对",
+    "count": 12,
+    "ofReviews": 4.0,
+    "lowStar": 100.0,
+    "avgStar": 2.33,
+    "priority": 4.0
+   },
+   {
+    "rank": 8,
+    "name": "洗后变形、掉毛",
+    "count": 10,
+    "ofReviews": 3.3,
+    "lowStar": 80.0,
+    "avgStar": 2.3,
+    "priority": 2.6
+   },
+   {
+    "rank": 9,
+    "name": "不耐用、开裂掉渣",
+    "count": 8,
+    "ofReviews": 2.7,
+    "lowStar": 87.5,
+    "avgStar": 1.62,
+    "priority": 2.4
+   },
+   {
+    "rank": 10,
+    "name": "退货退款麻烦",
+    "count": 8,
+    "ofReviews": 2.7,
+    "lowStar": 87.5,
+    "avgStar": 2.0,
+    "priority": 2.4
+   },
+   {
+    "rank": 11,
+    "name": "不吸水、干得慢",
+    "count": 6,
+    "ofReviews": 2.0,
+    "lowStar": 83.3,
+    "avgStar": 2.0,
+    "priority": 1.7
+   },
+   {
+    "rank": 12,
+    "name": "有异味",
+    "count": 5,
+    "ofReviews": 1.7,
+    "lowStar": 100.0,
+    "avgStar": 1.6,
+    "priority": 1.7
+   },
+   {
+    "rank": 13,
+    "name": "容易脏、粘毛",
+    "count": 4,
+    "ofReviews": 1.3,
+    "lowStar": 75.0,
+    "avgStar": 3.0,
+    "priority": 1.0
+   },
+   {
+    "rank": 14,
+    "name": "折痕压不平",
+    "count": 3,
+    "ofReviews": 1.0,
+    "lowStar": 100.0,
+    "avgStar": 1.67,
+    "priority": 1.0
+   },
+   {
+    "rank": 15,
+    "name": "总体不满",
+    "count": 3,
+    "ofReviews": 1.0,
+    "lowStar": 100.0,
+    "avgStar": 2.33,
+    "priority": 1.0
+   },
+   {
+    "rank": 16,
+    "name": "硌脚、脚感怪",
+    "count": 2,
+    "ofReviews": 0.7,
+    "lowStar": 100.0,
+    "avgStar": 1.5,
+    "priority": 0.7
+   },
+   {
+    "rank": 17,
+    "name": "少发、发错",
+    "count": 1,
+    "ofReviews": 0.3,
+    "lowStar": 100.0,
+    "avgStar": 2.0,
+    "priority": 0.3
+   },
+   {
+    "rank": 18,
+    "name": "物流慢、包装破",
+    "count": 1,
+    "ofReviews": 0.3,
+    "lowStar": 100.0,
+    "avgStar": 1.0,
+    "priority": 0.3
+   },
+   {
+    "rank": 19,
+    "name": "到手有破损",
+    "count": 1,
+    "ofReviews": 0.3,
+    "lowStar": 100.0,
+    "avgStar": 1.0,
+    "priority": 0.3
+   },
+   {
+    "rank": 20,
+    "name": "不好清洗",
+    "count": 1,
+    "ofReviews": 0.3,
+    "lowStar": 100.0,
+    "avgStar": 1.0,
+    "priority": 0.3
+   },
+   {
+    "rank": 21,
+    "name": "发霉发黑",
+    "count": 1,
+    "ofReviews": 0.3,
+    "lowStar": 100.0,
+    "avgStar": 1.0,
+    "priority": 0.3
+   }
+  ],
+  "monthly": {
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "n": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    45,
+    192,
+    63
+   ],
+   "rows": [
+    {
+     "name": "太薄、没脚感",
+     "total": 54,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      36,
+      12
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      13.3,
+      18.8,
+      19.0
+     ]
+    },
+    {
+     "name": "和视频或图片不一样",
+     "total": 41,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      28,
+      8
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      11.1,
+      14.6,
+      12.7
+     ]
+    },
+    {
+     "name": "尺寸比想的小",
+     "total": 31,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      21,
+      2
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      17.8,
+      10.9,
+      3.2
+     ]
+    },
+    {
+     "name": "看着廉价、做工差",
+     "total": 26,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      15,
+      7
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      8.9,
+      7.8,
+      11.1
+     ]
+    },
+    {
+     "name": "偏贵、不值",
+     "total": 19,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      11,
+      3
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      11.1,
+      5.7,
+      4.8
+     ]
+    },
+    {
+     "name": "会滑、垫子会跑",
+     "total": 18,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      10,
+      3
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      11.1,
+      5.2,
+      4.8
+     ]
+    },
+    {
+     "name": "颜色不对",
+     "total": 12,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      8,
+      2
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4.4,
+      4.2,
+      3.2
+     ]
+    },
+    {
+     "name": "洗后变形、掉毛",
+     "total": 10,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      8,
+      1
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      2.2,
+      4.2,
+      1.6
+     ]
+    },
+    {
+     "name": "不耐用、开裂掉渣",
+     "total": 8,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      7,
+      0
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      2.2,
+      3.6,
+      0.0
+     ]
+    },
+    {
+     "name": "退货退款麻烦",
+     "total": 8,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      4,
+      2
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4.4,
+      2.1,
+      3.2
+     ]
+    },
+    {
+     "name": "不吸水、干得慢",
+     "total": 6,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      1
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4.4,
+      1.6,
+      1.6
+     ]
+    },
+    {
+     "name": "有异味",
+     "total": 5,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.0,
+      2.6,
+      0.0
+     ]
+    },
+    {
+     "name": "容易脏、粘毛",
+     "total": 4,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4.4,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "折痕压不平",
+     "total": 3,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.0,
+      0.5,
+      3.2
+     ]
+    },
+    {
+     "name": "总体不满",
+     "total": 3,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      2.2,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "硌脚、脚感怪",
+     "total": 2,
+     "hit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "share": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ],
+   "sparse": 9
+  }
+ }
+}

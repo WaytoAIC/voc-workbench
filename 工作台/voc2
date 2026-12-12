@@ -1,0 +1,148 @@
+#!/bin/bash
+# VOC 工作台（亚马逊 + TikTok，多品线）的命令入口。和原来的 voc 命令（亚马逊版，8790）互不相干。
+#
+#   voc2 up                    起服务并打开浏览器（默认 8796；VOC2_PORT 可改）。没装开机自启，关机后要再跑一次
+#   voc2 down | restart | status | log
+#   voc2 lines                 列出品线
+#   voc2 calc <品线>           重算：补清单 → 内容侧 → 分析 → 结论 → 平台对比 → 看板 → 报告（不花取数额度；内容侧要调打标模型）
+#   voc2 tag <品线>            给新评论打标（智谱订阅通道；没有 key 就走本机 Hermes 网关）
+#   voc2 pull <品线>           增量拉评论：TikTok 走 FastMoss（1 页 10 条 = 1 点），亚马逊走卖家精灵（100 条 = 5 单位）。会先报预计花费，等你回 y
+#   voc2 content <品线>        拉内容侧：带货视频榜（FastMoss，已有不重拉）+ 视频评论（TikHub，约 $0.001 一次）。口播脚本默认不拉
+#   voc2 import <品线> <评论表.csv> <商品编号> [平台] [中文名]   不花钱：把任何平台导出的评论表并进来，自动打标、重算
+#   voc2 add <品线> <商品ID> [中文名]   加一个竞品：19 位数字 = TikTok 商品，B0 开头 = 亚马逊 ASIN。拉完自动打标、重算
+#   voc2 weekly <品线> [--pull] 每周运转：重算 → 巡检行动卡（卡住、到期、等决定）→ 和上次比 → 写周报草稿 → 留痕。默认不拉数据不花钱；加 --pull 先增量拉评论（先报花费、等确认）
+#   voc2 feishu <品线> [--dry]  行动卡和飞书表同步：先读你在表里填的决定，再更新依据和读数。--dry 只说会改什么
+#   voc2 bot                   给 VOC Agent 建飞书机器人：你扫码，其余自动接
+#   voc2 eval <品线> [--force]  建评测集（已有就只打印进度和得分）。人在页面「评测」里复核
+#   voc2 stat <视频链接或编号…> 读一条 TikTok 视频现在的播放、点赞、评论（TikHub，约 0.001 美元一条）
+#   voc2 test                  跑测试
+#
+# 品线写 id（例如 bathmat）或中文名（例如 浴室地垫）都行；voc2 lines 看有哪些。
+set -u
+ROOT="$(cd "$(dirname "$(readlink "$0" 2>/dev/null || echo "$0")")/.." && pwd)"
+cd "$ROOT" || exit 1
+PORT="${VOC2_PORT:-8796}"
+LOG="$ROOT/工作台/serve.log"
+PY="${PYTHON:-/usr/bin/python3}"; [ -x "$PY" ] || PY=python3
+
+line_dir() {   # 品线 id 或名字 → 目录
+  $PY - "$1" <<'EOF'
+import json, sys
+for l in json.load(open("lines.json", encoding="utf-8"))["lines"]:
+    if sys.argv[1] in (l["id"], l["name"]):
+        print(l["dir"]); break
+else:
+    sys.exit("没有这条品线：%s（voc2 lines 看有哪些）" % sys.argv[1])
+EOF
+}
+
+use_line() {
+  [ $# -ge 1 ] || { echo "要写品线，例如：voc2 $CMD bathmat"; exit 1; }
+  DIR="$(line_dir "$1")" || exit 1
+  export VOC_CONFIG="$ROOT/$DIR/voc.config.json" VOC_DATA_DIR="$ROOT/$DIR/数据"
+}
+
+llm_env() {    # 打标模型：先读仓库根目录的 .env（照 .env.example 填）；再找本机 ai-hub 的智谱订阅通道；都没有就让脚本走本机 Hermes 网关
+  if [ -z "${VOC_LLM_KEY:-}" ] && [ -f "$ROOT/.env" ]; then
+    set -a; . "$ROOT/.env"; set +a
+  fi
+  if [ -z "${VOC_LLM_KEY:-}" ] && [ -f "$HOME/.config/ai-hub/secrets.env" ]; then
+    K=$(grep '^ZAI_GLM_CODING_KEY=' "$HOME/.config/ai-hub/secrets.env" | cut -d= -f2- | tr -d "\"'")
+    [ -n "$K" ] && export VOC_LLM_API=anthropic VOC_LLM_BASE=https://open.bigmodel.cn/api/anthropic VOC_LLM_KEY="$K" VOC_LLM_MODEL=glm-5.2
+  fi
+}
+
+confirm() { [ "${VOC2_YES:-}" = 1 ] && return 0; printf "%s  继续吗？[y/N] " "$1"; read -r a; [ "$a" = y ] || [ "$a" = Y ]; }
+
+tag_all() {
+  llm_env
+  for f in "$VOC_DATA_DIR"/*/data.json; do $PY 现场分析/tag.py "$f" --workers 2 --batch 20 2>&1 | grep -E "覆盖|本次要处理|词表外" ; done
+}
+
+CMD="${1:-}"; shift || true
+case "$CMD" in
+  up)
+    if curl -s -m 2 "http://127.0.0.1:$PORT/api/health" >/dev/null; then echo "已经在跑：http://127.0.0.1:$PORT"; else
+      nohup $PY 工作台/serve.py --port "$PORT" >"$LOG" 2>&1 &
+      sleep 2; curl -s -m 3 "http://127.0.0.1:$PORT/api/health" >/dev/null && echo "起来了：http://127.0.0.1:$PORT" || { echo "没起来，看 $LOG"; tail -5 "$LOG"; exit 1; }
+    fi
+    [ "${1:-}" = "--no-open" ] || open "http://127.0.0.1:$PORT" ;;
+  down|stop) pkill -f "工作台/serve.py --port $PORT" && echo "已停" || echo "本来就没在跑" ;;
+  restart) pkill -f "工作台/serve.py --port $PORT"; sleep 1; exec "$0" up --no-open ;;
+  status) curl -s -m 3 "http://127.0.0.1:$PORT/api/health" || echo "没在跑（voc2 up）"; echo ;;
+  log) tail -40 "$LOG" ;;
+  lines) $PY -c "import json; [print(l['id'], l['name'], l['dir'], '平台:'+'/'.join(l.get('platforms',[]))) for l in json.load(open('lines.json',encoding='utf-8'))['lines']]" ;;
+  calc) use_line "$@"; llm_env; $PY 现场分析/pipeline.py "$DIR" "${@:2}" ;;
+  tag) use_line "$@"; tag_all ;;
+  pull)
+    use_line "$@"
+    NTK=$($PY -c "import json,os; print(len(json.load(open(os.path.dirname(os.environ['VOC_CONFIG'])+'/tk_products.json',encoding='utf-8'))['products']))" 2>/dev/null || echo 0)
+    AMZ=$(ls -d "$VOC_DATA_DIR"/B0*/ 2>/dev/null | wc -l | tr -d ' ')
+    confirm "增量拉评论：TikTok $NTK 款（每款 1–3 页，约 $NTK–$((NTK*3)) 点 FastMoss），亚马逊 $AMZ 款（每款 1 次调用，新评论每 20 条 1 单位）。" || exit 0
+    [ "$NTK" != 0 ] && $PY - <<'EOF'
+import json, os, subprocess, sys
+d = os.path.dirname(os.environ["VOC_CONFIG"])
+for p in json.load(open(d + "/tk_products.json", encoding="utf-8"))["products"]:
+    subprocess.run([sys.executable, "现场分析/_tools/fm_pull.py", p["pid"], "--pages", "3", "--merge", "--new-only", "--role", p.get("role", "竞品")])
+EOF
+    for d in "$VOC_DATA_DIR"/B0*/; do [ -d "$d" ] && $PY 现场分析/_tools/ss_pull.py "$(basename "$d")" --pages 1 --no-detail --merge --new-only | tail -1; done
+    echo "拉完了。接着跑：voc2 tag $1 && voc2 calc $1" ;;
+  content)
+    use_line "$@"
+    confirm "拉内容侧：带货视频榜缺的才拉（每张 1 点 FastMoss），视频评论走 TikHub（约 \$0.001 一次，最多几十次）。口播脚本不拉。" || exit 0
+    $PY 现场分析/_tools/fm_content.py --no-scripts && llm_env && $PY 现场分析/pipeline.py "$DIR" ;;
+  add)
+    use_line "$@"; ID="${2:-}"; NAME="${3:-}"
+    [ -n "$ID" ] || { echo "用法：voc2 add <品线> <商品ID> [中文名]"; exit 1; }
+    if echo "$ID" | grep -qE '^[0-9]{16,20}$'; then
+      confirm "TikTok 商品 $ID：拉最近 20 页评论，约 20 点 FastMoss。" || exit 0
+      $PY 现场分析/_tools/fm_pull.py "$ID" --pages 20 --merge --role 竞品 ${NAME:+--name "$NAME"} || exit 1
+    elif echo "$ID" | grep -qE '^B0[A-Z0-9]{8}$'; then
+      confirm "亚马逊 $ID：拉详情 + 最近 300 条评论，约 4 次卖家精灵调用（16 单位左右）。" || exit 0
+      $PY 现场分析/_tools/ss_pull.py "$ID" --pages 3 --merge || exit 1
+    else echo "没认出商品编号：TikTok 是 19 位数字，亚马逊是 B0 开头 10 位"; exit 1; fi
+    $PY - "$ID" "$NAME" <<'EOF'
+import json, os, sys, pathlib
+cp = pathlib.Path(os.environ["VOC_CONFIG"]); c = json.loads(cp.read_text(encoding="utf-8"))
+if sys.argv[1] not in c["competitors"] and sys.argv[1] != c["own"]["asin"]:
+    c["competitors"].append(sys.argv[1]); cp.write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8"); print("已加进口径的竞品清单")
+dp = pathlib.Path(os.environ["VOC_DATA_DIR"]) / sys.argv[1] / "data.json"; d = json.loads(dp.read_text(encoding="utf-8"))
+d["product"].setdefault("platform", "amazon"); d["role"] = "竞品"
+if sys.argv[2]: d["product"]["name"] = sys.argv[2]
+dp.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+if d["product"]["platform"] == "tiktok":
+    tp = cp.parent / "tk_products.json"; t = json.loads(tp.read_text(encoding="utf-8")) if tp.exists() else {"products": []}
+    if not any(p["pid"] == sys.argv[1] for p in t["products"]):
+        t["products"].append({"pid": sys.argv[1], "name": sys.argv[2] or sys.argv[1], "role": "竞品", "pages": 20}); tp.write_text(json.dumps(t, ensure_ascii=False, indent=1), encoding="utf-8")
+EOF
+    llm_env; $PY 现场分析/tag.py "$VOC_DATA_DIR/$ID/data.json" --workers 2 --batch 20 2>&1 | grep -E "覆盖|本次要处理"
+    $PY 现场分析/pipeline.py "$DIR"; echo "好了，刷新页面。改了口径里的竞品清单，服务要重启才认：voc2 restart" ;;
+  import)
+    use_line "$@"; F="${2:-}"; ID="${3:-}"; PF="${4:-amazon}"; NAME="${5:-}"
+    [ -f "$F" ] && [ -n "$ID" ] || { echo "用法：voc2 import <品线> <评论表.csv> <商品编号> [平台，默认 amazon] [中文名] [--map 列名=star,列名=content]"; exit 1; }
+    EXTRA=("${@:6}")   # 第 6 个起原样交给 import_reviews.py，例如 --map 评分=star,买家评价=content
+    if [ "$PF" = amazon ]; then $PY 现场分析/_tools/import_reviews.py "$F" --asin "$ID" ${NAME:+--name "$NAME"} "${EXTRA[@]}" || exit 1
+    else $PY 现场分析/_tools/import_reviews.py "$F" --id "$ID" --platform "$PF" ${NAME:+--name "$NAME"} "${EXTRA[@]}" || exit 1; fi
+    $PY - "$ID" <<'EOF'
+import json, os, sys, pathlib
+cp = pathlib.Path(os.environ["VOC_CONFIG"]); c = json.loads(cp.read_text(encoding="utf-8")); i = sys.argv[1]
+if i.upper() not in [x.upper() for x in c["competitors"]] and i.upper() != str(c["own"]["asin"]).upper():
+    c["competitors"].append(i); cp.write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8"); print("已加进口径的竞品清单（要当自家，改口径的 own.asin）")
+EOF
+    llm_env; $PY 现场分析/tag.py "$VOC_DATA_DIR/$ID/data.json" --workers 2 --batch 20 2>&1 | grep -E "覆盖|本次要处理"
+    $PY 现场分析/pipeline.py "$DIR"; echo "好了。改了口径，服务要重启才认：voc2 restart" ;;
+  weekly) use_line "$@"
+    if [ "${2:-}" = "--pull" ]; then "$0" pull "$1" || exit 1; tag_all; fi
+    llm_env
+    if ! $PY 现场分析/pipeline.py "$DIR" >/dev/null 2>&1; then echo "重算没成，先跑 voc2 calc $1 看哪一步错"; exit 1; fi
+    $PY 现场分析/weekly_loop.py "$DIR" ;;
+  feishu) use_line "$@"; $PY 现场分析/loop_feishu.py "$DIR" "${@:2}" ;;
+  bot) $PY -u agent/voctk/接飞书.py "$@" ;;
+  eval) use_line "$@"
+    if [ "${2:-}" = "--force" ]; then $PY 现场分析/evalset.py build "$DIR" --force; else $PY 现场分析/evalset.py build "$DIR"; fi ;;
+  stat) [ $# -ge 1 ] || { echo "要写视频链接或编号"; exit 1; }
+    confirm "读 $# 条视频要调 TikHub，每条约 0.001 美元。" || exit 0
+    $PY 现场分析/_tools/tk_stats.py "$@" ;;
+  test) $PY -m unittest discover -s tests ;;
+  *) sed -n 2,21p "$0" | sed 's/^# \{0,1\}//' ;;
+esac

@@ -1,0 +1,17 @@
+{
+ "_说明": "品线登记表。一条品线 = 一份口径（<dir>/voc.config.json）+ 一个数据目录（<dir>/数据/）。第一条是默认打开的品线。加自己的品线照 docs/数据接入引导.md 做。",
+ "lines": [
+  {
+   "id": "bathmat",
+   "name": "浴室地垫",
+   "dir": "品线/浴室地垫",
+   "platforms": [
+    "tiktok",
+    "amazon"
+   ],
+   "me": "浴室地垫项目",
+   "ownLabel": "对标品",
+   "tagline": "TikTok 商品卡评论 + 带货视频 + 亚马逊同款评论，放在一起看"
+  }
+ ]
+}

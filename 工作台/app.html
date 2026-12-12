@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VOC 工作台</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><b>VOC 工作台</b></div>
+  <div class="linesw" id="linesw"></div>
+  <nav class="nav" id="nav" aria-label="主导航"></nav>
+  <div class="sp"></div>
+  <div style="position:relative"><button class="pillbtn" id="dataBtn" aria-haspopup="true">数据</button><div id="dataPop"></div></div>
+  <button class="pillbtn ink" id="agentBtn">问 Agent</button>
+</header>
+<main id="main" tabindex="-1"></main>
+<div id="layer"></div>
+<div id="agentLayer"></div>
+<script>const VOC = /*VOC_DATA*/{}/*/VOC_DATA*/;</script>
+<script src="/app.js"></script>
+<script src="/app2.js"></script>
+<script>boot();</script>
+</body>
+</html>

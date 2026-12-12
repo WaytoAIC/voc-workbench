@@ -1,0 +1,33 @@
+{
+ "_说明": "浴室地垫品线的 TikTok 商品：fm_pull.py 按这张表拉商品卡评论",
+ "products": [
+  {
+   "pid": "1732179223317025413",
+   "name": "SmileEco · 硅藻泥薄地垫",
+   "brand": "SmileEco",
+   "role": "自家",
+   "pages": 30
+  },
+  {
+   "pid": "1731079036283818499",
+   "name": "jack ma · PVC 防滑地垫",
+   "brand": "jack ma shopping",
+   "role": "竞品",
+   "pages": 25
+  },
+  {
+   "pid": "1732174754982105693",
+   "name": "MAGLIN · 浴室地垫三件套",
+   "brand": "MAGLIN",
+   "role": "竞品",
+   "pages": 25
+  },
+  {
+   "pid": "1732228681812054491",
+   "name": "Ninssee · 浴室地垫三件套",
+   "brand": "Ninssee",
+   "role": "竞品",
+   "pages": 25
+  }
+ ]
+}

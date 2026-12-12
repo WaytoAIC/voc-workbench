@@ -1,0 +1,3670 @@
+{
+ "asOf": "2026-12-10",
+ "keywords": [
+  "bath mat",
+  "bathroom rug",
+  "quick dry bath mat",
+  "stone bath mat",
+  "diatomite bath mat",
+  "non slip bath mat",
+  "bathroom rug set"
+ ],
+ "window": "近半年",
+ "source": "TikHub 关键词搜视频（按最多赞 + 综合排序）、视频评论区、自动字幕；成交数据来自 FastMoss 的带货视频榜",
+ "note": "按关键词搜出来的，不是平台全量榜单；和品类无关的视频已由模型判断后去掉。形式、钩子、卖点是模型读文案和字幕写的，画面本身没看。",
+ "total": 257,
+ "removed": 59,
+ "hotCut": 51,
+ "labeled": true,
+ "hot": {
+  "n": 51,
+  "medianPlays": 345549,
+  "medianDur": 15,
+  "sells": 80,
+  "speech": 49,
+  "es": 0,
+  "forms": [
+   [
+    "口播种草",
+    23,
+    45
+   ],
+   [
+    "促销广告",
+    6,
+    12
+   ],
+   [
+    "改造布置",
+    5,
+    10
+   ],
+   [
+    "开箱展示",
+    4,
+    8
+   ],
+   [
+    "痛点演示",
+    4,
+    8
+   ],
+   [
+    "实测证明",
+    3,
+    6
+   ],
+   [
+    "搞笑日常",
+    2,
+    4
+   ],
+   [
+    "其他",
+    2,
+    4
+   ],
+   [
+    "回复评论",
+    2,
+    4
+   ]
+  ],
+  "medianFollowers": 11108,
+  "likeRate": 2.8
+ },
+ "rest": {
+  "n": 206,
+  "medianPlays": 5824,
+  "medianDur": 22,
+  "sells": 85,
+  "speech": 46,
+  "es": 2,
+  "forms": [
+   [
+    "口播种草",
+    75,
+    36
+   ],
+   [
+    "促销广告",
+    52,
+    25
+   ],
+   [
+    "改造布置",
+    30,
+    15
+   ],
+   [
+    "其他",
+    11,
+    5
+   ],
+   [
+    "开箱展示",
+    9,
+    4
+   ],
+   [
+    "回复评论",
+    8,
+    4
+   ],
+   [
+    "实测证明",
+    8,
+    4
+   ],
+   [
+    "痛点演示",
+    7,
+    3
+   ],
+   [
+    "搞笑日常",
+    6,
+    3
+   ]
+  ],
+  "medianFollowers": 7174,
+  "likeRate": 1.6
+ },
+ "byForm": [
+  {
+   "form": "痛点演示",
+   "desc": "先演旧垫子的毛病（湿、滑、脏、发霉），再换上新的",
+   "n": 11,
+   "inHot": 4,
+   "medianPlays": 38870,
+   "sells": 64,
+   "best": {
+    "id": "7712870178803027231",
+    "zh": "口播吐槽浴室里的软垫下面容易发霉长菌不讲卫生，暗示该换成易干卫生的垫子",
+    "hook": "看到淋浴垫就不信你",
+    "plays": 1961596,
+    "url": "https://www.tiktok.com/@_/video/7712870178803027231",
+    "creator": "达人003"
+   }
+  },
+  {
+   "form": "搞笑日常",
+   "desc": "宠物、小孩、翻车、段子，地垫只是道具",
+   "n": 8,
+   "inHot": 2,
+   "medianPlays": 34014,
+   "sells": 25,
+   "best": {
+    "id": "7710446099139448095",
+    "zh": "记录节日款浴垫被处理掉的日常翻车片段，一句带过无带货",
+    "hook": "节日垫 Bye bye",
+    "plays": 3579675,
+    "url": "https://www.tiktok.com/@_/video/7710446099139448095",
+    "creator": "达人007"
+   }
+  },
+  {
+   "form": "回复评论",
+   "desc": "画面上贴着一条评论，视频在回答它",
+   "n": 10,
+   "inHot": 2,
+   "medianPlays": 24327,
+   "sells": 80,
+   "best": {
+    "id": "7707552202675522834",
+    "zh": "回复网友提问，确认硅藻土垫吸水，卖家附送砂纸和防滑垫",
+    "hook": "",
+    "plays": 213543,
+    "url": "https://www.tiktok.com/@_/video/7707552202675522834",
+    "creator": "达人158"
+   }
+  },
+  {
+   "form": "口播种草",
+   "desc": "人对着镜头讲为什么买、用了多久",
+   "n": 98,
+   "inHot": 23,
+   "medianPlays": 13803,
+   "sells": 92,
+   "best": {
+    "id": "7667577641590951199",
+    "zh": "对着镜头吐槽旧毛巾当垫子，介绍深灰三件套的U型马桶垫和两块大垫，强调防滑效果，附链接和免运费促销。",
+    "hook": "别再用丑毛巾当垫子",
+    "plays": 3050520,
+    "url": "https://www.tiktok.com/@_/video/7667577641590951199",
+    "creator": "达人221"
+   }
+  },
+  {
+   "form": "改造布置",
+   "desc": "浴室翻新、软装搭配、整理收纳里带到地垫",
+   "n": 35,
+   "inHot": 5,
+   "medianPlays": 12268,
+   "sells": 74,
+   "best": {
+    "id": "7698225313259588877",
+    "zh": "展示小浴室里的地垫布置，配亚马逊好物标签，突出适合小空间",
+    "hook": "",
+    "plays": 1561134,
+    "url": "https://www.tiktok.com/@_/video/7698225313259588877",
+    "creator": "达人055"
+   }
+  },
+  {
+   "form": "促销广告",
+   "desc": "品牌或店铺的促销、图文轮播、纯字幕配音乐",
+   "n": 58,
+   "inHot": 6,
+   "medianPlays": 6286,
+   "sells": 98,
+   "best": {
+    "id": "7692477921222544653",
+    "zh": "浴室好物合集推广，链接挂在亚马逊店铺简介里带货",
+    "hook": "浴室必备好物",
+    "plays": 1701918,
+    "url": "https://www.tiktok.com/@_/video/7692477921222544653",
+    "creator": "达人004"
+   }
+  },
+  {
+   "form": "实测证明",
+   "desc": "倒水、踩滑、机洗、计时这类当场验证",
+   "n": 11,
+   "inHot": 3,
+   "medianPlays": 5742,
+   "sells": 91,
+   "best": {
+    "id": "7670902399225187597",
+    "zh": "带货三件套浴室垫，现场倒水演示秒吸水，称便宜、耐穿一周不臭、可机洗。",
+    "hook": "买贵垫就是被抢钱",
+    "plays": 1194164,
+    "url": "https://www.tiktok.com/@_/video/7670902399225187597",
+    "creator": "达人195"
+   }
+  },
+  {
+   "form": "开箱展示",
+   "desc": "拆包、铺上、转一圈看外观和尺寸",
+   "n": 13,
+   "inHot": 4,
+   "medianPlays": 5143,
+   "sells": 85,
+   "best": {
+    "id": "7683000100557163790",
+    "zh": "博主展示圣诞主题浴室三件套等多件套，含浴帘、浴垫、马桶垫和毛巾，夸套装齐全好看，还有多种图案可选。",
+    "hook": "圣诞浴室一站式套装",
+    "plays": 4586588,
+    "url": "https://www.tiktok.com/@_/video/7683000100557163790",
+    "creator": "达人216"
+   }
+  },
+  {
+   "form": "其他",
+   "desc": "归不进上面的",
+   "n": 13,
+   "inHot": 2,
+   "medianPlays": 4833,
+   "sells": 46,
+   "best": {
+    "id": "7682704316695629086",
+    "zh": "展示防滑浴室地垫，无字幕，靠画面呈现材质和防滑效果，蹭 TikTok 带货标签。",
+    "hook": "防滑浴室地垫",
+    "plays": 2116205,
+    "url": "https://www.tiktok.com/@_/video/7682704316695629086",
+    "creator": "达人191"
+   }
+  }
+ ],
+ "claims": [
+  [
+   "吸水快干",
+   122,
+   25
+  ],
+  [
+   "防滑不跑",
+   82,
+   22
+  ],
+  [
+   "好清洗",
+   49,
+   14
+  ],
+  [
+   "便宜划算",
+   31,
+   8
+  ],
+  [
+   "脚感软舒服",
+   29,
+   4
+  ],
+  [
+   "耐用",
+   19,
+   9
+  ],
+  [
+   "尺寸合适",
+   18,
+   3
+  ],
+  [
+   "和描述一致",
+   3,
+   1
+  ],
+  [
+   "搓脚刷好用",
+   2,
+   1
+  ]
+ ],
+ "videos": [
+  {
+   "id": "7683000100557163790",
+   "desc": "I love this bathroom set. It comes with so much and it’s so nice! #Christmas #ChristmasDecor #ChristmasBathroom",
+   "plays": 4586588,
+   "likes": 17956,
+   "commentCount": 134,
+   "shares": 13999,
+   "saves": 5454,
+   "dur": 15,
+   "creator": "达人216",
+   "followers": 12472,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7683000100557163790",
+   "created": 1788837878,
+   "hashtags": [
+    "christmas",
+    "christmasdecor",
+    "christmasbathroom"
+   ],
+   "commentsAll": 0,
+   "zh": "博主展示圣诞主题浴室三件套等多件套，含浴帘、浴垫、马桶垫和毛巾，夸套装齐全好看，还有多种图案可选。",
+   "hook": "圣诞浴室一站式套装",
+   "form": "开箱展示",
+   "lang": "en",
+   "sells": true,
+   "claims": [],
+   "hasScript": true,
+   "published": "2026-09-08",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7710446099139448095",
+   "desc": "holiday bath mat went bye bye 💥 first time for everything 🤦‍♀️",
+   "plays": 3579675,
+   "likes": 55425,
+   "commentCount": 126,
+   "shares": 1517,
+   "saves": 1273,
+   "dur": 7,
+   "creator": "达人007",
+   "followers": 1148,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7710446099139448095",
+   "created": 1795228143,
+   "hashtags": [],
+   "commentsAll": 0,
+   "zh": "记录节日款浴垫被处理掉的日常翻车片段，一句带过无带货",
+   "hook": "节日垫 Bye bye",
+   "form": "搞笑日常",
+   "lang": "en",
+   "sells": false,
+   "claims": [],
+   "hasScript": false,
+   "published": "2026-11-21",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7667577641590951199",
+   "desc": "Stop slipping on cheap mats! This matching set changed the whole vibe of my bathroom. Get it now! #mensdecor #bathroommakeover #homeessentials #musthaves #DealsForYouDays",
+   "plays": 3050520,
+   "likes": 4658,
+   "commentCount": 144,
+   "shares": 1799,
+   "saves": 2101,
+   "dur": 15,
+   "creator": "达人221",
+   "followers": 7517,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7667577641590951199",
+   "created": 1785252240,
+   "hashtags": [
+    "mensdecor",
+    "bathroommakeover",
+    "homeessentials",
+    "musthaves",
+    "dealsforyoudays"
+   ],
+   "commentsAll": 89,
+   "zh": "对着镜头吐槽旧毛巾当垫子，介绍深灰三件套的U型马桶垫和两块大垫，强调防滑效果，附链接和免运费促销。",
+   "hook": "别再用丑毛巾当垫子",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "防滑不跑"
+   ],
+   "hasScript": true,
+   "published": "2026-07-28",
+   "commentsPulled": 60
+  },
+  {
+   "id": "7705797272436477214",
+   "desc": "At what point in your pregnancy could you no longer reach your feet?🥲 I have to use a foot scrubber mat in the shower now. No bending, no asking for help 🌸 #pregnantlife #showerroutine #thirdtrimester #pregnancy #pregnancymusthaves",
+   "plays": 2992572,
+   "likes": 5561,
+   "commentCount": 30,
+   "shares": 1511,
+   "saves": 728,
+   "dur": 12,
+   "creator": "达人019",
+   "followers": 393,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7705797272436477214",
+   "created": 1794145772,
+   "hashtags": [
+    "pregnantlife",
+    "showerroutine",
+    "thirdtrimester",
+    "pregnancy",
+    "pregnancymusthaves"
+   ],
+   "commentsAll": 0,
+   "zh": "孕晚期弯不了腰，分享淋浴房里用搓脚刷地垫，不用弯腰不用人帮忙",
+   "hook": "孕期够不到脚怎么办",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": false,
+   "claims": [
+    "搓脚刷好用"
+   ],
+   "hasScript": false,
+   "published": "2026-11-08",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7696348400140209421",
+   "desc": "A wet bath mat will make me crash out every time. Relatable? #relationships #funny #Siblings #marriedlife",
+   "plays": 2964212,
+   "likes": 142798,
+   "commentCount": 668,
+   "shares": 36315,
+   "saves": 3555,
+   "dur": 5,
+   "creator": "达人002",
+   "followers": 98339,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7696348400140209421",
+   "created": 1792005060,
+   "hashtags": [
+    "relationships",
+    "funny",
+    "siblings",
+    "marriedlife"
+   ],
+   "commentsAll": 147,
+   "zh": "吐槽湿垫子每次都让人崩溃，靠共鸣搞笑日常引流量，无明显带货",
+   "hook": "湿垫让我崩溃",
+   "form": "搞笑日常",
+   "lang": "en",
+   "sells": true,
+   "claims": [],
+   "hasScript": false,
+   "published": "2026-10-15",
+   "commentsPulled": 60
+  },
+  {
+   "id": "7707662881025805581",
+   "desc": "Step out of the shower onto an absorbent mat. 💧 Tap to shop all three. #BathMatSet #BathroomFinds #QuickDryBathMat #BathroomRefresh #DealsForYouDays",
+   "plays": 2217693,
+   "likes": 6074,
+   "commentCount": 115,
+   "shares": 2713,
+   "saves": 2707,
+   "dur": 15,
+   "creator": "达人093",
+   "followers": 9095,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7707662881025805581",
+   "created": 1794585480,
+   "hashtags": [
+    "bathmatset",
+    "bathroomfinds",
+    "quickdrybathmat",
+    "bathroomrefresh",
+    "dealsforyoudays"
+   ],
+   "commentsAll": 0,
+   "zh": "口播展示马桶形三件套地垫：底部防滑橡胶、平整贴合、吸水速干，引导下单整套购买",
+   "hook": "马桶造型地垫三件套",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "防滑不跑",
+    "和描述一致",
+    "好清洗"
+   ],
+   "hasScript": true,
+   "published": "2026-11-13",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7682704316695629086",
+   "desc": "🛁 Non-Slip Bath Mat 🦶✨ #tiktokmademebuyit #amazonfinds #amazon #homemade",
+   "plays": 2116205,
+   "likes": 14016,
+   "commentCount": 97,
+   "shares": 3750,
+   "saves": 2473,
+   "dur": 14,
+   "creator": "达人191",
+   "followers": 94965,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7682704316695629086",
+   "created": 1788800400,
+   "hashtags": [
+    "tiktokmademebuyit",
+    "amazonfinds",
+    "amazon",
+    "homemade"
+   ],
+   "commentsAll": 0,
+   "zh": "展示防滑浴室地垫，无字幕，靠画面呈现材质和防滑效果，蹭 TikTok 带货标签。",
+   "hook": "防滑浴室地垫",
+   "form": "其他",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "防滑不跑"
+   ],
+   "hasScript": false,
+   "published": "2026-09-08",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7712870178803027231",
+   "desc": "Take that out ‼️ #fyp #fup #fy #fp #fu",
+   "plays": 1961596,
+   "likes": 131439,
+   "commentCount": 3275,
+   "shares": 2884,
+   "saves": 6251,
+   "dur": 71,
+   "creator": "达人003",
+   "followers": 124015,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7712870178803027231",
+   "created": 1795792540,
+   "hashtags": [
+    "fyp",
+    "fup",
+    "fy",
+    "fp",
+    "fu"
+   ],
+   "commentsAll": 149,
+   "zh": "口播吐槽浴室里的软垫下面容易发霉长菌不讲卫生，暗示该换成易干卫生的垫子",
+   "hook": "看到淋浴垫就不信你",
+   "form": "痛点演示",
+   "lang": "en",
+   "sells": false,
+   "claims": [
+    "好清洗"
+   ],
+   "hasScript": true,
+   "published": "2026-11-27",
+   "commentsPulled": 60
+  },
+  {
+   "id": "7663965349871766815",
+   "desc": "If there’s one thing ur getting off this list let it be a stone bathmat I’ve put all my roomies on it #worthyourmoney #college #collegeessentials #collegeadvice #studytok",
+   "plays": 1928388,
+   "likes": 301499,
+   "commentCount": 340,
+   "shares": 3669,
+   "saves": 51412,
+   "dur": 42,
+   "creator": "达人001",
+   "followers": 18155,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7663965349871766815",
+   "created": 1784406004,
+   "hashtags": [
+    "worthyourmoney",
+    "college",
+    "collegeessentials",
+    "collegeadvice",
+    "studytok"
+   ],
+   "commentsAll": 149,
+   "zh": "大学生分享七件值得买的东西，第二条力荐硅藻土石垫，说用过就回不去了",
+   "hook": "宿舍党值得买清单",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": false,
+   "claims": [
+    "耐用"
+   ],
+   "hasScript": true,
+   "published": "2026-07-19",
+   "commentsPulled": 60
+  },
+  {
+   "id": "7692477921222544653",
+   "desc": "Bathroom essentials 🫶 Linked in bio on my Amazon storefront! #bathroomdecor #bathroominspo #bathroomorganization #amazonhome",
+   "plays": 1701918,
+   "likes": 115231,
+   "commentCount": 223,
+   "shares": 14434,
+   "saves": 70764,
+   "dur": 13,
+   "creator": "达人004",
+   "followers": 188397,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7692477921222544653",
+   "created": 1791044611,
+   "hashtags": [
+    "bathroomdecor",
+    "bathroominspo",
+    "bathroomorganization",
+    "amazonhome"
+   ],
+   "commentsAll": 133,
+   "zh": "浴室好物合集推广，链接挂在亚马逊店铺简介里带货",
+   "hook": "浴室必备好物",
+   "form": "促销广告",
+   "lang": "en",
+   "sells": true,
+   "claims": [],
+   "hasScript": false,
+   "published": "2026-10-04",
+   "commentsPulled": 60
+  },
+  {
+   "id": "7668147447708814600",
+   "desc": "Worry free na magpaligo ng malilikot na toddler. #nonslipmat #bathroommat",
+   "plays": 1692725,
+   "likes": 4228,
+   "commentCount": 109,
+   "shares": 767,
+   "saves": 1362,
+   "dur": 44,
+   "creator": "达人192",
+   "followers": 6249,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7668147447708814600",
+   "created": 1785727814,
+   "hashtags": [
+    "nonslipmat",
+    "bathroommat"
+   ],
+   "commentsAll": 0,
+   "zh": "菲律宾妈妈讲防滑垫让好动的幼儿洗澡时更安全，带娃场景安利。",
+   "hook": "熊孩子洗澡不愁",
+   "form": "口播种草",
+   "lang": "其他",
+   "sells": true,
+   "claims": [
+    "防滑不跑"
+   ],
+   "hasScript": false,
+   "published": "2026-08-03",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7700779940714663182",
+   "desc": "Looking to quickly elevate your space? Add this bath mat! #bathmat #bathroommat #entrywayrug #washablerugs #tiktokshopcreatorpicks",
+   "plays": 1567094,
+   "likes": 3612,
+   "commentCount": 24,
+   "shares": 579,
+   "saves": 2578,
+   "dur": 30,
+   "creator": "达人194",
+   "followers": 11108,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7700779940714663182",
+   "created": 1792977570,
+   "hashtags": [
+    "bathmat",
+    "bathroommat",
+    "entrywayrug",
+    "washablerugs",
+    "tiktokshopcreatorpicks"
+   ],
+   "commentsAll": 0,
+   "zh": "口播推荐浴室地垫，讲防滑底、厚实耐用、防水好洗，多色多形状附链接。",
+   "hook": "快速提升空间颜值",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "防滑不跑",
+    "好清洗",
+    "耐用"
+   ],
+   "hasScript": true,
+   "published": "2026-10-26",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7698225313259588877",
+   "desc": "So perfect for my small bathroom  #furniture #amazonfinds #homefinds",
+   "plays": 1561134,
+   "likes": 86889,
+   "commentCount": 140,
+   "shares": 8919,
+   "saves": 25662,
+   "dur": 8,
+   "creator": "达人055",
+   "followers": 29757,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7698225313259588877",
+   "created": 1792382782,
+   "hashtags": [
+    "furniture",
+    "amazonfinds",
+    "homefinds"
+   ],
+   "commentsAll": 0,
+   "zh": "展示小浴室里的地垫布置，配亚马逊好物标签，突出适合小空间",
+   "hook": "",
+   "form": "改造布置",
+   "lang": "en",
+   "sells": true,
+   "claims": [],
+   "hasScript": false,
+   "published": "2026-10-19",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7670902399225187597",
+   "desc": "Soak like a sponge! #BathroomMat #BathMatSet #HomeEssentials #NonSlipMat #BackToSchool",
+   "plays": 1194164,
+   "likes": 2876,
+   "commentCount": 41,
+   "shares": 264,
+   "saves": 884,
+   "dur": 30,
+   "creator": "达人195",
+   "followers": 19775,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7670902399225187597",
+   "created": 1786021160,
+   "hashtags": [
+    "bathroommat",
+    "bathmatset",
+    "homeessentials",
+    "nonslipmat",
+    "backtoschool"
+   ],
+   "commentsAll": 0,
+   "zh": "带货三件套浴室垫，现场倒水演示秒吸水，称便宜、耐穿一周不臭、可机洗。",
+   "hook": "买贵垫就是被抢钱",
+   "form": "实测证明",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "便宜划算",
+    "吸水快干",
+    "好清洗"
+   ],
+   "hasScript": true,
+   "published": "2026-08-06",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7662225129006451982",
+   "desc": "#stonebathmat #bathroommusthave #homefinds #tiktokmademebuyit #bathroom",
+   "plays": 1190768,
+   "likes": 1841,
+   "commentCount": 22,
+   "shares": 712,
+   "saves": 939,
+   "dur": 20,
+   "creator": "达人128",
+   "followers": 226,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7662225129006451982",
+   "created": 1784000835,
+   "hashtags": [
+    "stonebathmat",
+    "bathroommusthave",
+    "homefinds",
+    "tiktokmademebuyit",
+    "bathroom"
+   ],
+   "commentsAll": 0,
+   "zh": "口播推销石头干燥垫，称材料可持续、比传统绒垫干得快防菌，结尾催促趁打折点链接下单。",
+   "hook": "告别又湿又黏的旧垫",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "耐用",
+    "好清洗"
+   ],
+   "hasScript": true,
+   "published": "2026-07-14",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7685973899112172814",
+   "desc": "Bring the luxury hotel spa home with some of my favorite products for a wind down shower. 🚿🧘🏽 #luxuryhome #spavibes #hotelspa #showertok",
+   "plays": 923970,
+   "likes": 91269,
+   "commentCount": 1631,
+   "shares": 12071,
+   "saves": 39427,
+   "dur": 33,
+   "creator": "达人006",
+   "followers": 23528,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7685973899112172814",
+   "created": 1789530263,
+   "hashtags": [
+    "luxuryhome",
+    "spavibes",
+    "hotelspa",
+    "showertok"
+   ],
+   "commentsAll": 150,
+   "zh": "教你把浴室改造成豪华酒店水疗风，介绍石垫吸水快更卫生，评论领链接",
+   "hook": "在家享受酒店水疗",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "好清洗"
+   ],
+   "hasScript": true,
+   "published": "2026-09-16",
+   "commentsPulled": 60
+  },
+  {
+   "id": "7662693923986427166",
+   "desc": "One mat wasn’t fixing the wet-floor problem—this three-piece setup finally did.\n #BathroomRugs #BathMatSet #NonSlipBathMat #QuickDryMat#DealsForYouDays",
+   "plays": 787631,
+   "likes": 1767,
+   "commentCount": 29,
+   "shares": 835,
+   "saves": 767,
+   "dur": 15,
+   "creator": "达人100",
+   "followers": 5436,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7662693923986427166",
+   "created": 1784110034,
+   "hashtags": [
+    "bathroomrugs",
+    "bathmatset",
+    "nonslipbathmat",
+    "quickdrymat",
+    "dealsforyoudays"
+   ],
+   "commentsAll": 0,
+   "zh": "口播实测三件套地垫：淋浴、洗手台、马桶各一块，吸水快、防滑、解决湿脚印问题，附链接。",
+   "hook": "一块垫子治不了湿地板",
+   "form": "实测证明",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "防滑不跑"
+   ],
+   "hasScript": true,
+   "published": "2026-07-15",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7674067444755025166",
+   "desc": "i NEEDED this 🙂 🚽 #shower #showermat #bathroommat #bathroommats #bathroomdecor",
+   "plays": 688966,
+   "likes": 1969,
+   "commentCount": 49,
+   "shares": 547,
+   "saves": 1202,
+   "dur": 28,
+   "creator": "达人160",
+   "followers": 536309,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7674067444755025166",
+   "created": 1786758072,
+   "hashtags": [
+    "shower",
+    "showermat",
+    "bathroommat",
+    "bathroommats",
+    "bathroomdecor"
+   ],
+   "commentsAll": 0,
+   "zh": "口播演示三件套地垫，倒水展示秒干吸水，可放浴室、马桶边、门口，引导TikTok Shop下单。",
+   "hook": "出浴室总是湿哒哒",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "便宜划算",
+    "尺寸合适"
+   ],
+   "hasScript": true,
+   "published": "2026-08-15",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7689516637795388686",
+   "desc": "The first crisp air of Fall and our new collection with @某人 all coming together for a beautiful welcome to the season. 7 new rugs lines, 23 pillows, and our first line of bath mats- all launching on 9.28.26.🍁",
+   "plays": 676849,
+   "likes": 98838,
+   "commentCount": 477,
+   "shares": 8371,
+   "saves": 18476,
+   "dur": 15,
+   "creator": "达人005",
+   "followers": 400435,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7689516637795388686",
+   "created": 1790355140,
+   "hashtags": [],
+   "commentsAll": 149,
+   "zh": "家居品牌宣布与loloirugs联名新品，含首条浴室地垫产品线，预告上市日期",
+   "hook": "秋季新品上市预告",
+   "form": "促销广告",
+   "lang": "en",
+   "sells": true,
+   "claims": [],
+   "hasScript": false,
+   "published": "2026-09-26",
+   "commentsPulled": 60
+  },
+  {
+   "id": "7650468038906596630",
+   "desc": "The only one you should have #tiktokmademebuylt #sale #bathmat #bathroom #cleaninghacks",
+   "plays": 673846,
+   "likes": 4582,
+   "commentCount": 38,
+   "shares": 1320,
+   "saves": 2017,
+   "dur": 33,
+   "creator": "达人063",
+   "followers": 16099,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7650468038906596630",
+   "created": 1781369520,
+   "hashtags": [
+    "tiktokmademebuylt",
+    "sale",
+    "bathmat",
+    "bathroom",
+    "cleaninghacks"
+   ],
+   "commentsAll": 0,
+   "zh": "博主分享石质浴室垫三周使用更新，对比旧布垫潮湿发臭需常洗，当场冲水倒水演示30秒速干，附链接带货。",
+   "hook": "三周使用更新",
+   "form": "实测证明",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "好清洗",
+    "耐用"
+   ],
+   "hasScript": true,
+   "published": "2026-06-14",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7672334289794534677",
+   "desc": "Household Water Absorbent Doormat Anti‑slip Shower Foot Pad #BathroomMat #AbsorbentFloorMat #QuickDryBathMat #NonSlipDoormat",
+   "plays": 648151,
+   "likes": 1310,
+   "commentCount": 26,
+   "shares": 236,
+   "saves": 360,
+   "dur": 15,
+   "creator": "达人103",
+   "followers": 1974,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7672334289794534677",
+   "created": 1786359300,
+   "hashtags": [
+    "bathroommat",
+    "absorbentfloormat",
+    "quickdrybathmat",
+    "nonslipdoormat"
+   ],
+   "commentsAll": 0,
+   "zh": "纯图文带货视频，罗列吸水防滑速干等卖点标签展示门垫。",
+   "hook": "",
+   "form": "促销广告",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "防滑不跑"
+   ],
+   "hasScript": false,
+   "published": "2026-08-10",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7681532713362410770",
+   "desc": "Iwas sa aksidenteng madulas sa banyo gamit ang anti‑slip bathroom mat. Water absorbent at quick dry, perpekto para sa shower area at pintuan ng banyo. #absorbentmat #bathdoormat #bathroomupgrade#homedecorph#pambahayfinds",
+   "plays": 576693,
+   "likes": 1445,
+   "commentCount": 65,
+   "shares": 488,
+   "saves": 408,
+   "dur": 10,
+   "creator": "达人102",
+   "followers": 1097,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7681532713362410770",
+   "created": 1788503400,
+   "hashtags": [
+    "absorbentmat",
+    "bathdoormat"
+   ],
+   "commentsAll": 0,
+   "zh": "菲律宾语视频，演示在浴室差点滑倒后介绍吸水速干的防滑地垫。",
+   "hook": "差点滑倒引注意",
+   "form": "痛点演示",
+   "lang": "其他",
+   "sells": false,
+   "claims": [
+    "吸水快干",
+    "防滑不跑"
+   ],
+   "hasScript": false,
+   "published": "2026-09-04",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7699760096921865503",
+   "desc": "This Bath Mat Feels Like Stepping on a CLOUD! ☁️😍#TikTokShopUS #BathMat #BathroomFinds #BathroomMakeover #SoftBathRug",
+   "plays": 438403,
+   "likes": 655,
+   "commentCount": 4,
+   "shares": 121,
+   "saves": 306,
+   "dur": 15,
+   "creator": "达人025",
+   "followers": 193,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7699760096921865503",
+   "created": 1792779660,
+   "hashtags": [
+    "tiktokshopus",
+    "bathmat",
+    "bathroomfinds",
+    "bathroommakeover",
+    "softbathrug"
+   ],
+   "commentsAll": 0,
+   "zh": "博主口播种草绒毛地垫，演示踩上去软如云朵，讲吸水防滑可机洗，结尾说链接在下方。",
+   "hook": "踩上去像踩在云朵上",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "防滑不跑",
+    "脚感软舒服",
+    "好清洗"
+   ],
+   "hasScript": true,
+   "published": "2026-10-24",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7663303862945680653",
+   "desc": "I love this stone bath mat DOWNN! I think ima get my next one in black tho because this color a little high maintenance 😂 #stonebathmat #bathroommakeover #bathroomdecor",
+   "plays": 411167,
+   "likes": 2831,
+   "commentCount": 27,
+   "shares": 178,
+   "saves": 745,
+   "dur": 22,
+   "creator": "达人126",
+   "followers": 43978,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7663303862945680653",
+   "created": 1784251985,
+   "hashtags": [
+    "stonebathmat",
+    "bathroommakeover",
+    "bathroomdecor"
+   ],
+   "commentsAll": 0,
+   "zh": "博主口播夸硅藻泥石垫高级好看，脚一踩水就被吸干，说以后离不开，附购买链接，还吐槽颜色不耐脏想换黑色。",
+   "hook": "再也不用普通地垫了",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "吸水快干"
+   ],
+   "hasScript": true,
+   "published": "2026-07-17",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7706978995903991047",
+   "desc": "Stone Bath Mat by KAPAS LIVING ni adalah pengelap kaki yang diperbuat daripada Batu. Aku tak menyesal doh tukar ke Stone Bath Mat ni. Sumpah recommended. #kapasliving #stonebathmat #diatomitemat #bathmat #homedecor",
+   "plays": 368231,
+   "likes": 5640,
+   "commentCount": 100,
+   "shares": 691,
+   "saves": 1750,
+   "dur": 113,
+   "creator": "达人159",
+   "followers": 36046,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7706978995903991047",
+   "created": 1794420889,
+   "hashtags": [
+    "kapasliving",
+    "stonebathmat",
+    "diatomitemat",
+    "bathmat",
+    "homedecor"
+   ],
+   "commentsAll": 0,
+   "zh": "马来语口播推荐硅藻土硬石地垫，说换上后不后悔，强烈推荐，属种草推荐。",
+   "hook": "换了这个绝不后悔",
+   "form": "口播种草",
+   "lang": "其他",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "耐用"
+   ],
+   "hasScript": false,
+   "published": "2026-11-12",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7668685177693981982",
+   "desc": "I’ll take my cutie runner as a bath mat thank uuuu 🙋🏻‍♀️🙋🏻‍♀️🎀 #bathroommakeover #propogandaimnotfallingfor #vintagefinds #bathroomrugs #aestheticbathroom @某人",
+   "plays": 345549,
+   "likes": 45538,
+   "commentCount": 331,
+   "shares": 509,
+   "saves": 3993,
+   "dur": 15,
+   "creator": "达人008",
+   "followers": 924,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7668685177693981982",
+   "created": 1785504918,
+   "hashtags": [
+    "bathroommakeover",
+    "propogandaimnotfallingfor",
+    "vintagefinds",
+    "bathroomrugs",
+    "aestheticbathroom"
+   ],
+   "commentsAll": 108,
+   "zh": "用复古小长条地毯替代浴垫改造浴室，追求颜值翻新并艾特品牌",
+   "hook": "用地毯当浴垫",
+   "form": "改造布置",
+   "lang": "en",
+   "sells": false,
+   "claims": [],
+   "hasScript": false,
+   "published": "2026-07-31",
+   "commentsPulled": 60
+  },
+  {
+   "id": "7659778003257363725",
+   "desc": "Run to Hobby Lobby y’all! 🏃‍♀️ These look just like the viral Amazon bathmats! But you get a 2-Pack for only $16. Comes in 4 different color options. 😍  #hobbylobby #hobbylobbyhomedecor #bathroomdecoration #bathmat",
+   "plays": 328218,
+   "likes": 13439,
+   "commentCount": 41,
+   "shares": 4055,
+   "saves": 3426,
+   "dur": 14,
+   "creator": "达人015",
+   "followers": 13938,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7659778003257363725",
+   "created": 1783431092,
+   "hashtags": [
+    "hobbylobby",
+    "hobbylobbyhomedecor",
+    "bathroomdecoration",
+    "bathmat"
+   ],
+   "commentsAll": 0,
+   "zh": "推荐 Hobby Lobby 平替亚马逊爆款地垫，两件16美元，强调防滑底和多色",
+   "hook": "亚马逊爆款平替",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "便宜划算",
+    "防滑不跑"
+   ],
+   "hasScript": true,
+   "published": "2026-07-07",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7705367510069153042",
+   "desc": "Ang linis tingnan ng ganitong basahan or bathroom mat #floormat #bathroommat #quickdrymat #basahan",
+   "plays": 310172,
+   "likes": 663,
+   "commentCount": 7,
+   "shares": 91,
+   "saves": 390,
+   "dur": 33,
+   "creator": "达人104",
+   "followers": 71164,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7705367510069153042",
+   "created": 1794045687,
+   "hashtags": [
+    "floormat",
+    "bathroommat",
+    "quickdrymat",
+    "basahan"
+   ],
+   "commentsAll": 0,
+   "zh": "菲律宾语短视频，展示地垫好看又干净速干的卖点。",
+   "hook": "看着好干净",
+   "form": "其他",
+   "lang": "其他",
+   "sells": false,
+   "claims": [
+    "吸水快干"
+   ],
+   "hasScript": false,
+   "published": "2026-11-07",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7673093398215134477",
+   "desc": "Who on earth hasn't switched to this bath mat yet? #bathmat #drying #bathroomessentials #shower #homeupgrade",
+   "plays": 285684,
+   "likes": 585,
+   "commentCount": 9,
+   "shares": 169,
+   "saves": 291,
+   "dur": 19,
+   "creator": "达人026",
+   "followers": 385,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7673093398215134477",
+   "created": 1786540680,
+   "hashtags": [
+    "bathmat",
+    "drying",
+    "bathroomessentials",
+    "shower",
+    "homeupgrade"
+   ],
+   "commentsAll": 0,
+   "zh": "吐槽旧地垫又滑又发霉，推荐硅藻泥类薄垫，水一踩即吸、防滑可折叠收纳，号召升级。",
+   "hook": "谁还在用发霉旧地垫",
+   "form": "痛点演示",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "防滑不跑",
+    "耐用"
+   ],
+   "hasScript": true,
+   "published": "2026-08-12",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7676235680904695071",
+   "desc": "Follow + shop through the Storefront link in our bio!  We own this bath mat in FOUR colors… that’s how good it is!  The waffle weave makes it look so beautiful and cozy. #AmazonFinds #BathroomDecor #BathMat #AmazonHome",
+   "plays": 280050,
+   "likes": 3011,
+   "commentCount": 26,
+   "shares": 455,
+   "saves": 1894,
+   "dur": 9,
+   "creator": "达人065",
+   "followers": 22183,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7676235680904695071",
+   "created": 1787262902,
+   "hashtags": [
+    "amazonfinds",
+    "bathroomdecor",
+    "bathmat",
+    "amazonhome"
+   ],
+   "commentsAll": 0,
+   "zh": "博主称自己买了四个颜色，华夫格编织好看又温馨，引导点简介店铺链接购买。",
+   "hook": "买了四个颜色",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": true,
+   "claims": [],
+   "hasScript": false,
+   "published": "2026-08-21",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7667938459805289742",
+   "desc": "Keep your bathroom cleaner and safer with this quick-drying 3-piece mat set. The water-absorbing surface helps reduce wet floors while the non-slip backing stays securely in place. 🚿 #tiktokshopsummersale #BathroomMat #NonSlipMat #QuickDry #HomeEssentials",
+   "plays": 256890,
+   "likes": 515,
+   "commentCount": 12,
+   "shares": 62,
+   "saves": 152,
+   "dur": 30,
+   "creator": "达人195",
+   "followers": 19776,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7667938459805289742",
+   "created": 1785331088,
+   "hashtags": [
+    "tiktokshopsummersale",
+    "bathroommat",
+    "nonslipmat",
+    "quickdry",
+    "homeessentials"
+   ],
+   "commentsAll": 0,
+   "zh": "口播吐槽买贵垫子亏了，现场演示吸水不留水不发臭，四天不臭，喊趁促销囤三件套",
+   "hook": "买贵垫子就是被坑",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "便宜划算",
+    "吸水快干",
+    "防滑不跑",
+    "好清洗"
+   ],
+   "hasScript": true,
+   "published": "2026-07-29",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7674760792960470303",
+   "desc": "Current obsession is zebra print⭐️🦓 #animalprint #bathroomrunner #zebraprint #bathroomdecor #bathroomrugs",
+   "plays": 251501,
+   "likes": 15480,
+   "commentCount": 89,
+   "shares": 874,
+   "saves": 3666,
+   "dur": 20,
+   "creator": "达人013",
+   "followers": 40223,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7674760792960470303",
+   "created": 1786919512,
+   "hashtags": [
+    "animalprint",
+    "bathroomrunner",
+    "zebraprint",
+    "bathroomdecor",
+    "bathroomrugs"
+   ],
+   "commentsAll": 0,
+   "zh": "展示斑马纹浴室长条地垫，纯晒风格装饰，无口播",
+   "hook": "斑马纹是心头好",
+   "form": "改造布置",
+   "lang": "en",
+   "sells": false,
+   "claims": [],
+   "hasScript": false,
+   "published": "2026-08-17",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7662561795005107470",
+   "desc": "Calling all bathmat aficionados!!!  #weddingregistry #bathmat",
+   "plays": 248646,
+   "likes": 8460,
+   "commentCount": 403,
+   "shares": 121,
+   "saves": 2952,
+   "dur": 32,
+   "creator": "达人017",
+   "followers": 14768,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7662561795005107470",
+   "created": 1784079218,
+   "hashtags": [
+    "weddingregistry",
+    "bathmat"
+   ],
+   "commentsAll": 149,
+   "zh": "准新娘对着镜头吐槽Target的地垫总是打滑起皱，做婚礼清单求推荐防滑不跑的好地垫",
+   "hook": "求推荐不滑的地垫",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": false,
+   "claims": [],
+   "hasScript": true,
+   "published": "2026-07-15",
+   "commentsPulled": 60
+  },
+  {
+   "id": "7670350412104437023",
+   "desc": "Super modern and aesthetic just the touch my bathroom needed 🫧✨  #bathroomaccessories #bathroomrugset #bathroommat3pieceset #bathroommatset #nonslipmat",
+   "plays": 238957,
+   "likes": 1431,
+   "commentCount": 10,
+   "shares": 130,
+   "saves": 673,
+   "dur": 24,
+   "creator": "达人073",
+   "followers": 6449,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7670350412104437023",
+   "created": 1786009620,
+   "hashtags": [
+    "bathroomaccessories",
+    "bathroomrugset",
+    "bathroommat3pieceset",
+    "bathroommatset",
+    "nonslipmat"
+   ],
+   "commentsAll": 0,
+   "zh": "口播讲踩出淋浴后普通地垫湿透的痛点，推荐三件套防滑速干好清洗，比零售便宜，引导下单。",
+   "hook": "出浴五秒垫子全湿",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "防滑不跑",
+    "好清洗",
+    "便宜划算"
+   ],
+   "hasScript": true,
+   "published": "2026-08-06",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7696326176087821598",
+   "desc": "Giving my bathroom a boho refresh with this 3-piece shaggy bath rug set 😍🤎 so cute, soft, and cozy! And listen… I’ll cut it to make it fit if I have to 😂✂️🛁 #BathroomDecor #BathroomMakeover #BathRugSet #BohoHomeDecor #TikTokShopFinds",
+   "plays": 216093,
+   "likes": 15895,
+   "commentCount": 133,
+   "shares": 85,
+   "saves": 641,
+   "dur": 12,
+   "creator": "达人217",
+   "followers": 73313,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7696326176087821598",
+   "created": 1791940588,
+   "hashtags": [
+    "bathroomdecor",
+    "bathroommakeover",
+    "bathrugset",
+    "bohohomedecor",
+    "tiktokshopfinds"
+   ],
+   "commentsAll": 0,
+   "zh": "博主用雪尼尔三件套给浴室做波西米亚风改造，展示软绒脚感和软萌搭配效果。",
+   "hook": "浴室波西米亚换新",
+   "form": "改造布置",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "脚感软舒服"
+   ],
+   "hasScript": false,
+   "published": "2026-10-14",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7707552202675522834",
+   "desc": "Replying to @某人 yes diatomite ni serap air and seller include sekali kertas pasir & anti-slip mat 🤗",
+   "plays": 213543,
+   "likes": 7953,
+   "commentCount": 353,
+   "shares": 1503,
+   "saves": 4421,
+   "dur": 15,
+   "creator": "达人158",
+   "followers": 1630,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7707552202675522834",
+   "created": 1794554350,
+   "hashtags": [],
+   "commentsAll": 150,
+   "zh": "回复网友提问，确认硅藻土垫吸水，卖家附送砂纸和防滑垫",
+   "hook": "",
+   "form": "回复评论",
+   "lang": "其他",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "防滑不跑"
+   ],
+   "hasScript": false,
+   "published": "2026-11-13",
+   "commentsPulled": 60
+  },
+  {
+   "id": "7653667884236901662",
+   "desc": "New leopard print bath rugs at Marshall’s 🤎🐆 #leopardprint #marshalls #homedecor #leopard #fypageシ @某人",
+   "plays": 201299,
+   "likes": 16081,
+   "commentCount": 47,
+   "shares": 4383,
+   "saves": 2272,
+   "dur": 12,
+   "creator": "达人059",
+   "followers": 3297,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7653667884236901662",
+   "created": 1782008440,
+   "hashtags": [
+    "leopardprint",
+    "marshalls",
+    "homedecor",
+    "leopard",
+    "fypageシ"
+   ],
+   "commentsAll": 0,
+   "zh": "在Marshalls看到新款豹纹浴室地垫，分享花色，带品牌标签",
+   "hook": "",
+   "form": "开箱展示",
+   "lang": "en",
+   "sells": true,
+   "claims": [],
+   "hasScript": false,
+   "published": "2026-06-21",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7693780225200491797",
+   "desc": "Diatomite stone mat makes your home instantly more comfy and stylish. #premium #stone #mat #diatomite #createtowin",
+   "plays": 191018,
+   "likes": 306,
+   "commentCount": 2,
+   "shares": 138,
+   "saves": 156,
+   "dur": 38,
+   "creator": "达人163",
+   "followers": 92145,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7693780225200491797",
+   "created": 1791347811,
+   "hashtags": [
+    "premium",
+    "stone",
+    "mat",
+    "diatomite",
+    "createtowin"
+   ],
+   "commentsAll": 0,
+   "zh": "开箱展示硅藻土硬石垫，讲背面防滑、重量沉有质感，湿纸巾一擦几秒即干，附链接促销。",
+   "hook": "扔掉你的旧地垫",
+   "form": "开箱展示",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "防滑不跑",
+    "便宜划算"
+   ],
+   "hasScript": true,
+   "published": "2026-10-07",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7686493850520538371",
+   "desc": "You will have a damp free bathroom forever thanks to this #stone #bathmat #bathroomupgrade #cleaninghacks #tiktokcreatorpick",
+   "plays": 189199,
+   "likes": 485,
+   "commentCount": 2,
+   "shares": 195,
+   "saves": 259,
+   "dur": 32,
+   "creator": "达人130",
+   "followers": 8360,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7686493850520538371",
+   "created": 1789651316,
+   "hashtags": [
+    "stone",
+    "bathmat",
+    "bathroomupgrade",
+    "cleaninghacks",
+    "tiktokcreatorpick"
+   ],
+   "commentsAll": 0,
+   "zh": "更新用石头地垫的体验，演示超强吸水防滑，抱怨旧垫总湿臭要常洗，附砂纸可打磨污渍，最后放链接。",
+   "hook": "网红石垫后续来啦",
+   "form": "口播种草",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "防滑不跑",
+    "好清洗"
+   ],
+   "hasScript": true,
+   "published": "2026-09-17",
+   "commentsPulled": 0
+  },
+  {
+   "id": "7693172232813612301",
+   "desc": "Amazon bathroom finds worth adding to cart 🤎 #amazonfinds #amazonhome #bathroomdecor #rentalfriendly",
+   "plays": 182104,
+   "likes": 18584,
+   "commentCount": 65,
+   "shares": 768,
+   "saves": 7048,
+   "dur": 11,
+   "creator": "达人011",
+   "followers": 116420,
+   "isAd": false,
+   "url": "https://www.tiktok.com/@_/video/7693172232813612301",
+   "created": 1791206296,
+   "hashtags": [
+    "amazonfinds",
+    "amazonhome",
+    "bathroomdecor",
+    "rentalfriendly"
+   ],
+   "commentsAll": 0,
+   "zh": "罗列亚马逊值得加购的浴室好物合集带货，属于浴室装饰推荐",
+   "hook": "值得加购的浴室好物",
+   "form": "促销广告",
+   "lang": "en",
+   "sells": true,
+   "claims": [
+    "便宜划算"
+   ],
+   "hasScript": false,
+   "published": "2026-10-05",
+   "commentsPulled": 0
+  }
+ ],
+ "comments": {
+  "n": 660,
+  "pulled": 3440,
+  "videos": 11,
+  "tags": {
+   "质疑不信": 29,
+   "纯夸、互动": 167,
+   "买前疑问": 19,
+   "已买说差": 11,
+   "无关": 319,
+   "已买说好": 18,
+   "求链接、想买": 97
+  },
+  "tagPolarity": {
+   "求链接、想买": "pos",
+   "已买说好": "pos",
+   "纯夸、互动": "pos",
+   "买前疑问": "neutral",
+   "质疑不信": "neg",
+   "已买说差": "neg",
+   "无关": "skip"
+  },
+  "top": [
+   {
+    "text": "1.wrinkle release spray 2.stone bath mat 3. Good lighting (sunset lamp + rope lights) 4. Hourglass ambient lighting pallete 5 UTI medicine 6. Hair ties 7. Redken",
+    "likes": 22959,
+    "replies": 5,
+    "zh": "列了清单：除皱喷雾、石头地垫、灯光等",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7663965349871766815",
+    "plays": 1928388
+   },
+   {
+    "text": "So yall don’t pick it up and wash it , disinfect it 🤨change it every month",
+    "likes": 18698,
+    "replies": 107,
+    "zh": "你们难道不会拿起来洗、消毒、每个月换吗",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "the internet is so exhausting, use y'all's shower mats 😭",
+    "likes": 17842,
+    "replies": 43,
+    "zh": "互联网真累人，你们用你们的地垫吧",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "you want me to slip and fall :(",
+    "likes": 13281,
+    "replies": 38,
+    "zh": "你是想让我滑倒摔伤吧",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "[Sticker] Bc I thought cleaning under the mat was apart of the cleaning ritual ……",
+    "likes": 10198,
+    "replies": 22,
+    "zh": "我还以为清洁地垫下面也是清洁流程的一部分呢",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "Where is everything from or I’ll vomit and load a gun",
+    "likes": 8535,
+    "replies": 28,
+    "zh": "这些东西到底在哪买的，不然我要崩溃了",
+    "tag": "求链接、想买",
+    "topic": "",
+    "thing": "",
+    "video": "7668685177693981982",
+    "plays": 345549
+   },
+   {
+    "text": "heavy on the uti medicine 😭",
+    "likes": 6809,
+    "replies": 14,
+    "zh": "UTI药那个说得太对了",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7663965349871766815",
+    "plays": 1928388
+   },
+   {
+    "text": "I hate shower mat, stone mat is the best🫶🏽",
+    "likes": 6542,
+    "replies": 35,
+    "zh": "我讨厌淋浴地垫，石头垫才最棒",
+    "tag": "纯夸、互动",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "Girl I barely fit in my shower",
+    "likes": 4926,
+    "replies": 12,
+    "zh": "我的淋浴间连我自己都快塞不下",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7685973899112172814",
+    "plays": 923970
+   },
+   {
+    "text": "So I’m posed to just fall and buss my ass?",
+    "likes": 4664,
+    "replies": 30,
+    "zh": "所以我就该滑倒摔屁股？",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "And this is why I don’t let people come to my house too judgy",
+    "likes": 3978,
+    "replies": 20,
+    "zh": "这就是我不让人来我家的原因，太爱评判了",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "I do not dry off in the shower because that is more irritating and the bath mat has one job to do, and it will do it",
+    "likes": 3631,
+    "replies": 21,
+    "zh": "我不在淋浴里擦干，那更烦，地垫干它的活就行",
+    "tag": "纯夸、互动",
+    "topic": "",
+    "thing": "",
+    "video": "7696348400140209421",
+    "plays": 2964212
+   },
+   {
+    "text": "you dry off in the shower and the mat is for your feet!",
+    "likes": 3323,
+    "replies": 16,
+    "zh": "你在淋浴里擦干，垫子是给脚用的！",
+    "tag": "纯夸、互动",
+    "topic": "",
+    "thing": "",
+    "video": "7696348400140209421",
+    "plays": 2964212
+   },
+   {
+    "text": "This as well , I will never step foot in your bathroom. Shower rugs/mat toilet covers, bathroom rugs in homes YOU OWN [Photo]",
+    "likes": 3111,
+    "replies": 87,
+    "zh": "我永远不会踏进你家浴室，有地垫、马桶套、浴室地毯",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "Going in someone else’s house and looking around for things to judge is a dangerous game",
+    "likes": 3086,
+    "replies": 20,
+    "zh": "去别人家到处找东西评判是很危险的行为",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "i’ve been using a stone bath mat for the past year and as someone who is grossed out by fabric bath mats it’s such a life saver!!",
+    "likes": 2939,
+    "replies": 8,
+    "zh": "我用硬石浴垫一年了，对我这种嫌布浴垫恶心的人来说，它真是救星！",
+    "tag": "已买说好",
+    "topic": "",
+    "thing": "",
+    "video": "7663965349871766815",
+    "plays": 1928388
+   },
+   {
+    "text": "[Sticker] Every room having its own personality",
+    "likes": 2465,
+    "replies": 2,
+    "zh": "每个房间都有自己的个性",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7689516637795388686",
+    "plays": 676849
+   },
+   {
+    "text": "[Sticker] just wash the shower mat? like this is such a non issue",
+    "likes": 2172,
+    "replies": 63,
+    "zh": "直接洗地垫不就好了，这根本不是个问题",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "fr 🫶 [Photo]",
+    "likes": 2148,
+    "replies": 19,
+    "zh": "真的 [图片]",
+    "tag": "纯夸、互动",
+    "topic": "",
+    "thing": "",
+    "video": "7668685177693981982",
+    "plays": 345549
+   },
+   {
+    "text": "Oriental is such an outdated and harmful word",
+    "likes": 1901,
+    "replies": 63,
+    "zh": "'Oriental'这个词太老派且带有冒犯了",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7668685177693981982",
+    "plays": 345549
+   },
+   {
+    "text": "I was gonna get a stone bath mat but I’m in a mini suit with suit mates so I’m not sure if the dorm already provides us w a mat",
+    "likes": 1844,
+    "replies": 8,
+    "zh": "想买石头地垫但不确定宿舍会不会提供",
+    "tag": "买前疑问",
+    "topic": "是否需要买",
+    "thing": "",
+    "video": "7663965349871766815",
+    "plays": 1928388
+   },
+   {
+    "text": "1. On campus parking 2. Parking outside your dorm 3. Having your car on campus",
+    "likes": 1782,
+    "replies": 5,
+    "zh": "说校园停车的事",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7663965349871766815",
+    "plays": 1928388
+   },
+   {
+    "text": "my bad i don’t wanna slip!",
+    "likes": 1767,
+    "replies": 11,
+    "zh": "抱歉我不想滑倒",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "I swear it’s only men that do it aswell, I don’t understand how, I’m sure my brother does it just to piss me off",
+    "likes": 1165,
+    "replies": 9,
+    "zh": "发誓只有男的这么干，我哥肯定就是故意气我",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7696348400140209421",
+    "plays": 2964212
+   },
+   {
+    "text": "Shower matt is for safety from slipping and easy to clean",
+    "likes": 1038,
+    "replies": 7,
+    "zh": "淋浴垫是为了防滑而且好清洁",
+    "tag": "纯夸、互动",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "people being weird about the uti medicine - you can get a uti from so many things, but also damn, god forbid an adult woman has sex you guys",
+    "likes": 971,
+    "replies": 0,
+    "zh": "说别人对UTI药反应奇怪",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7663965349871766815",
+    "plays": 1928388
+   },
+   {
+    "text": "[Sticker] I need a slomo of every room",
+    "likes": 921,
+    "replies": 5,
+    "zh": "需要每个房间的慢动作视频",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7689516637795388686",
+    "plays": 676849
+   },
+   {
+    "text": "[Sticker] You mean to tell me that folks ain’t pulling up the mat to scrub it along with the bottom of the tub????",
+    "likes": 916,
+    "replies": 5,
+    "zh": "你们是说大家不会掀开垫子刷洗浴缸底部吗？？",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "I use shower oils and will not break my neck and rescued naked 🤣",
+    "likes": 900,
+    "replies": 18,
+    "zh": "我用沐浴油，可不想摔断脖子还被裸着救出去",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "I’m sorry, I’m that person 😂",
+    "likes": 898,
+    "replies": 20,
+    "zh": "抱歉，我就是那种人😂",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7696348400140209421",
+    "plays": 2964212
+   },
+   {
+    "text": "I bleach my shower mat everyday. I’m clumsy asl I NEED ONE",
+    "likes": 804,
+    "replies": 11,
+    "zh": "我每天都用漂白剂洗地垫，我特别容易摔，我必须有地垫",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7712870178803027231",
+    "plays": 1961596
+   },
+   {
+    "text": "I'm in enemy territory...",
+    "likes": 784,
+    "replies": 1,
+    "zh": "我在敌方阵营……",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7696348400140209421",
+    "plays": 2964212
+   },
+   {
+    "text": "i love my little bathroom (candles are fakes) [Photo]",
+    "likes": 775,
+    "replies": 20,
+    "zh": "我爱我这个小浴室（蜡烛是假的）[图片]",
+    "tag": "纯夸、互动",
+    "topic": "",
+    "thing": "",
+    "video": "7668685177693981982",
+    "plays": 345549
+   },
+   {
+    "text": "YES. I HATE when bathrooms take away from actual living space",
+    "likes": 732,
+    "replies": 0,
+    "zh": "没错，我讨厌浴室占用太多生活空间",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7668685177693981982",
+    "plays": 345549
+   },
+   {
+    "text": "first time hearing UTI meds and i promise you… she’s right. you can get them from even sweating and staying in clothes too long, get the meds",
+    "likes": 724,
+    "replies": 0,
+    "zh": "第一次听说UTI药，她说得对，去备药",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7663965349871766815",
+    "plays": 1928388
+   },
+   {
+    "text": "Stone drying mat! They’re the best!! Easy to clean & don’t harbor any bacteria or gunk.",
+    "likes": 663,
+    "replies": 18,
+    "zh": "石头吸水垫最棒了，好清洁还不滋生细菌",
+    "tag": "纯夸、互动",
+    "topic": "",
+    "thing": "",
+    "video": "7662561795005107470",
+    "plays": 248646
+   },
+   {
+    "text": "Someone hasn’t seen a true “copenhagenbathroom” 😳 [Photo]",
+    "likes": 627,
+    "replies": 9,
+    "zh": "有人还没见过真正的哥本哈根浴室",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7685973899112172814",
+    "plays": 923970
+   },
+   {
+    "text": "If you don’t live with a man yes",
+    "likes": 627,
+    "replies": 5,
+    "zh": "如果你不和男人一起住，那就是（小浴室也好）",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7668685177693981982",
+    "plays": 345549
+   },
+   {
+    "text": "My bf completely drenches the ENTIRE bathroom floor followed by wet footprints to the bedroom where he puts his towel on the floor to dry his feet. Bruhhhhhh huhhhhhh????",
+    "likes": 590,
+    "replies": 3,
+    "zh": "我男朋友把整个浴室地板弄湿，还湿着脚印走到卧室用毛巾擦脚",
+    "tag": "无关",
+    "topic": "",
+    "thing": "",
+    "video": "7696348400140209421",
+    "plays": 2964212
+   },
+   {
+    "text": "Shower. Dream shower. I need this shower. Vitamin C should be in my shower. I need a stone Bath Mat in my shower. Did I comment shower enough?",
+    "likes": 581,
+    "replies": 4,
+    "zh": "梦想淋浴间，我需要在淋浴间里放一块石头地垫",
+    "tag": "求链接、想买",
+    "topic": "",
+    "thing": "",
+    "video": "7685973899112172814",
+    "plays": 923970
+   }
+  ],
+  "questions": [
+   {
+    "q": "防滑效果",
+    "n": 16,
+    "likes": 76,
+    "ex": [
+     [
+      "They don’t slip you just made an ad with the guy just standing there basically and they slipped",
+      "它们不打滑，你这就是拍广告，人站在上面结果还滑了"
+     ],
+     [
+      "uhmmm it looked like they slip when you were jumping on it.",
+      "呃……看起来你跳上去的时候它们在滑"
+     ],
+     [
+      "what the fuck you mean anti-slip.. homeboy was literally sliding on the second mat when jumping on it barely... this stuff is a crock of shit",
+      "你说什么防滑……他跳上去的时候垫子都在滑，这玩意就是垃圾"
+     ]
+    ],
+    "kind": "质疑不信"
+   },
+   {
+    "q": "会不会发霉",
+    "n": 4,
+    "likes": 234,
+    "ex": [
+     [
+      "Does the stone mat not mold underneath?",
+      "石板垫下面会不会发霉？"
+     ],
+     [
+      "Does the shower bench not get moldy?",
+      "淋浴凳不会发霉吗？"
+     ],
+     [
+      "I only buy the thick weave towel ones and then wash them. I cannnootttttt do the mats with the grippies underneath I feel like it creates mold",
+      "我只买厚的毛巾垫来洗，带防滑底的我受不了感觉会发霉"
+     ]
+    ],
+    "kind": "质疑不信"
+   },
+   {
+    "q": "印字设计",
+    "n": 3,
+    "likes": 9,
+    "ex": [
+     [
+      "Why Home written on it? Nah",
+      "为什么上面印着Home字样？不要"
+     ],
+     [
+      "Hard no on household items that include a \"word.\" I wouldn't stencil the word home on the walls or on curtains.",
+      "家里用品带单词字样我坚决不要，我不会在墙上或窗帘上印home这个字"
+     ],
+     [
+      "The contour rug has an upside down word. I would want to turn it around every time I walked into the bathroom but then it wouldn’t fit. 🤪😵‍💫🤪",
+      "异形垫上的字是倒的，每次进浴室都想转过来但又放不下 🤪😵‍💫"
+     ]
+    ],
+    "kind": "质疑不信"
+   },
+   {
+    "q": "能不能机洗",
+    "n": 3,
+    "likes": 7,
+    "ex": [
+     [
+      "can you wash them?",
+      "可以洗吗？"
+     ],
+     [
+      "good luck washing",
+      "想洗干净？祝你好运（洗不了的意思）"
+     ],
+     [
+      "How do you clean them",
+      "怎么清洁它们"
+     ]
+    ],
+    "kind": "买前疑问"
+   },
+   {
+    "q": "什么材质",
+    "n": 2,
+    "likes": 2,
+    "ex": [
+     [
+      "What material is it?",
+      "是什么材质的？"
+     ],
+     [
+      "bawah lapik plastik apa",
+      "垫子下面是什么塑料"
+     ]
+    ],
+    "kind": "买前疑问"
+   },
+   {
+    "q": "怎么清洁",
+    "n": 2,
+    "likes": 2,
+    "ex": [
+     [
+      "I’ve actually thought about getting a stone mat but how do you clean it?",
+      "我一直想买石垫，但怎么清洁呢？"
+     ],
+     [
+      "How often do you have to clean all the things? Like the bench, lamp and everything so it doesn’t build up bacteria?",
+      "这些凳子、灯等所有东西要多久清洁一次才不滋生细菌？"
+     ]
+    ],
+    "kind": "买前疑问"
+   },
+   {
+    "q": "多大尺寸",
+    "n": 2,
+    "likes": 1,
+    "ex": [
+     [
+      "why dont they make the one in front of the toilet wider. like who sits there with their legs cross",
+      "为什么马桶前那块不做得宽一点，谁会交叉着腿坐在那儿啊"
+     ],
+     [
+      "what size tray did you get the hand soap bottles are sitting on? Thank you",
+      "放洗手液的托盘是什么尺寸的？谢谢"
+     ]
+    ],
+    "kind": "买前疑问"
+   },
+   {
+    "q": "是不是AI图",
+    "n": 2,
+    "likes": 0,
+    "ex": [
+     [
+      "ai",
+      "AI做的吧"
+     ],
+     [
+      "Nice ai bathroom",
+      "这个浴室一看就是AI生成的"
+     ]
+    ],
+    "kind": "质疑不信"
+   },
+   {
+    "q": "会不会滑",
+    "n": 2,
+    "likes": 0,
+    "ex": [
+     [
+      "Why is it sliding around when you’re bouncing on the mat?",
+      "你在垫子上跳的时候它怎么还会滑来滑去"
+     ],
+     [
+      "It slipped when he stood on it😂😂😂😂",
+      "他一站上去垫子就滑了😂😂😂😂"
+     ]
+    ],
+    "kind": "质疑不信"
+   },
+   {
+    "q": "是否需要买",
+    "n": 1,
+    "likes": 1844,
+    "ex": [
+     [
+      "I was gonna get a stone bath mat but I’m in a mini suit with suit mates so I’m not sure if the dorm already provides us w a mat",
+      "想买石头地垫但不确定宿舍会不会提供"
+     ]
+    ],
+    "kind": "买前疑问"
+   },
+   {
+    "q": "石头垫真的卫生吗",
+    "n": 1,
+    "likes": 392,
+    "ex": [
+     [
+      "Why does everyone say stone for sanitation? Y’all aren’t washing your bath rugs?",
+      "为什么都说石头垫卫生？你们都不洗浴室地垫吗"
+     ]
+    ],
+    "kind": "质疑不信"
+   },
+   {
+    "q": "会不会打滑",
+    "n": 1,
+    "likes": 34,
+    "ex": [
+     [
+      "When you find one that doesn’t slip around, can you lmk?! Mine clearlyyy is my biggest op 😅 [Photo]",
+      "找到不打滑的告诉我一声，我的总是滑来滑去"
+     ]
+    ],
+    "kind": "买前疑问"
+   },
+   {
+    "q": "会不会发臭发霉",
+    "n": 1,
+    "likes": 27,
+    "ex": [
+     [
+      "Kalau serap air mcm ni dia tak bebau ke kalau dah lama pakai?",
+      "像这样吸水的，用久了会不会发臭？"
+     ]
+    ],
+    "kind": "买前疑问"
+   },
+   {
+    "q": "怎么清洗",
+    "n": 1,
+    "likes": 8,
+    "ex": [
+     [
+      "I have a stone and it’s so dirty and idk how to wash it 😩",
+      "我有个石头垫，很脏但我不知道怎么洗"
+     ]
+    ],
+    "kind": "买前疑问"
+   },
+   {
+    "q": "真的防水吗",
+    "n": 1,
+    "likes": 4,
+    "ex": [
+     [
+      "Ruggables are waterproof???",
+      "Ruggable的地毯真的防水吗？"
+     ]
+    ],
+    "kind": "买前疑问"
+   }
+  ]
+ },
+ "byVideo": [
+  {
+   "id": "7667577641590951199",
+   "zh": "对着镜头吐槽旧毛巾当垫子，介绍深灰三件套的U型马桶垫和两块大垫，强调防滑效果，附链接和免运费促销。",
+   "hook": "别再用丑毛巾当垫子",
+   "form": "口播种草",
+   "plays": 3050520,
+   "likes": 4658,
+   "commentCount": 144,
+   "dur": 15,
+   "creator": "达人221",
+   "url": "https://www.tiktok.com/@_/video/7667577641590951199",
+   "sells": true,
+   "claims": [
+    "防滑不跑"
+   ],
+   "published": "2026-07-28",
+   "pulled": 89,
+   "labeled": 60,
+   "tags": {
+    "质疑不信": 26,
+    "纯夸、互动": 11,
+    "买前疑问": 8,
+    "已买说差": 5,
+    "无关": 9,
+    "已买说好": 1
+   },
+   "topics": [
+    [
+     "防滑效果",
+     16
+    ],
+    [
+     "印字设计",
+     3
+    ],
+    [
+     "能不能机洗",
+     3
+    ],
+    [
+     "是不是AI图",
+     2
+    ]
+   ],
+   "top": [
+    {
+     "text": "They don’t slip you just made an ad with the guy just standing there basically and they slipped",
+     "zh": "它们不打滑，你这就是拍广告，人站在上面结果还滑了",
+     "tag": "质疑不信",
+     "thing": "",
+     "likes": 47
+    },
+    {
+     "text": "uhmmm it looked like they slip when you were jumping on it.",
+     "zh": "呃……看起来你跳上去的时候它们在滑",
+     "tag": "质疑不信",
+     "thing": "",
+     "likes": 10
+    },
+    {
+     "text": "Why Home written on it? Nah",
+     "zh": "为什么上面印着Home字样？不要",
+     "tag": "质疑不信",
+     "thing": "",
+     "likes": 7
+    },
+    {
+     "text": "can you wash them?",
+     "zh": "可以洗吗？",
+     "tag": "买前疑问",
+     "thing": "好清洗",
+     "likes": 3
+    },
+    {
+     "text": "good luck washing",
+     "zh": "想洗干净？祝你好运（洗不了的意思）",
+     "tag": "质疑不信",
+     "thing": "不好清洗",
+     "likes": 3
+    },
+    {
+     "text": "what the fuck you mean anti-slip.. homeboy was literally sliding on the second mat when jumping on it barely... this stuff is a crock of shit",
+     "zh": "你说什么防滑……他跳上去的时候垫子都在滑，这玩意就是垃圾",
+     "tag": "质疑不信",
+     "thing": "",
+     "likes": 3
+    },
+    {
+     "text": "They just moving around when he stands on it 😂",
+     "zh": "他站上去的时候垫子就在移动 😂",
+     "tag": "质疑不信",
+     "thing": "",
+     "likes": 2
+    },
+    {
+     "text": "Looks slippery lol",
+     "zh": "看起来很滑 哈哈",
+     "tag": "质疑不信",
+     "thing": "",
+     "likes": 2
+    }
+   ]
+  },
+  {
+   "id": "7662561795005107470",
+   "zh": "准新娘对着镜头吐槽Target的地垫总是打滑起皱，做婚礼清单求推荐防滑不跑的好地垫",
+   "hook": "求推荐不滑的地垫",
+   "form": "口播种草",
+   "plays": 248646,
+   "likes": 8460,
+   "commentCount": 403,
+   "dur": 32,
+   "creator": "达人017",
+   "url": "https://www.tiktok.com/@_/video/7662561795005107470",
+   "sells": false,
+   "claims": [],
+   "published": "2026-07-15",
+   "pulled": 149,
+   "labeled": 60,
+   "tags": {
+    "纯夸、互动": 30,
+    "质疑不信": 3,
+    "已买说好": 12,
+    "已买说差": 2,
+    "买前疑问": 2,
+    "无关": 11
+   },
+   "topics": [
+    [
+     "会不会发霉",
+     2
+    ],
+    [
+     "石头垫真的卫生吗",
+     1
+    ],
+    [
+     "会不会打滑",
+     1
+    ],
+    [
+     "怎么清洗",
+     1
+    ]
+   ],
+   "top": [
+    {
+     "text": "Why does everyone say stone for sanitation? Y’all aren’t washing your bath rugs?",
+     "zh": "为什么都说石头垫卫生？你们都不洗浴室地垫吗",
+     "tag": "质疑不信",
+     "thing": "发霉发黑",
+     "likes": 392
+    },
+    {
+     "text": "HOUSE OF NOA it’s a bath mat + pad. It’s like standing on a cloud",
+     "zh": "House of Noa 是垫子组合，踩上去像踩在云上",
+     "tag": "已买说好",
+     "thing": "脚感软舒服",
+     "likes": 321
+    },
+    {
+     "text": "Get a bath stone! I love mine sm",
+     "zh": "买个石头地垫吧，我超爱我的",
+     "tag": "已买说好",
+     "thing": "",
+     "likes": 181
+    },
+    {
+     "text": "No on house of Noa…I have four and spent way too much money. They’re supposed to be washable but they have ripped and shed horribly.",
+     "zh": "别买 House of Noa，我买了四个花了不少钱，说能洗结果掉渣还破了",
+     "tag": "已买说差",
+     "thing": "",
+     "likes": 54
+    },
+    {
+     "text": "stone bath mat! i bought mine from dorai 🤍",
+     "zh": "石头地垫！我在 Dorai 买的",
+     "tag": "已买说好",
+     "thing": "",
+     "likes": 50
+    },
+    {
+     "text": "When you find one that doesn’t slip around, can you lmk?! Mine clearlyyy is my biggest op 😅 [Photo]",
+     "zh": "找到不打滑的告诉我一声，我的总是滑来滑去",
+     "tag": "买前疑问",
+     "thing": "",
+     "likes": 34
+    },
+    {
+     "text": "I only buy the thick weave towel ones and then wash them. I cannnootttttt do the mats with the grippies underneath I feel like it creates mold",
+     "zh": "我只买厚的毛巾垫来洗，带防滑底的我受不了感觉会发霉",
+     "tag": "质疑不信",
+     "thing": "发霉发黑",
+     "likes": 34
+    },
+    {
+     "text": "I have a stone and it’s so dirty and idk how to wash it 😩",
+     "zh": "我有个石头垫，很脏但我不知道怎么洗",
+     "tag": "买前疑问",
+     "thing": "不好清洗",
+     "likes": 8
+    }
+   ]
+  },
+  {
+   "id": "7663965349871766815",
+   "zh": "大学生分享七件值得买的东西，第二条力荐硅藻土石垫，说用过就回不去了",
+   "hook": "宿舍党值得买清单",
+   "form": "口播种草",
+   "plays": 1928388,
+   "likes": 301499,
+   "commentCount": 340,
+   "dur": 42,
+   "creator": "达人001",
+   "url": "https://www.tiktok.com/@_/video/7663965349871766815",
+   "sells": false,
+   "claims": [
+    "耐用"
+   ],
+   "published": "2026-07-19",
+   "pulled": 149,
+   "labeled": 60,
+   "tags": {
+    "无关": 46,
+    "已买说好": 2,
+    "买前疑问": 2,
+    "求链接、想买": 2,
+    "纯夸、互动": 6,
+    "已买说差": 2
+   },
+   "topics": [
+    [
+     "是否需要买",
+     1
+    ],
+    [
+     "会不会发霉",
+     1
+    ]
+   ],
+   "top": [
+    {
+     "text": "i’ve been using a stone bath mat for the past year and as someone who is grossed out by fabric bath mats it’s such a life saver!!",
+     "zh": "我用硬石浴垫一年了，对我这种嫌布浴垫恶心的人来说，它真是救星！",
+     "tag": "已买说好",
+     "thing": "",
+     "likes": 2939
+    },
+    {
+     "text": "I was gonna get a stone bath mat but I’m in a mini suit with suit mates so I’m not sure if the dorm already provides us w a mat",
+     "zh": "想买石头地垫但不确定宿舍会不会提供",
+     "tag": "买前疑问",
+     "thing": "",
+     "likes": 1844
+    },
+    {
+     "text": "I’m gonna get a stone bath mat and rope lights",
+     "zh": "我要去买石头地垫和绳灯",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 578
+    },
+    {
+     "text": "DONT GET STONE BATHMAT IF U GO TO SCHOOL IN FL",
+     "zh": "如果你在佛罗里达上学，别买硬石浴垫！",
+     "tag": "已买说差",
+     "thing": "",
+     "likes": 16
+    },
+    {
+     "text": "where do u get the palette? i cant find it on the sephora website",
+     "zh": "在哪买那个眼影盘？丝芙兰找不到",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 9
+    },
+    {
+     "text": "Stone bath mat UNTILLL you break your toe kicking the shit out of it ok, learn from my mistakes 😭",
+     "zh": "硬石浴垫是不错，直到你一脚踢上去把脚趾踢断，别重蹈我的覆辙😭",
+     "tag": "已买说差",
+     "thing": "",
+     "likes": 8
+    },
+    {
+     "text": "wrinkle release and stone bath mat were so worth it",
+     "zh": "衣物去皱喷雾和硬石浴垫都买得太值了。",
+     "tag": "已买说好",
+     "thing": "便宜划算",
+     "likes": 6
+    },
+    {
+     "text": "Does the stone mat not mold underneath?",
+     "zh": "石板垫下面会不会发霉？",
+     "tag": "买前疑问",
+     "thing": "发霉发黑",
+     "likes": 3
+    }
+   ]
+  },
+  {
+   "id": "7685973899112172814",
+   "zh": "教你把浴室改造成豪华酒店水疗风，介绍石垫吸水快更卫生，评论领链接",
+   "hook": "在家享受酒店水疗",
+   "form": "口播种草",
+   "plays": 923970,
+   "likes": 91269,
+   "commentCount": 1631,
+   "dur": 33,
+   "creator": "达人006",
+   "url": "https://www.tiktok.com/@_/video/7685973899112172814",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "好清洗"
+   ],
+   "published": "2026-09-16",
+   "pulled": 150,
+   "labeled": 60,
+   "tags": {
+    "无关": 45,
+    "求链接、想买": 6,
+    "买前疑问": 3,
+    "纯夸、互动": 5,
+    "已买说好": 1
+   },
+   "topics": [
+    [
+     "怎么清洁",
+     2
+    ],
+    [
+     "会不会发霉",
+     1
+    ]
+   ],
+   "top": [
+    {
+     "text": "Shower. Dream shower. I need this shower. Vitamin C should be in my shower. I need a stone Bath Mat in my shower. Did I comment shower enough?",
+     "zh": "梦想淋浴间，我需要在淋浴间里放一块石头地垫",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 581
+    },
+    {
+     "text": "Does the shower bench not get moldy?",
+     "zh": "淋浴凳不会发霉吗？",
+     "tag": "买前疑问",
+     "thing": "发霉发黑",
+     "likes": 193
+    },
+    {
+     "text": "Shower I need all of this and I hope they all post to Australia!!",
+     "zh": "我需要这一切，希望都能寄到澳大利亚",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 2
+    },
+    {
+     "text": "Can you link me to the exact mat you used in this video? Thank you!",
+     "zh": "能把视频里那个地垫的链接给我吗？谢谢",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 2
+    },
+    {
+     "text": "I’ve actually thought about getting a stone mat but how do you clean it?",
+     "zh": "我一直想买石垫，但怎么清洁呢？",
+     "tag": "买前疑问",
+     "thing": "不好清洗",
+     "likes": 1
+    },
+    {
+     "text": "A stone mat is one of the best things I’ve ever bought. Especially as a mom. LOVE mine!",
+     "zh": "硬石浴垫是我买过最值的东西之一，尤其是当妈以后，我太爱我那块了！",
+     "tag": "已买说好",
+     "thing": "",
+     "likes": 1
+    },
+    {
+     "text": "How often do you have to clean all the things? Like the bench, lamp and everything so it doesn’t build up bacteria?",
+     "zh": "这些凳子、灯等所有东西要多久清洁一次才不滋生细菌？",
+     "tag": "买前疑问",
+     "thing": "不好清洗",
+     "likes": 1
+    },
+    {
+     "text": "And where can I buy all these things?",
+     "zh": "这些我都能在哪买？",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 1
+    }
+   ]
+  },
+  {
+   "id": "7707552202675522834",
+   "zh": "回复网友提问，确认硅藻土垫吸水，卖家附送砂纸和防滑垫",
+   "hook": "",
+   "form": "回复评论",
+   "plays": 213543,
+   "likes": 7953,
+   "commentCount": 353,
+   "dur": 15,
+   "creator": "达人158",
+   "url": "https://www.tiktok.com/@_/video/7707552202675522834",
+   "sells": true,
+   "claims": [
+    "吸水快干",
+    "防滑不跑"
+   ],
+   "published": "2026-11-13",
+   "pulled": 150,
+   "labeled": 60,
+   "tags": {
+    "买前疑问": 2,
+    "纯夸、互动": 1,
+    "求链接、想买": 57
+   },
+   "topics": [
+    [
+     "会不会发臭发霉",
+     1
+    ],
+    [
+     "什么材质",
+     1
+    ]
+   ],
+   "top": [
+    {
+     "text": "Kalau serap air mcm ni dia tak bebau ke kalau dah lama pakai?",
+     "zh": "像这样吸水的，用久了会不会发臭？",
+     "tag": "买前疑问",
+     "thing": "有异味",
+     "likes": 27
+    },
+    {
+     "text": "Can share the link pls?",
+     "zh": "可以分享链接吗？",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 3
+    },
+    {
+     "text": "boleh share link?",
+     "zh": "可以分享链接吗？",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 2
+    },
+    {
+     "text": "sis nk link boleee",
+     "zh": "姐，想要链接可以吗",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 2
+    },
+    {
+     "text": "Hii! Boleh share link?",
+     "zh": "你好！可以分享链接吗？",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 2
+    },
+    {
+     "text": "Link pls thk u",
+     "zh": "请给链接，谢谢",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 1
+    },
+    {
+     "text": "aku nak",
+     "zh": "我要",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 1
+    },
+    {
+     "text": "Dm",
+     "zh": "私信",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 1
+    }
+   ]
+  },
+  {
+   "id": "7692477921222544653",
+   "zh": "浴室好物合集推广，链接挂在亚马逊店铺简介里带货",
+   "hook": "浴室必备好物",
+   "form": "促销广告",
+   "plays": 1701918,
+   "likes": 115231,
+   "commentCount": 223,
+   "dur": 13,
+   "creator": "达人004",
+   "url": "https://www.tiktok.com/@_/video/7692477921222544653",
+   "sells": true,
+   "claims": [],
+   "published": "2026-10-04",
+   "pulled": 133,
+   "labeled": 60,
+   "tags": {
+    "求链接、想买": 14,
+    "纯夸、互动": 35,
+    "无关": 9,
+    "买前疑问": 1,
+    "已买说好": 1
+   },
+   "topics": [
+    [
+     "多大尺寸",
+     1
+    ]
+   ],
+   "top": [
+    {
+     "text": "I want this but I live with a man 😭",
+     "zh": "我想要这个，但我跟一个男人合住",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 547
+    },
+    {
+     "text": "I need all of this 💕💕",
+     "zh": "这些我全都想要",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 63
+    },
+    {
+     "text": "Where’d you get the strip lights ?",
+     "zh": "灯带在哪买的",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 1
+    },
+    {
+     "text": "I want all of this",
+     "zh": "我全都想要",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 1
+    },
+    {
+     "text": "Can I get the link for those flowers? They’re so pretty 👌",
+     "zh": "能给我花的链接吗？真好看",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 1
+    },
+    {
+     "text": "what size tray did you get the hand soap bottles are sitting on? Thank you",
+     "zh": "放洗手液的托盘是什么尺寸的？谢谢",
+     "tag": "买前疑问",
+     "thing": "尺寸合适",
+     "likes": 1
+    },
+    {
+     "text": "I need all this",
+     "zh": "这些我都需要",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 1
+    },
+    {
+     "text": "need everything 😍",
+     "zh": "什么都想要😍",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 1
+    }
+   ]
+  },
+  {
+   "id": "7668685177693981982",
+   "zh": "用复古小长条地毯替代浴垫改造浴室，追求颜值翻新并艾特品牌",
+   "hook": "用地毯当浴垫",
+   "form": "改造布置",
+   "plays": 345549,
+   "likes": 45538,
+   "commentCount": 331,
+   "dur": 15,
+   "creator": "达人008",
+   "url": "https://www.tiktok.com/@_/video/7668685177693981982",
+   "sells": false,
+   "claims": [],
+   "published": "2026-07-31",
+   "pulled": 108,
+   "labeled": 60,
+   "tags": {
+    "求链接、想买": 14,
+    "纯夸、互动": 15,
+    "无关": 29,
+    "买前疑问": 1,
+    "已买说差": 1
+   },
+   "topics": [
+    [
+     "真的防水吗",
+     1
+    ]
+   ],
+   "top": [
+    {
+     "text": "Where is everything from or I’ll vomit and load a gun",
+     "zh": "这些东西到底在哪买的，不然我要崩溃了",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 8535
+    },
+    {
+     "text": "Where’s the runner from? Beautiful",
+     "zh": "这条长毯哪买的？好看",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 11
+    },
+    {
+     "text": "Wait where’s the hamper from! Loooove",
+     "zh": "等等，那个脏衣篮哪买的！超爱",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 10
+    },
+    {
+     "text": "Where did u get the rug and the bucket please ? 💖",
+     "zh": "地毯和小水桶在哪买的呀 💖",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 7
+    },
+    {
+     "text": "Ruggables are waterproof???",
+     "zh": "Ruggable的地毯真的防水吗？",
+     "tag": "买前疑问",
+     "thing": "",
+     "likes": 4
+    },
+    {
+     "text": "No same I threw away my bath mat and bought a washable rug it’s bigger, nicer, and much more aesthetic",
+     "zh": "我也一样，把浴垫扔了，换了块可洗地毯，更大、更好用，也更好看。",
+     "tag": "已买说差",
+     "thing": "",
+     "likes": 3
+    },
+    {
+     "text": "WHERE IS THE RUG FROM",
+     "zh": "地毯是哪买的？！",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 2
+    },
+    {
+     "text": "Where is the hamper from?",
+     "zh": "脏衣篮哪买的？",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 2
+    }
+   ]
+  },
+  {
+   "id": "7696348400140209421",
+   "zh": "吐槽湿垫子每次都让人崩溃，靠共鸣搞笑日常引流量，无明显带货",
+   "hook": "湿垫让我崩溃",
+   "form": "搞笑日常",
+   "plays": 2964212,
+   "likes": 142798,
+   "commentCount": 668,
+   "dur": 5,
+   "creator": "达人002",
+   "url": "https://www.tiktok.com/@_/video/7696348400140209421",
+   "sells": true,
+   "claims": [],
+   "published": "2026-10-15",
+   "pulled": 147,
+   "labeled": 60,
+   "tags": {
+    "纯夸、互动": 6,
+    "无关": 53,
+    "已买说好": 1
+   },
+   "topics": [],
+   "top": [
+    {
+     "text": "Bath mat stone was the best thing I ever purchased. It just absorbs the water",
+     "zh": "硬石浴垫是我买过最值的东西，水一下就被它吸进去了。",
+     "tag": "已买说好",
+     "thing": "吸水快干",
+     "likes": 101
+    },
+    {
+     "text": "I do not dry off in the shower because that is more irritating and the bath mat has one job to do, and it will do it",
+     "zh": "我不在淋浴里擦干，那更烦，地垫干它的活就行",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 3631
+    },
+    {
+     "text": "you dry off in the shower and the mat is for your feet!",
+     "zh": "你在淋浴里擦干，垫子是给脚用的！",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 3323
+    },
+    {
+     "text": "[Sticker] The bath mat is only there for decorations and so my feet don’t touch the cold floor…….a soaking wet bath mat is diabolical",
+     "zh": "表情：地垫只是装饰和防止脚踩冷地板，湿透的地垫太离谱了",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 240
+    },
+    {
+     "text": "Its a BATH mat. Its meant to catch the water",
+     "zh": "这就是浴室垫，本来就是用来接水的",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 43
+    },
+    {
+     "text": "I just bought a stone bath mat because of this reason",
+     "zh": "我刚刚就是因为这个原因买了块硬石浴垫。",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 7
+    },
+    {
+     "text": "It’s made to be used once you get out of the shower. If you’re gonna dry yourself inside the shower then you might as well dry the bottom of the tub then dry your feet. It’s too much work to dry yourself then step out. Y’all take too much time up in the bathroom doing it yalls way I don’t lolly gag",
+     "zh": "地垫是出来后用的，在里面擦干还得擦浴缸底和脚，太麻烦",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 6
+    }
+   ]
+  },
+  {
+   "id": "7712870178803027231",
+   "zh": "口播吐槽浴室里的软垫下面容易发霉长菌不讲卫生，暗示该换成易干卫生的垫子",
+   "hook": "看到淋浴垫就不信你",
+   "form": "痛点演示",
+   "plays": 1961596,
+   "likes": 131439,
+   "commentCount": 3275,
+   "dur": 71,
+   "creator": "达人003",
+   "url": "https://www.tiktok.com/@_/video/7712870178803027231",
+   "sells": false,
+   "claims": [
+    "好清洗"
+   ],
+   "published": "2026-11-27",
+   "pulled": 149,
+   "labeled": 60,
+   "tags": {
+    "无关": 54,
+    "纯夸、互动": 3,
+    "已买说差": 1,
+    "求链接、想买": 2
+   },
+   "topics": [],
+   "top": [
+    {
+     "text": "I bought one, got tired of moving that hoe every Saturday morning so now it’s gone",
+     "zh": "我买过一个，周六早上老要挪它烦死了，所以扔了",
+     "tag": "已买说差",
+     "thing": "",
+     "likes": 137
+    },
+    {
+     "text": "[Sticker] Never had one but The way I almost slipped yesterday I need one idk, I’ll keep mines clean though fytb 😭",
+     "zh": "从没买过，但昨天差点滑倒，得买一个，我会保持干净",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 4
+    },
+    {
+     "text": "I fell in the shower & almost broke my neck. I’m never going without one anymore. I wash mine faithfully",
+     "zh": "我在浴室摔倒差点摔断脖子，以后再也不不用地垫了，坚持清洗",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 4
+    },
+    {
+     "text": "I hate shower mat, stone mat is the best🫶🏽",
+     "zh": "我讨厌淋浴地垫，石头垫才最棒",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 6542
+    },
+    {
+     "text": "Shower matt is for safety from slipping and easy to clean",
+     "zh": "淋浴垫是为了防滑而且好清洁",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 1038
+    },
+    {
+     "text": "Stone bath mat all the way. Let’s talk about the REUSING towels. Someone please tell me, you wash your towels after every use.",
+     "zh": "石头地垫最好了，再说重复用毛巾的事，请告诉我你们每次用完都洗毛巾",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 29
+    }
+   ]
+  },
+  {
+   "id": "7706659319265217806",
+   "zh": "展示粉色系三件套绒垫，搭配粉色主题浴室装饰，走可爱少女风路线。",
+   "hook": "粉色三件套软装",
+   "form": "改造布置",
+   "plays": 45734,
+   "likes": 4840,
+   "commentCount": 164,
+   "dur": 43,
+   "creator": "达人220",
+   "url": "https://www.tiktok.com/@_/video/7706659319265217806",
+   "sells": true,
+   "claims": [],
+   "published": "2026-11-11",
+   "pulled": 143,
+   "labeled": 60,
+   "tags": {
+    "无关": 8,
+    "纯夸、互动": 50,
+    "求链接、想买": 2
+   },
+   "topics": [],
+   "top": [
+    {
+     "text": "I want the shower curtain",
+     "zh": "我想要那个浴帘",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 2
+    },
+    {
+     "text": "Details on the shower curtain please?",
+     "zh": "浴帘的信息能告诉我吗？",
+     "tag": "求链接、想买",
+     "thing": "",
+     "likes": 2
+    },
+    {
+     "text": "I am just obsessed with your whole house! 💕",
+     "zh": "我超爱你的整个房子",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 8
+    },
+    {
+     "text": "[Sticker] My dream room and I’m almost 40",
+     "zh": "我的梦幻房间，我都快40了",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 7
+    },
+    {
+     "text": "Absolutely cozy and B-E-A-U-T-I-F-U-L",
+     "zh": "超级温馨又美丽",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 7
+    },
+    {
+     "text": "Eso me encanta 🥰🥰🥰",
+     "zh": "我超喜欢",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 5
+    },
+    {
+     "text": "Can I come back as Coco in my next life? Asking for a friend. 😜☺️🥰",
+     "zh": "下辈子我能变成Coco吗？帮朋友问的",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 5
+    },
+    {
+     "text": "love your decor very very pretty nice and fresh even your little baby 🌹✝️💜",
+     "zh": "很爱你的装饰，很漂亮清新，连你的小狗也是",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 4
+    }
+   ]
+  },
+  {
+   "id": "7689516637795388686",
+   "zh": "家居品牌宣布与loloirugs联名新品，含首条浴室地垫产品线，预告上市日期",
+   "hook": "秋季新品上市预告",
+   "form": "促销广告",
+   "plays": 676849,
+   "likes": 98838,
+   "commentCount": 477,
+   "dur": 15,
+   "creator": "达人005",
+   "url": "https://www.tiktok.com/@_/video/7689516637795388686",
+   "sells": true,
+   "claims": [],
+   "published": "2026-09-26",
+   "pulled": 149,
+   "labeled": 60,
+   "tags": {
+    "无关": 55,
+    "纯夸、互动": 5
+   },
+   "topics": [],
+   "top": [
+    {
+     "text": "I love ❤️",
+     "zh": "我爱了❤️",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 1
+    },
+    {
+     "text": "This is the epitome of GREAT TASTE! 💗💗💗💗💗",
+     "zh": "这就是好品味的典范！💗",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 1
+    },
+    {
+     "text": "thisssss this this this thissssss## thisss this thissssss # 👌👌👌👌👌👌👌",
+     "zh": "就是这个这个这个👌👌",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 1
+    },
+    {
+     "text": "I just want to move in 😂",
+     "zh": "我只想搬进来😂",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 1
+    },
+    {
+     "text": "Your house is next level iconic",
+     "zh": "你的房子太经典了",
+     "tag": "纯夸、互动",
+     "thing": "",
+     "likes": 1
+    }
+   ]
+  }
+ ],
+ "sell": {
+  "n": 58,
+  "overlap": 4,
+  "k": 11,
+  "byForm": [
+   {
+    "form": "其他",
+    "n": 4,
+    "plays": 4251,
+    "gmv": 1559,
+    "gpm": 366.8
+   },
+   {
+    "form": "实测证明",
+    "n": 1,
+    "plays": 3173,
+    "gmv": 1068,
+    "gpm": 336.6
+   },
+   {
+    "form": "改造布置",
+    "n": 2,
+    "plays": 10490,
+    "gmv": 1079,
+    "gpm": 102.9
+   },
+   {
+    "form": "搞笑日常",
+    "n": 2,
+    "plays": 29444,
+    "gmv": 2717,
+    "gpm": 92.3
+   },
+   {
+    "form": "开箱展示",
+    "n": 6,
+    "plays": 62248,
+    "gmv": 4352,
+    "gpm": 69.9
+   },
+   {
+    "form": "口播种草",
+    "n": 14,
+    "plays": 129749,
+    "gmv": 7687,
+    "gpm": 59.2
+   },
+   {
+    "form": "回复评论",
+    "n": 1,
+    "plays": 1141,
+    "gmv": 51,
+    "gpm": 44.9
+   },
+   {
+    "form": "痛点演示",
+    "n": 1,
+    "plays": 37000,
+    "gmv": 519,
+    "gpm": 14.0
+   },
+   {
+    "form": "促销广告",
+    "n": 27,
+    "plays": 617164,
+    "gmv": 7395,
+    "gpm": 12.0
+   }
+  ],
+  "topGmv": [
+   {
+    "id": "7691924057410833677",
+    "product": "MAGLIN · 浴室地垫三件套",
+    "own": false,
+    "zh": "仅展示浴室垫三件套，无文案细节。",
+    "hook": "",
+    "form": "开箱展示",
+    "plays": 2233,
+    "gmv": 1880.47,
+    "units": 103,
+    "isAd": true,
+    "dur": 17,
+    "url": "https://www.tiktok.com/@_/video/7691924057410833677",
+    "gpm": 842.1,
+    "claims": []
+   },
+   {
+    "id": "7694141022342810893",
+    "product": "MAGLIN · 浴室地垫三件套",
+    "own": false,
+    "zh": "表达发现这款浴室垫的惊喜，靠情绪感染带货。",
+    "hook": "挖到宝太开心",
+    "form": "口播种草",
+    "plays": 12400,
+    "gmv": 1820.36,
+    "units": 102,
+    "isAd": true,
+    "dur": 38,
+    "url": "https://www.tiktok.com/@_/video/7694141022342810893",
+    "gpm": 146.8,
+    "claims": []
+   },
+   {
+    "id": "7705139178807315726",
+    "product": "MAGLIN · 浴室地垫三件套",
+    "own": false,
+    "zh": "以'他找到了更好的'为梗展示地垫，暗示换垫后效果好",
+    "hook": "他有更好的选择?",
+    "form": "搞笑日常",
+    "plays": 21800,
+    "gmv": 1818.6,
+    "units": 126,
+    "isAd": true,
+    "dur": 40,
+    "url": "https://www.tiktok.com/@_/video/7705139178807315726",
+    "gpm": 83.4,
+    "claims": []
+   },
+   {
+    "id": "7692135555169078542",
+    "product": "MAGLIN · 浴室地垫三件套",
+    "own": false,
+    "zh": "博主宣称找到心仪地垫，展示搭配效果",
+    "hook": "",
+    "form": "口播种草",
+    "plays": 11300,
+    "gmv": 1783.52,
+    "units": 100,
+    "isAd": true,
+    "dur": 34,
+    "url": "https://www.tiktok.com/@_/video/7692135555169078542",
+    "gpm": 157.8,
+    "claims": []
+   },
+   {
+    "id": "7698210966554545422",
+    "product": "Ninssee · 浴室地垫三件套",
+    "own": false,
+    "zh": "英文介绍三件套现代地垫，防滑胶底、耐用快干，引导点击下单。",
+    "hook": "",
+    "form": "促销广告",
+    "plays": 56500,
+    "gmv": 1691.84,
+    "units": 107,
+    "isAd": false,
+    "dur": 15,
+    "url": "https://www.tiktok.com/@_/video/7698210966554545422",
+    "gpm": 29.9,
+    "claims": [
+     "防滑不跑",
+     "耐用",
+     "吸水快干"
+    ]
+   },
+   {
+    "id": "7685200798736862477",
+    "product": "MAGLIN · 浴室地垫三件套",
+    "own": false,
+    "zh": "借'爆红有原因'带出热门地垫卖点",
+    "hook": "爆火是有原因的",
+    "form": "口播种草",
+    "plays": 8755,
+    "gmv": 1483.65,
+    "units": 80,
+    "isAd": true,
+    "dur": 27,
+    "url": "https://www.tiktok.com/@_/video/7685200798736862477",
+    "gpm": 169.5,
+    "claims": []
+   },
+   {
+    "id": "7691921077139770638",
+    "product": "MAGLIN · 浴室地垫三件套",
+    "own": false,
+    "zh": "仅标题'浴室地垫'，简单展示产品",
+    "hook": "",
+    "form": "其他",
+    "plays": 1788,
+    "gmv": 1481.57,
+    "units": 80,
+    "isAd": true,
+    "dur": 20,
+    "url": "https://www.tiktok.com/@_/video/7691921077139770638",
+    "gpm": 828.6,
+    "claims": []
+   },
+   {
+    "id": "7683959229375352077",
+    "product": "MAGLIN · 浴室地垫三件套",
+    "own": false,
+    "zh": "称这款地垫是'游戏规则改变者'，夸张带货",
+    "hook": "这垫子改变一切",
+    "form": "口播种草",
+    "plays": 5600,
+    "gmv": 1283.59,
+    "units": 69,
+    "isAd": true,
+    "dur": 33,
+    "url": "https://www.tiktok.com/@_/video/7683959229375352077",
+    "gpm": 229.2,
+    "claims": []
+   }
+  ],
+  "topPlays": [
+   {
+    "id": "7687053740532141325",
+    "product": "Ninssee · 浴室地垫三件套",
+    "own": false,
+    "zh": "西语介绍三件不同尺寸地垫套装，防滑、吸水、耐用快干，引导加购。",
+    "hook": "",
+    "form": "促销广告",
+    "plays": 354900,
+    "gmv": 1183.9,
+    "units": 68,
+    "isAd": true,
+    "dur": 15,
+    "url": "https://www.tiktok.com/@_/video/7687053740532141325",
+    "gpm": 3.3,
+    "claims": [
+     "防滑不跑",
+     "吸水快干",
+     "耐用",
+     "尺寸合适"
+    ]
+   },
+   {
+    "id": "7698210966554545422",
+    "product": "Ninssee · 浴室地垫三件套",
+    "own": false,
+    "zh": "英文介绍三件套现代地垫，防滑胶底、耐用快干，引导点击下单。",
+    "hook": "",
+    "form": "促销广告",
+    "plays": 56500,
+    "gmv": 1691.84,
+    "units": 107,
+    "isAd": false,
+    "dur": 15,
+    "url": "https://www.tiktok.com/@_/video/7698210966554545422",
+    "gpm": 29.9,
+    "claims": [
+     "防滑不跑",
+     "耐用",
+     "吸水快干"
+    ]
+   },
+   {
+    "id": "7707688176151743775",
+    "product": "MAGLIN · 浴室地垫三件套",
+    "own": false,
+    "zh": "短视频展示地垫快速吸水，蹭黑五促销标签引导下单",
+    "hook": "吸水有多快？",
+    "form": "促销广告",
+    "plays": 51400,
+    "gmv": 923.8,
+    "units": 64,
+    "isAd": true,
+    "dur": 18,
+    "url": "https://www.tiktok.com/@_/video/7707688176151743775",
+    "gpm": 18.0,
+    "claims": [
+     "吸水快干"
+    ]
+   },
+   {
+    "id": "7708114825175371022",
+    "product": "MAGLIN · 浴室地垫三件套",
+    "own": false,
+    "zh": "猎奇口吻展示少见的地垫，蹭黑五促销标签促下单",
+    "hook": "从没见过这种垫",
+    "form": "开箱展示",
+    "plays": 43400,
+    "gmv": 744.3,
+    "units": 53,
+    "isAd": true,
+    "dur": 21,
+    "url": "https://www.tiktok.com/@_/video/7708114825175371022",
+    "gpm": 17.1,
+    "claims": []
+   },
+   {
+    "id": "7689541030688853261",
+    "product": "Ninssee · 浴室地垫三件套",
+    "own": false,
+    "zh": "西语介绍耐用的三件套，防滑橡胶底、有效吸水，长期家用，催促加购下单。",
+    "hook": "你的浴室该更新了",
+    "form": "促销广告",
+    "plays": 42700,
+    "gmv": 261.99,
+    "units": 17,
+    "isAd": true,
+    "dur": 15,
+    "url": "https://www.tiktok.com/@_/video/7689541030688853261",
+    "gpm": 6.1,
+    "claims": [
+     "防滑不跑",
+     "吸水快干",
+     "耐用"
+    ]
+   },
+   {
+    "id": "7704132714169044237",
+    "product": "Ninssee · 浴室地垫三件套",
+    "own": false,
+    "zh": "商品标题式文案，三件套硅藻土防滑吸水快干地垫，突出防跌倒卖点。",
+    "hook": "",
+    "form": "促销广告",
+    "plays": 40800,
+    "gmv": 697.5,
+    "units": 45,
+    "isAd": true,
+    "dur": 15,
+    "url": "https://www.tiktok.com/@_/video/7704132714169044237",
+    "gpm": 17.1,
+    "claims": [
+     "防滑不跑",
+     "吸水快干",
+     "耐用"
+    ]
+   },
+   {
+    "id": "7684399239983664398",
+    "product": "Ninssee · 浴室地垫三件套",
+    "own": false,
+    "zh": "英语介绍多尺寸三件套，讲防滑橡胶底在光滑地面稳固、吸水耐用，适合日常家用。",
+    "hook": "浴室缺一件实用好物？",
+    "form": "口播种草",
+    "plays": 38400,
+    "gmv": 277.67,
+    "units": 15,
+    "isAd": true,
+    "dur": 15,
+    "url": "https://www.tiktok.com/@_/video/7684399239983664398",
+    "gpm": 7.2,
+    "claims": [
+     "防滑不跑",
+     "吸水快干",
+     "耐用",
+     "尺寸合适"
+    ]
+   },
+   {
+    "id": "7694131981923159309",
+    "product": "MAGLIN · 浴室地垫三件套",
+    "own": false,
+    "zh": "演示铺在原地直接冲洗快干地垫，强调不用机洗脏浴室毯",
+    "hook": "再也不用机洗脏垫",
+    "form": "痛点演示",
+    "plays": 37000,
+    "gmv": 518.68,
+    "units": 31,
+    "isAd": true,
+    "dur": 16,
+    "url": "https://www.tiktok.com/@_/video/7694131981923159309",
+    "gpm": 14.0,
+    "claims": [
+     "好清洗",
+     "吸水快干"
+    ]
+   }
+  ],
+  "adGpm": 29.6,
+  "organicGpm": 29.4
+ }
+}

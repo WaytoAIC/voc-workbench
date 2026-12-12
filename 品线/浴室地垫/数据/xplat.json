@@ -1,0 +1,585 @@
+{
+ "platforms": {
+  "tiktok": {
+   "name": "TikTok",
+   "n": 822,
+   "products": [
+    "jack ma · PVC 防滑地垫",
+    "MAGLIN · 浴室地垫三件套",
+    "SmileEco · 硅藻泥薄地垫",
+    "Ninssee · 浴室地垫三件套"
+   ],
+   "lowStar": 34.7,
+   "medianWords": 13
+  },
+  "amazon": {
+   "name": "亚马逊",
+   "n": 722,
+   "products": [
+    "OLANLY · 雪尼尔绒毛地垫",
+    "Bosap · 超薄橡胶底地垫",
+    "VEELOIM · 硅藻土硬石垫"
+   ],
+   "lowStar": 35.6,
+   "medianWords": 19
+  }
+ },
+ "rows": [
+  {
+   "name": "和视频或图片不一样",
+   "kind": "neg",
+   "stage": "内容触达",
+   "tiktok": {
+    "count": 49,
+    "share": 6.0
+   },
+   "amazon": {
+    "count": 50,
+    "share": 6.9
+   },
+   "gap": -0.9
+  },
+  {
+   "name": "偏贵、不值",
+   "kind": "neg",
+   "stage": "为什么买",
+   "tiktok": {
+    "count": 13,
+    "share": 1.6
+   },
+   "amazon": {
+    "count": 30,
+    "share": 4.2
+   },
+   "gap": -2.6
+  },
+  {
+   "name": "尺寸比想的小",
+   "kind": "neg",
+   "stage": "收货开箱",
+   "tiktok": {
+    "count": 58,
+    "share": 7.1
+   },
+   "amazon": {
+    "count": 52,
+    "share": 7.2
+   },
+   "gap": -0.1
+  },
+  {
+   "name": "颜色不对",
+   "kind": "neg",
+   "stage": "收货开箱",
+   "tiktok": {
+    "count": 11,
+    "share": 1.3
+   },
+   "amazon": {
+    "count": 20,
+    "share": 2.8
+   },
+   "gap": -1.5
+  },
+  {
+   "name": "少发、发错",
+   "kind": "neg",
+   "stage": "收货开箱",
+   "tiktok": {
+    "count": 9,
+    "share": 1.1
+   },
+   "amazon": {
+    "count": 3,
+    "share": 0.4
+   },
+   "gap": 0.7
+  },
+  {
+   "name": "没收到货",
+   "kind": "neg",
+   "stage": "收货开箱",
+   "tiktok": {
+    "count": 11,
+    "share": 1.3
+   },
+   "amazon": {
+    "count": 0,
+    "share": 0.0
+   },
+   "gap": 1.3
+  },
+  {
+   "name": "物流慢、包装破",
+   "kind": "neg",
+   "stage": "收货开箱",
+   "tiktok": {
+    "count": 14,
+    "share": 1.7
+   },
+   "amazon": {
+    "count": 2,
+    "share": 0.3
+   },
+   "gap": 1.4
+  },
+  {
+   "name": "到手有破损",
+   "kind": "neg",
+   "stage": "收货开箱",
+   "tiktok": {
+    "count": 9,
+    "share": 1.1
+   },
+   "amazon": {
+    "count": 5,
+    "share": 0.7
+   },
+   "gap": 0.4
+  },
+  {
+   "name": "看着廉价、做工差",
+   "kind": "neg",
+   "stage": "收货开箱",
+   "tiktok": {
+    "count": 40,
+    "share": 4.9
+   },
+   "amazon": {
+    "count": 42,
+    "share": 5.8
+   },
+   "gap": -0.9
+  },
+  {
+   "name": "折痕压不平",
+   "kind": "neg",
+   "stage": "收货开箱",
+   "tiktok": {
+    "count": 7,
+    "share": 0.9
+   },
+   "amazon": {
+    "count": 22,
+    "share": 3.0
+   },
+   "gap": -2.1
+  },
+  {
+   "name": "有异味",
+   "kind": "neg",
+   "stage": "收货开箱",
+   "tiktok": {
+    "count": 3,
+    "share": 0.4
+   },
+   "amazon": {
+    "count": 14,
+    "share": 1.9
+   },
+   "gap": -1.5
+  },
+  {
+   "name": "太薄、没脚感",
+   "kind": "neg",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 84,
+    "share": 10.2
+   },
+   "amazon": {
+    "count": 73,
+    "share": 10.1
+   },
+   "gap": 0.1
+  },
+  {
+   "name": "不吸水、干得慢",
+   "kind": "neg",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 56,
+    "share": 6.8
+   },
+   "amazon": {
+    "count": 32,
+    "share": 4.4
+   },
+   "gap": 2.4
+  },
+  {
+   "name": "会滑、垫子会跑",
+   "kind": "neg",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 8,
+    "share": 1.0
+   },
+   "amazon": {
+    "count": 32,
+    "share": 4.4
+   },
+   "gap": -3.4
+  },
+  {
+   "name": "吸盘吸不住",
+   "kind": "neg",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 8,
+    "share": 1.0
+   },
+   "amazon": {
+    "count": 0,
+    "share": 0.0
+   },
+   "gap": 1.0
+  },
+  {
+   "name": "容易脏、粘毛",
+   "kind": "neg",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 32,
+    "share": 3.9
+   },
+   "amazon": {
+    "count": 16,
+    "share": 2.2
+   },
+   "gap": 1.7
+  },
+  {
+   "name": "硌脚、脚感怪",
+   "kind": "neg",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 3,
+    "share": 0.4
+   },
+   "amazon": {
+    "count": 3,
+    "share": 0.4
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "不好清洗",
+   "kind": "neg",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 8,
+    "share": 1.0
+   },
+   "amazon": {
+    "count": 5,
+    "share": 0.7
+   },
+   "gap": 0.3
+  },
+  {
+   "name": "不耐用、开裂掉渣",
+   "kind": "neg",
+   "stage": "用了很久",
+   "tiktok": {
+    "count": 6,
+    "share": 0.7
+   },
+   "amazon": {
+    "count": 28,
+    "share": 3.9
+   },
+   "gap": -3.2
+  },
+  {
+   "name": "洗后变形、掉毛",
+   "kind": "neg",
+   "stage": "用了很久",
+   "tiktok": {
+    "count": 0,
+    "share": 0.0
+   },
+   "amazon": {
+    "count": 12,
+    "share": 1.7
+   },
+   "gap": -1.7
+  },
+  {
+   "name": "发霉发黑",
+   "kind": "neg",
+   "stage": "用了很久",
+   "tiktok": {
+    "count": 0,
+    "share": 0.0
+   },
+   "amazon": {
+    "count": 2,
+    "share": 0.3
+   },
+   "gap": -0.3
+  },
+  {
+   "name": "退货退款麻烦",
+   "kind": "neg",
+   "stage": "再买或退掉",
+   "tiktok": {
+    "count": 7,
+    "share": 0.9
+   },
+   "amazon": {
+    "count": 13,
+    "share": 1.8
+   },
+   "gap": -0.9
+  },
+  {
+   "name": "总体不满",
+   "kind": "neg",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 19,
+    "share": 2.3
+   },
+   "amazon": {
+    "count": 12,
+    "share": 1.7
+   },
+   "gap": 0.6
+  },
+  {
+   "name": "被视频种草",
+   "kind": "pos",
+   "stage": "内容触达",
+   "tiktok": {
+    "count": 6,
+    "share": 0.7
+   },
+   "amazon": {
+    "count": 0,
+    "share": 0.0
+   },
+   "gap": 0.7
+  },
+  {
+   "name": "便宜划算",
+   "kind": "pos",
+   "stage": "为什么买",
+   "tiktok": {
+    "count": 23,
+    "share": 2.8
+   },
+   "amazon": {
+    "count": 51,
+    "share": 7.1
+   },
+   "gap": -4.3
+  },
+  {
+   "name": "和描述一致",
+   "kind": "pos",
+   "stage": "收货开箱",
+   "tiktok": {
+    "count": 44,
+    "share": 5.4
+   },
+   "amazon": {
+    "count": 41,
+    "share": 5.7
+   },
+   "gap": -0.3
+  },
+  {
+   "name": "尺寸合适",
+   "kind": "pos",
+   "stage": "收货开箱",
+   "tiktok": {
+    "count": 43,
+    "share": 5.2
+   },
+   "amazon": {
+    "count": 47,
+    "share": 6.5
+   },
+   "gap": -1.3
+  },
+  {
+   "name": "到货快",
+   "kind": "pos",
+   "stage": "收货开箱",
+   "tiktok": {
+    "count": 24,
+    "share": 2.9
+   },
+   "amazon": {
+    "count": 7,
+    "share": 1.0
+   },
+   "gap": 1.9
+  },
+  {
+   "name": "吸水快干",
+   "kind": "pos",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 127,
+    "share": 15.5
+   },
+   "amazon": {
+    "count": 156,
+    "share": 21.6
+   },
+   "gap": -6.1
+  },
+  {
+   "name": "防滑不跑",
+   "kind": "pos",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 82,
+    "share": 10.0
+   },
+   "amazon": {
+    "count": 145,
+    "share": 20.1
+   },
+   "gap": -10.1
+  },
+  {
+   "name": "脚感软舒服",
+   "kind": "pos",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 66,
+    "share": 8.0
+   },
+   "amazon": {
+    "count": 118,
+    "share": 16.3
+   },
+   "gap": -8.3
+  },
+  {
+   "name": "好看、配浴室",
+   "kind": "pos",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 100,
+    "share": 12.2
+   },
+   "amazon": {
+    "count": 118,
+    "share": 16.3
+   },
+   "gap": -4.1
+  },
+  {
+   "name": "薄、不挡门",
+   "kind": "pos",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 11,
+    "share": 1.3
+   },
+   "amazon": {
+    "count": 75,
+    "share": 10.4
+   },
+   "gap": -9.1
+  },
+  {
+   "name": "好清洗",
+   "kind": "pos",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 39,
+    "share": 4.7
+   },
+   "amazon": {
+    "count": 82,
+    "share": 11.4
+   },
+   "gap": -6.7
+  },
+  {
+   "name": "搓脚刷好用",
+   "kind": "pos",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 10,
+    "share": 1.2
+   },
+   "amazon": {
+    "count": 0,
+    "share": 0.0
+   },
+   "gap": 1.2
+  },
+  {
+   "name": "耐用",
+   "kind": "pos",
+   "stage": "用了很久",
+   "tiktok": {
+    "count": 23,
+    "share": 2.8
+   },
+   "amazon": {
+    "count": 37,
+    "share": 5.1
+   },
+   "gap": -2.3
+  },
+  {
+   "name": "洗了不变形",
+   "kind": "pos",
+   "stage": "用了很久",
+   "tiktok": {
+    "count": 0,
+    "share": 0.0
+   },
+   "amazon": {
+    "count": 14,
+    "share": 1.9
+   },
+   "gap": -1.9
+  },
+  {
+   "name": "回购、推荐",
+   "kind": "pos",
+   "stage": "再买或退掉",
+   "tiktok": {
+    "count": 72,
+    "share": 8.8
+   },
+   "amazon": {
+    "count": 61,
+    "share": 8.4
+   },
+   "gap": 0.4
+  },
+  {
+   "name": "总体满意",
+   "kind": "pos",
+   "stage": "日常使用",
+   "tiktok": {
+    "count": 145,
+    "share": 17.6
+   },
+   "amazon": {
+    "count": 61,
+    "share": 8.4
+   },
+   "gap": 9.2
+  }
+ ],
+ "tkMore": [
+  "不吸水、干得慢"
+ ],
+ "amzMore": [
+  "会滑、垫子会跑",
+  "不耐用、开裂掉渣",
+  "偏贵、不值",
+  "折痕压不平"
+ ],
+ "note": "占比 = 提到这个标签的评论 ÷ 该平台全部有字评论；同一套标签、同一个模型打标。两边是同品类不同商品，看的是平台买家的差别，不是同一款产品的差别。"
+}
