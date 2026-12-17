@@ -14,6 +14,10 @@
   7. 优先级分：每个问题 = 提到它的评论占比 × 这些评论里 1–3 星的占比（= 全部评论里「提到它且给了低星」的比例）。
      二八管「谁最多人说」，优先级分管「谁最伤评分」，两者一起看。
   8. 按月看：最近 12 个月每个问题的占比和当月评论数，用同一套标签重跑，看问题在变多还是变少。
+  9. 机会分：每个问题 = 4–5 星评论里提到它的条数 ÷ 全部评论数（买家觉得「还行，但是」）。优先级分管先止血，机会分管先下手。
+ 10. 凑合榜：买家自己动手补救了什么（reviews[].diy，tag.py 打）——多少人、占比、代价、其中还有多少仍给 4–5 星、挂在哪个问题上。
+ 11. 人群 / 场景：谁在买、用在哪（reviews[].who / where）——每个人群的条数、平均星级、差评占比，以及集中在某个人群的问题（算法同款式下钻）。
+     10、11 只在评论补过这三个字段后才有（tag.py --extra）；没补过就不写这两块。
 
 口径：
   - 只算非送测（vine=false）评论；一条评论提到同一个标签只算一次。
@@ -31,6 +35,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import voccfg  # noqa: E402
 
 CFG = None          # main() 里按 data.json 的位置加载
+K = 1.0             # 脱敏投影倍数（data.json projection.k）：机会榜 / 凑合榜 / 人群集中的条数门槛按真实样本量（条数 ÷ K）判断
 NO_SKU = "款式未标"
 
 
@@ -123,6 +128,8 @@ def pareto(d, U, N):
             avgStar=avg_star(hit),
             lowStar=low,
             priority=round(pct(r["count"], N) * low / 100, 1),
+            hiCount=sum(1 for x in hit if x["star"] >= 4),
+            opportunity=pct(sum(1 for x in hit if x["star"] >= 4), N),
             core=not core_done,
         )
         if r["cum"] >= TH("pareto_core_pct"):
@@ -141,6 +148,73 @@ def priority(par):
     rows = sorted(par["rows"], key=lambda r: (-r["priority"], -r["count"]))
     return [{"rank": i + 1, "name": r["name"], "count": r["count"], "ofReviews": r["ofReviews"], "lowStar": r["lowStar"],
              "avgStar": r["avgStar"], "priority": r["priority"]} for i, r in enumerate(rows)]
+
+
+def opportunity(par):
+    """好评里的「但是」：4–5 星里提到这个问题的条数 ÷ 全部评论数。条数不到 thresholds.opportunity.min_count 的不上榜。"""
+    low = (CFG["thresholds"].get("opportunity") or {}).get("min_count", 3)
+    rows = sorted([r for r in par["rows"] if r["hiCount"] / K >= low and r["name"] != "总体不满"], key=lambda r: (-r["opportunity"], -r["count"]))
+    return [{"rank": i + 1, "name": r["name"], "count": r["count"], "hiCount": r["hiCount"], "hiShare": pct(r["hiCount"], r["count"]),
+             "opportunity": r["opportunity"], "priority": r["priority"]} for i, r in enumerate(rows)]
+
+
+def extra_done(U):
+    """补过三个附加字段的评论（tag.py 写了 xtagger）。"""
+    return [r for r in U if r.get("xtagger")]
+
+
+def diy(d, U):
+    """凑合榜。分母 = 补过字段的评论数。词表最后一项是兜底（其他做法），说不出具体做什么，不建议起草行动。"""
+    X = extra_done(U)
+    if not X:
+        return None
+    n = len(X)
+    th = CFG["thresholds"].get("diy") or {}
+    neg = [t for t in d.get("tagsNeg", []) if t != "总体不满"]
+    rows = []
+    for name in voccfg.extras(CFG)["diy"]:
+        hit = [r for r in X if name in (r.get("diy") or [])]
+        if not hit:
+            continue
+        top = sorted(((t, count(hit, t)) for t in neg), key=lambda x: -x[1])
+        share = pct(len(hit), n)
+        rows.append({"name": name, "count": len(hit), "share": share, "cost": voccfg.diy_cost(CFG, name), "avgStar": avg_star(hit),
+                     "hiShare": pct(sum(1 for r in hit if r["star"] >= 4), len(hit)),
+                     "top": [{"name": t, "count": c} for t, c in top if c][:2],
+                     "act": name != voccfg.extras(CFG)["diy"][-1] and len(hit) / K >= th.get("min_count", 3) and share >= th.get("min_pct", 1)})
+    rows.sort(key=lambda r: -r["count"])
+    anyone = [r for r in X if r.get("diy")]
+    return {"n": n, "people": len(anyone), "share": pct(len(anyone), n), "hiShare": pct(sum(1 for r in anyone if r["star"] >= 4), len(anyone)), "rows": rows}
+
+
+def segments(d, U, field):
+    """人群（who）或场景（where）：每个分组的条数、平均星级、差评占比、前两个问题；以及集中在某个分组的问题。
+    分母 = 补过字段的评论；集中度 = 问题在该分组的占比 ÷ 在全部（补过字段的）评论里的占比。"""
+    X = extra_done(U)
+    if not X:
+        return None
+    n = len(X)
+    neg = [t for t in d.get("tagsNeg", []) if t != "总体不满"]
+    h = CFG["thresholds"].get("segment_hot") or CFG["thresholds"]["sku_hot"]
+    groups = {g: [r for r in X if g in (r.get(field) or [])] for g in voccfg.extras(CFG)[field]}
+    rows, hot = [], []
+    for g, rs in groups.items():
+        if not rs:
+            continue
+        top = sorted(((t, count(rs, t)) for t in neg), key=lambda x: -x[1])
+        rows.append({"name": g, "n": len(rs), "share": pct(len(rs), n), "avgStar": avg_star(rs), "negShare": pct(sum(1 for r in rs if r["star"] <= 3), len(rs)),
+                     "top": [{"name": t, "count": c, "share": pct(c, len(rs))} for t, c in top if c][:2], "small": len(rs) / K < h["min_seg_reviews"]})
+        for t in neg:
+            total, c = count(X, t), count(rs, t)
+            if total < 2 or not c:
+                continue
+            lift = (c / len(rs)) / (total / n)
+            if c / K >= h["min_count"] and len(rs) / K >= h["min_seg_reviews"] and lift >= h["lift"] and pct(c, len(rs)) >= pct(total, n) + h["margin_pct"]:
+                hot.append({"name": t, "seg": g, "count": c, "total": total, "segShare": pct(c, len(rs)), "allShare": pct(total, n), "lift": round(lift, 1)})
+    rows.sort(key=lambda r: -r["n"])
+    said = [r for r in X if r.get(field)]
+    return {"n": n, "said": len(said), "saidShare": pct(len(said), n), "avgStarAll": avg_star(X), "negShareAll": pct(sum(1 for r in X if r["star"] <= 3), n),
+            "rows": rows, "hot": sorted(hot, key=lambda x: -x["lift"])}
 
 
 def monthly(d, U, months=12):
@@ -320,8 +394,9 @@ def main():
         sys.exit(__doc__)
     others = args[args.index("--vs") + 1:] if "--vs" in args else []
     path, d = load(args[0])
-    global CFG
+    global CFG, K
     CFG = voccfg.load(path)
+    K = float((d.get("projection") or {}).get("k") or 1) or 1.0
     notes = voccfg.canonicalize(d, CFG)
     U, N = base(d)
     if not N:
@@ -332,6 +407,11 @@ def main():
     calc = {"check": check(d, U, N), "pareto": pareto(d, U, N), "drill": drill(d, U, N)}
     calc["priority"] = priority(calc["pareto"])
     calc["monthly"] = monthly(d, U)
+    calc["opportunity"] = opportunity(calc["pareto"])
+    dy = diy(d, U)
+    if dy:
+        calc["diy"] = dy
+        calc["segments"] = {"who": segments(d, U, "who"), "where": segments(d, U, "where")}
     if d.get("tagStage"):
         d["journey"] = journey(d, U)
     if others:
@@ -353,6 +433,15 @@ def main():
     print(f"二八：{p['coreCount']} 个问题占了 {p['coreShare']}% 的抱怨 → " + " / ".join(r["name"] for r in p["rows"] if r["core"]))
     top = calc["priority"][:3]
     print("优先级分（提到占比 × 低星占比）：" + "  ".join(f"{r['name']} {r['priority']}（{r['ofReviews']}% × {r['lowStar']}%）" for r in top))
+    if calc["opportunity"]:
+        print("机会分（好评里的「但是」）：" + "  ".join(f"{r['name']} {r['opportunity']}（{r['hiCount']}/{r['count']} 条在 4–5 星）" for r in calc["opportunity"][:3]))
+    if dy:
+        print(f"凑合：{dy['people']} 人自己动手补救（{dy['share']}%，其中 {dy['hiShare']}% 仍给 4–5 星）" + ("：" + "  ".join(f"{r['name']} {r['count']} 人" for r in dy["rows"][:3]) if dy["rows"] else ""))
+        for f, zh in (("who", "人群"), ("where", "场景")):
+            sg = calc["segments"][f]
+            print(f"{zh}：{sg['said']} 条提到（{sg['saidShare']}%）" + ("：" + "  ".join(f"{r['name']} {r['n']} 条 {r['avgStar']}★" for r in sg["rows"][:4]) if sg["rows"] else ""))
+            for x in sg["hot"]:
+                print(f"  {zh}集中：「{x['name']}」在「{x['seg']}」占 {x['segShare']}%（全部 {x['allShare']}%，{x['lift']} 倍）")
     mo = calc["monthly"]
     if mo and mo["rows"]:
         r0 = mo["rows"][0]

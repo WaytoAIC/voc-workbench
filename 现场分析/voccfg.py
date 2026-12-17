@@ -5,6 +5,8 @@
     cfg = voccfg.load(path)              # 从 path 往上找 voc.config.json；也认环境变量 VOC_CONFIG
     notes = voccfg.canonicalize(d, cfg)  # 原地把 d 的标签 / 阶段换成一级词；返回改了什么（给体检打印）
     voccfg.vocab(cfg)                    # (neg 集合, pos 集合, tag→阶段)
+    voccfg.extras(cfg)                   # 凑合做法 / 人群 / 场景三个附加字段的词表：{"diy": [...], "who": [...], "where": [...]}
+    voccfg.extra(cfg, "who", ["狗"])      # 模型写的值 → 词表里的词（认别名、去重、丢掉词表外的）
 """
 import json
 import os
@@ -71,6 +73,49 @@ def tag(cfg, t):
 
 def stage(cfg, s):
     return _alias(cfg, "stages").get(s, s)
+
+
+EXTRA_FIELDS = ("diy", "who", "where")     # 评论上的三个附加字段：凑合做法 / 人群 / 场景
+EXTRA_ZH = {"diy": "凑合做法", "who": "人群", "where": "场景"}
+
+
+def _extra_block(cfg, field):
+    if field == "diy":
+        return cfg.get("diy") or {}
+    return (cfg.get("segments") or {}).get(field) or {}
+
+
+def extras(cfg):
+    """三个附加字段各自的词表（按 voc.config.json 里的顺序）。口径文件是旧版、没有这几块时返回空列表。"""
+    out = {}
+    for f in EXTRA_FIELDS:
+        lst = _extra_block(cfg, f).get("list") or []
+        out[f] = [k for k in lst if not str(k).startswith("_")]
+    return out
+
+
+def extra(cfg, field, values, limit=2):
+    """模型写的一组值 → 词表里的词：认别名、去重、丢掉词表外的，最多留 limit 个。values 不是数组就当空。"""
+    if isinstance(values, str):
+        values = [values]
+    if not isinstance(values, list):
+        return []
+    blk = _extra_block(cfg, field)
+    alias = {k: v for k, v in (blk.get("alias") or {}).items() if not k.startswith("_")}
+    known = set(extras(cfg)[field])
+    out = []
+    for v in values:
+        if not isinstance(v, str):
+            continue
+        v = v.strip(" 「」")
+        v = alias.get(v, v)
+        if v in known and v not in out:
+            out.append(v)
+    return out[:limit]
+
+
+def diy_cost(cfg, name):
+    return ((cfg.get("diy") or {}).get("list") or {}).get(name, "")
 
 
 def _dedupe(xs):

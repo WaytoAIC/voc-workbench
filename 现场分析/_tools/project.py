@@ -6,7 +6,7 @@
      "product": {"brand","name","title","parent"}, "skuMap": {"真实款式": "展示款式"}, "banned": ["品牌", "店名", 子 ASIN…]}
 - 种子 = 现场分析/_real/<real>/data.json（ss_pull 拉、tag.py 打标过的真实评论）；输出 = 现场分析/<alias>/data.json
 - 规则（全部确定性，同样的种子永远投出同样的结果）：
-    · 每条真实评论扩成 k 条变体：星级 / 标签 / 款式 / 送测 / 已验证 全部继承，英文原话、标题、中文意思由模型改写（互不相同、不含品牌型号、意思和事实不变）
+    · 每条真实评论扩成 k 条变体：星级 / 标签 / 凑合做法 / 人群 / 场景 / 款式 / 送测 / 已验证 全部继承，英文原话、标题、中文意思由模型改写（互不相同、不含品牌型号、意思和事实不变）
     · 日期整体平移 dateShiftDays 天，变体落在平移后的同一周内 → 每周条数 = 真实 × k，趋势形状不变
     · 真实款式按 skuMap（或内置规则：颜色 → 中文、片数 → 「N 片」）换成类目通用叫法
     · 产品信息用 private.product 的别名；评分 = 真实评分，评分数 = 真实 × k；类目排名、主图不投（可识别）
@@ -268,6 +268,10 @@ def main():
             row = {"star": int(r["star"]), "t": shift_t(r["t"], key, j), "sku": sku_alias(r.get("sku")), "vine": bool(r.get("vine")), "verified": bool(r.get("verified", True)),
                    "title": v["title"], "en": v["en"], "zh": v["zh"], "tags": list(r.get("tags") or []),
                    "tagger": f"project.py@{TODAY} ← {r.get('tagger') or '人工'}"}
+            if r.get("xtagger"):                                              # 凑合做法 / 人群 / 场景：和标签一样原样继承（改写不改事实）
+                for f in voccfg.EXTRA_FIELDS:
+                    row[f] = list(r.get(f) or [])
+                row["xtagger"] = f"project.py@{TODAY} ← {r['xtagger']}"
             if norm(row["en"]) in old_ids:
                 row["id"] = old_ids[norm(row["en"])]
             out_reviews.append(row)

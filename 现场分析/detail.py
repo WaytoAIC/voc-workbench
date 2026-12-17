@@ -4,6 +4,7 @@
 用法：python3 现场分析/detail.py <ASIN>        # 打印 JSON；serve.py 直接 import 调 build(asin)
 口径：
   - 只算非送测评论；条数、占比全部取 analyze.py 写进 calc / journey 的数，这里不重算（主题下钻按款式、退货窗口除外）。
+  - 好评里的「但是」（opps）= calc.opportunity 前 3；买家自己在补救（diy）= calc.diy；谁在买（who / where）= calc.segments。这里只配原话和行动卡。
   - 退货 / 换货 / 买家消息来自 data.json 的 events（import_events.py 导入，tag.py --events 打「读出来是」）；窗口 = 最近 30 天，以最新一条事件的日期为准。
   - 竞品 = voc.config.json competitors 里有 data.json 的；旅程的「竞品平均」= 各竞品该段满意度的平均。
 """
@@ -101,6 +102,39 @@ def build(asin, actions=None, own_asin=None):
         top_issues.append({"name": row["name"], "count": row["count"], "share": row["ofReviews"], "lowStar": row["lowStar"], "priority": row["priority"],
                            "owner": p.get("owner", ""), "fix": p.get("fix", ""), "stage": stage_of.get(row["name"], ""), "trend": _trend(monthly, row["name"]),
                            "hot": {"sku": h["sku"], "lift": h["lift"], "skuShare": h["skuShare"]} if h else None, "act": act_by_tag.get(row["name"])})
+
+    # 好评里的「但是」：按机会分，原话只取 4–5 星的
+    hi = [r for r in U if r.get("star", 0) >= 4]
+    opps, used_q = [], set()
+    for row in (calc.get("opportunity") or [])[:3]:
+        p = problems.get(row["name"], {})
+        # 原话：只说这一个问题的优先、短的优先，前面用过的不再用
+        cand = sorted([r for r in hi if row["name"] in r.get("tags", []) and r.get("en") and r["en"] not in used_q],
+                      key=lambda r: (sum(1 for t in r["tags"] if t in neg), len(r["en"])))
+        q = cand[0] if cand else None
+        if q:
+            used_q.add(q["en"])
+        opps.append({"name": row["name"], "count": row["count"], "hiCount": row["hiCount"], "hiShare": row["hiShare"], "opportunity": row["opportunity"],
+                     "owner": p.get("owner", ""), "quote": [q["en"], q.get("zh", ""), _src(q)] if q else None, "act": act_by_tag.get(row["name"])})
+
+    # 买家自己在补救：每个做法配一句原话（优先短的）
+    dy = calc.get("diy")
+    diy = None
+    if dy:
+        rows = []
+        for row in dy["rows"]:
+            hit = sorted([r for r in U if row["name"] in (r.get("diy") or []) and r.get("en")], key=lambda r: len(r["en"]))
+            q = hit[0] if hit else None
+            top = row["top"][0]["name"] if row.get("top") else ""
+            rows.append({**row, "quote": [q["en"], q.get("zh", ""), _src(q)] if q else None, "topTag": top, "actId": act_by_tag.get(top) if top else None})
+        diy = {**dy, "rows": rows}
+
+    # 谁在买、用在哪
+    sg = calc.get("segments") or {}
+    segs = None
+    if sg.get("who") or sg.get("where"):
+        segs = {"n": (sg.get("who") or sg.get("where"))["n"], "avgStarAll": (sg.get("who") or sg.get("where"))["avgStarAll"],
+                "who": sg.get("who"), "where": sg.get("where")}
 
     loves = []
     for t in sorted(pos, key=lambda t: -cnt.get(t, 0))[:3]:
@@ -202,7 +236,7 @@ def build(asin, actions=None, own_asin=None):
         "rating": pr.get("rating"), "ratings": pr.get("ratings"), "price": pr.get("price"), "variants": len(pr.get("variants") or []) or len(kid_list),
         "pulled": d.get("pulled") or {}, "n": N, "negShare": round(sum(1 for r in U if r.get("star", 5) <= 3) / N * 100, 1) if N else None,
         "summary": d.get("summary", ""), "insight": d.get("insight", ""), "check": calc.get("check"),
-        "topIssues": top_issues, "loves": loves, "vs": vs, "themes": themes, "kids": kid_list,
+        "topIssues": top_issues, "opps": opps, "diy": diy, "segments": segs, "loves": loves, "vs": vs, "themes": themes, "kids": kid_list,
         "journey": {"stages": stages, "hasComp": bool(comp_journeys), "gap": gap},
         "returns": returns,
         "changes": _json(DATA / asin / "changes.json"),                      # 「改动与效果」的周曲线 + 改动线（有这个文件才画周视图）

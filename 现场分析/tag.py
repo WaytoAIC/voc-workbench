@@ -4,6 +4,7 @@
   python3 现场分析/tag.py <ASIN>/data.json               # 增量：只处理没打过标的非送测评论
   python3 现场分析/tag.py <ASIN>/data.json --all         # 全部重打（覆盖已有 zh / tags）
   python3 现场分析/tag.py <ASIN>/data.json --dry-run     # 只算要处理多少条、调用几次，不调模型、不写文件
+  python3 现场分析/tag.py <ASIN>/data.json --extra       # 只给已打过标的评论补「凑合做法 / 人群 / 场景」三个字段，不动 zh 和 tags（口径加了这三个字段以后，老数据补一次）
   python3 现场分析/tag.py <ASIN>/data.json --events      # 读退货 / 换货 / 买家消息的备注（import_events.py 导入的 events），每条写一个一级标签到 real
   python3 现场分析/tag.py eval [--golden 路径] [--n 50]   # 用金标评测集重新打一遍，和金标比一致率（不碰任何 data.json）
   python3 现场分析/tag.py golden-build [--n 50] [--force] # 从已打标的竞品里抽样建金标集（只建一次；之后人工改金标文件）
@@ -21,6 +22,8 @@
   - 只处理非送测（vine=false）评论；一条评论 0–4 个标签，只能是 voc.config.json tags.neg / tags.pos 的一级词；
     模型写了别名会自动换成一级词，词表外的说法不会写进 tags，只在结尾汇总成「建议加进词表」。
   - 泛泛的夸 / 骂（「Awesome」「Not what I thought」）打「总体满意」/「总体不满」，保证覆盖率能算、能达线。
+  - 另外三个字段（词表在 voc.config.json 的 diy / segments）：diy = 买家自己动手补救了什么，who = 谁在用，where = 用在哪。
+    评论明确说了才打，没说就是空数组；不计入覆盖率。和打标签分两次调用（混在一起会拉低标签一致率）：新评论打完标签自动接着读；老评论用 --extra 补。
   - 每条写回 reviews[i].zh / tags，并记 reviews[i].tagger = "tag.py/<模型>@<日期>"；已有人工标签、没有 tagger 的评论默认不动。
   - 覆盖率口径和 analyze.py 一样：非送测评论里至少有 1 个标签的占比；低于 acceptance.tag_coverage_pct 时对空标签的评论自动补跑一轮。
   - 所有条数仍由 analyze.py 算；这里只写原料。跑完记得：python3 现场分析/analyze.py <ASIN>/data.json
@@ -132,6 +135,25 @@ def vocab_text():
     return block(CFG["tags"]["neg"]), block(CFG["tags"]["pos"])
 
 
+def extra_system_prompt(product):
+    """凑合做法 / 人群 / 场景：单独一次调用，不和打标签混在一起（混在一起会拉低标签一致率，2026-12-17 评测过）。"""
+    X = voccfg.extras(CFG)
+    H = {f: (voccfg._extra_block(CFG, f).get("hint") or "").strip() for f in voccfg.EXTRA_FIELDS}
+    hint = lambda f: f"\n   - {H[f]}" if H[f] else ""
+    name = " ".join(x for x in (product.get("brand"), product.get("name") or product.get("title")) if x)
+    return f"""你是电商评论阅读员（评论来自亚马逊或 TikTok Shop 商品卡，不一定是英文）。产品：{name or '（见评论）'}。品类背景：{CFG.get('product', '')}
+
+对每条评论填三个字段，都是数组。评论里明确说了才填，没说就填 []，不要推测；标题也要读。
+1. diy：买家为了让产品能用，自己动手补救了什么。只能从这几个里选（最多 2 个）：{' / '.join(X['diy'])}。
+   - 说「不用另外加胶」「没用钉子」这类反话不填；只是打算做、建议别人做、说的是以前用的别的产品，都不填。做了词表外的补救填词表里的最后一项。{hint('diy')}
+2. who：谁在用。只能从这几个里选（最多 2 个）：{' / '.join(X['who'])}。{hint('who')}
+3. where：用在哪。只能从这几个里选（最多 1 个）：{' / '.join(X['where'])}。{hint('where')}
+
+只输出 JSON，不要任何解释，格式：
+{{"items":[{{"i":0,"diy":[],"who":[],"where":[]}}, …]}}
+items 必须包含输入里的每一个 i。"""
+
+
 def system_prompt(product):
     neg, pos = vocab_text()
     name = " ".join(x for x in (product.get("brand"), product.get("name") or product.get("title")) if x)
@@ -219,11 +241,24 @@ def validate(items, want, neg, pos):
     return ok, bad, other
 
 
+def validate_extra(items, want):
+    """附加字段的校验：每条都要有三个数组；词表外的值丢掉。返回形状和 validate 一样。"""
+    ok, bad = {}, []
+    by_i = {it["i"]: it for it in (items if isinstance(items, list) else []) if isinstance(it, dict) and isinstance(it.get("i"), int)}
+    for i in want:
+        it = by_i.get(i)
+        if not it or any(not isinstance(it.get(f), (list, str)) for f in voccfg.EXTRA_FIELDS):      # 只有一个值时模型偶尔写成字符串，也收
+            bad.append(i)
+            continue
+        ok[i] = {f: voccfg.extra(CFG, f, it[f], 1 if f == "where" else 2) for f in voccfg.EXTRA_FIELDS}
+    return ok, bad, {}
+
+
 # ---------- 主流程 ----------
-def run_batches(rows, product, label):
-    """rows: [(i, review)]。返回 ({i: {zh, tags}}, 统计)。坏掉的条目最多再跑 2 轮。"""
+def run_batches(rows, product, label, extra=False):
+    """rows: [(i, review)]。返回 ({i: {zh, tags}}, 统计)；extra=True 时读的是附加字段，返回 {i: {diy, who, where}}。坏掉的条目最多再跑 2 轮。"""
     neg, pos, _ = voccfg.vocab(CFG)
-    system = system_prompt(product)
+    system = extra_system_prompt(product) if extra else system_prompt(product)
     results, other_all = {}, {}
     stat = {"calls": 0, "in": 0, "out": 0, "retried": 0}
     todo = list(rows)
@@ -241,7 +276,8 @@ def run_batches(rows, product, label):
                 data = parse_json(text)
             except (ValueError, json.JSONDecodeError):
                 data = {}
-            out = validate(data.get("items"), [i for i, _ in batch], neg, pos)
+            want = [i for i, _ in batch]
+            out = validate_extra(data.get("items"), want) if extra else validate(data.get("items"), want, neg, pos)
             if out[1]:                                   # 有没通过校验的：留一份原始回复
                 BAD.mkdir(parents=True, exist_ok=True)
                 f = BAD / f"{label}-{dt.datetime.now():%H%M%S}-{batch[0][0]}.txt"
@@ -265,6 +301,18 @@ def run_batches(rows, product, label):
     stat["failed"] = [i for i, _ in todo]
     stat["other"] = other_all
     return results, stat
+
+
+HAS_EXTRA = any(voccfg.extras(CFG).values())
+
+
+def put_extra(r, res, tagger):
+    """把三个附加字段写到一条评论上（空也写成 []，表示「读过了，没提」），并记是谁打的。"""
+    if not HAS_EXTRA:
+        return
+    for f in voccfg.EXTRA_FIELDS:
+        r[f] = list(res.get(f) or [])
+    r["xtagger"] = tagger
 
 
 def coverage(reviews):
@@ -307,6 +355,39 @@ def cmd_events(p, d):
     print(f"下一步：python3 {HERE / 'dashboard.py'} {p}   # 看板和产品页的退货块按 real 重算")
 
 
+def cmd_extra(p, d):
+    """只补三个附加字段：处理非送测、还没有 xtagger 的评论（加 --all 就全部重补）；zh / tags / tagger 一个字不动。"""
+    global CH
+    if not HAS_EXTRA:
+        sys.exit("voc.config.json 里没有 diy / segments 这两块，没有要补的字段")
+    rv = d["reviews"]
+    rows = [(i, r) for i, r in enumerate(rv) if not r.get("vine") and ("--all" in ARGS or not r.get("xtagger"))]
+    if MAXN:
+        rows = rows[:MAXN]
+    U = [r for r in rv if not r.get("vine")]
+    print(f"{p.parent.name}：非送测 {len(U)} 条，已补过 {sum(1 for r in U if r.get('xtagger'))} 条；本次要补 {len(rows)} 条，约 {-(-len(rows) // BATCH) if rows else 0} 次调用（每次 {BATCH} 条）")
+    if not rows or "--dry-run" in ARGS:
+        return
+    CH = channel()
+    print(f"模型：{CH['model']}  通道：{CH['api']} {CH['base']}")
+    t0 = time.time()
+    results, stat = run_batches(rows, d.get("product", {}), "补字段", extra=True)
+    tagger = f"tag.py/{CH['model']}@{TODAY}"
+    for i, res in results.items():
+        put_extra(rv[i], res, tagger)
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"完成：补了 {len(results)} 条，调用 {stat['calls']} 次（重打 {stat['retried']} 条），tokens 进 {stat['in']} 出 {stat['out']}，{time.time() - t0:.0f} 秒")
+    if stat["failed"]:
+        print(f"  ⚠ {len(stat['failed'])} 条三轮都没通过校验，没写：i = {stat['failed'][:20]}")
+    for f in voccfg.EXTRA_FIELDS:
+        c = {}
+        for r in U:
+            for v in r.get(f) or []:
+                c[v] = c.get(v, 0) + 1
+        print(f"  {voccfg.EXTRA_ZH[f]}：" + ("、".join(f"{k}×{v}" for k, v in sorted(c.items(), key=lambda kv: -kv[1])) or "没有评论提到"))
+    print(f"下一步：python3 {HERE / 'analyze.py'} {p}")
+
+
 def cmd_tag(path):
     global CH
     p = pathlib.Path(path).resolve()
@@ -318,6 +399,8 @@ def cmd_tag(path):
     if "--events" in ARGS:
         return cmd_events(p, d)
     rv = d["reviews"]
+    if "--extra" in ARGS:
+        return cmd_extra(p, d)
     if "--all" in ARGS:
         rows = [(i, r) for i, r in enumerate(rv) if not r.get("vine")]
     else:
@@ -352,6 +435,15 @@ def cmd_tag(path):
             stat[k] += st2[k]
         for k, v in st2["other"].items():
             stat["other"][k] = stat["other"].get(k, 0) + v
+    # 凑合做法 / 人群 / 场景：同一批评论再读一遍（单独的提示词）
+    if HAS_EXTRA:
+        xres, st3 = run_batches([(i, rv[i]) for i in results], d.get("product", {}), "补字段", extra=True)
+        for i, res in xres.items():
+            put_extra(rv[i], res, tagger)
+        for k in ("calls", "in", "out"):
+            stat[k] += st3[k]
+        if st3["failed"]:
+            sys.stderr.write(f"  ⚠ {len(st3['failed'])} 条的凑合做法 / 人群 / 场景没读出来，下次跑 --extra 会补\n")
     # tagsNeg / tagsPos：已有的保留，新用到的按词表顺序补上
     neg_order = [t for t in CFG["tags"]["neg"] if not t.startswith("_")]
     pos_order = [t for t in CFG["tags"]["pos"] if not t.startswith("_")]
@@ -442,7 +534,15 @@ def cmd_eval():
     rows = [(k, it) for k, it in enumerate(items)]
     t0 = time.time()
     res, stat = run_batches(rows, {"name": "stair treads"}, "评测")
+    xres = {}
+    if HAS_EXTRA and any(f in it for it in items for f in voccfg.EXTRA_FIELDS):
+        xres, st2 = run_batches(rows, {"name": "stair treads"}, "评测附加字段", extra=True)
+        for k_ in ("calls", "in", "out"):
+            stat[k_] += st2[k_]
     jac, exact, pol_ok, tp, fp, fn, rows_out = [], 0, 0, {}, {}, {}, []
+    xn = {f: 0 for f in voccfg.EXTRA_FIELDS}       # 金标里标过这个字段的条数
+    xok = {f: 0 for f in voccfg.EXTRA_FIELDS}      # 和金标完全一致的条数
+    xmiss = []
     for k, it in rows:
         got = set(res.get(k, {}).get("tags", []))
         gold = set(it["golden"])
@@ -457,7 +557,17 @@ def cmd_eval():
             fp[t] = fp.get(t, 0) + 1
         for t in gold - got:
             fn[t] = fn.get(t, 0) + 1
-        rows_out.append({"asin": it.get("asin"), "i": it.get("i"), "star": it["star"], "en": it["en"][:160], "golden": sorted(gold), "got": sorted(got), "jaccard": round(j, 2), "zh": res.get(k, {}).get("zh")})
+        row = {"asin": it.get("asin"), "i": it.get("i"), "star": it["star"], "en": it["en"][:160], "golden": sorted(gold), "got": sorted(got), "jaccard": round(j, 2), "zh": res.get(k, {}).get("zh")}
+        for f in voccfg.EXTRA_FIELDS:
+            if f not in it:                          # 这条金标还没标这个字段：不算
+                continue
+            want, have = sorted(voccfg.extra(CFG, f, it[f])), sorted(xres.get(k, {}).get(f) or [])
+            xn[f] += 1
+            xok[f] += want == have
+            row[f] = {"golden": want, "got": have}
+            if want != have:
+                xmiss.append((f, it["star"], it["en"][:70], want, have))
+        rows_out.append(row)
     n = len(rows)
     mj, ex, pp = round(sum(jac) / n, 3), round(exact / n * 100, 1), round(pol_ok / n * 100, 1)
     tags = sorted(set(tp) | set(fp) | set(fn), key=lambda t: -(tp.get(t, 0) + fn.get(t, 0)))
@@ -469,12 +579,18 @@ def cmd_eval():
                         "precision": None if P is None else round(P * 100), "recall": None if R is None else round(R * 100)})
     acc = CFG.get("acceptance", {})
     line_j, line_p = acc.get("eval_jaccard", 0.6), acc.get("eval_polarity_pct", 90)
-    verdict = "通过" if mj >= line_j and pp >= line_p else "不通过"
+    line_x = acc.get("eval_extra_pct", 80)
+    xpct = {f: round(xok[f] / xn[f] * 100, 1) for f in voccfg.EXTRA_FIELDS if xn[f]}
+    verdict = "通过" if mj >= line_j and pp >= line_p and all(v >= line_x for v in xpct.values()) else "不通过"
     out = g.parent / f"eval-{TODAY}.json"
     out.write_text(json.dumps({"date": TODAY, "model": CH["model"], "api": CH["api"], "base": CH["base"], "n": n, "jaccard": mj, "exact_pct": ex, "polarity_pct": pp,
-                               "verdict": verdict, "lines": {"jaccard": line_j, "polarity_pct": line_p}, "usage": {k: stat[k] for k in ("calls", "in", "out")},
+                               "verdict": verdict, "lines": {"jaccard": line_j, "polarity_pct": line_p, "extra_pct": line_x}, "extra_pct": xpct, "usage": {k: stat[k] for k in ("calls", "in", "out")},
                                "per_tag": per_tag, "rows": rows_out}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"一致率：Jaccard {mj}（线 {line_j}）  完全一致 {ex}%  好坏方向一致 {pp}%（线 {line_p}%）→ {verdict}；调用 {stat['calls']} 次，tokens 进 {stat['in']} 出 {stat['out']}，{time.time() - t0:.0f} 秒")
+    if xpct:
+        print("附加字段和金标完全一致：" + "  ".join(f"{voccfg.EXTRA_ZH[f]} {v}%（{xok[f]}/{xn[f]}）" for f, v in xpct.items()) + f"（线 {line_x}%）")
+        for f, star, en, want, have in xmiss[:8]:
+            print(f"  [{voccfg.EXTRA_ZH[f]} {star}★] {en}…  金标 {want}  模型 {have}")
     worst = [r for r in per_tag if r["gold"] >= 3 and (r["recall"] or 0) < 60]
     if worst:
         print("召回低的标签（金标 ≥ 3 次、召回 < 60%）：" + "、".join(f"{r['tag']} 召回 {r['recall']}%（漏 {r['fn']}）" for r in worst))

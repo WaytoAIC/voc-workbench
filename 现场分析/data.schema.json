@@ -124,6 +124,31 @@
      "tagger": {
       "type": "string",
       "description": "tag.py 写：tag.py/<模型>@<日期>"
+     },
+     "diy": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "凑合做法：买家自己动手补救了什么（voc.config.json diy.list），没提就是空数组"
+     },
+     "who": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "人群：谁在用（voc.config.json segments.who.list），没提就是空数组"
+     },
+     "where": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "场景：用在哪（voc.config.json segments.where.list）；默认场景不打"
+     },
+     "xtagger": {
+      "type": "string",
+      "description": "diy / who / where 是谁读的：tag.py/<模型>@<日期>；有这个字段 = 这条评论读过这三样"
      }
     }
    }

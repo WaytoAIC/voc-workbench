@@ -6,6 +6,7 @@
 #   voc2 lines                 列出品线
 #   voc2 calc <品线>           重算：补清单 → 内容侧 → 分析 → 结论 → 平台对比 → 看板 → 报告（不花取数额度；内容侧要调打标模型）
 #   voc2 tag <品线>            给新评论打标（智谱订阅通道；没有 key 就走本机 Hermes 网关）
+#   voc2 tag <品线> --extra    给老评论补「凑合做法 / 人群 / 场景」三个字段（不动已有标签；新评论打标时会自动读），补完跑 voc2 calc
 #   voc2 pull <品线>           增量拉评论：TikTok 走 FastMoss（1 页 10 条 = 1 点），亚马逊走卖家精灵（100 条 = 5 单位）。会先报预计花费，等你回 y
 #   voc2 content <品线>        拉内容侧：带货视频榜（FastMoss，已有不重拉）+ 视频评论（TikHub，约 $0.001 一次）。口播脚本默认不拉
 #   voc2 import <品线> <评论表.csv> <商品编号> [平台] [中文名]   不花钱：把任何平台导出的评论表并进来，自动打标、重算
@@ -73,7 +74,10 @@ case "$CMD" in
   log) tail -40 "$LOG" ;;
   lines) $PY -c "import json; [print(l['id'], l['name'], l['dir'], '平台:'+'/'.join(l.get('platforms',[]))) for l in json.load(open('lines.json',encoding='utf-8'))['lines']]" ;;
   calc) use_line "$@"; llm_env; $PY 现场分析/pipeline.py "$DIR" "${@:2}" ;;
-  tag) use_line "$@"; tag_all ;;
+  tag) use_line "$@"
+    if [ "${2:-}" = "--extra" ]; then llm_env
+      for f in "$VOC_DATA_DIR"/*/data.json; do $PY 现场分析/tag.py "$f" --extra --workers 2 2>&1 | grep -vE "^模型|^下一步"; done
+    else tag_all; fi ;;
   pull)
     use_line "$@"
     NTK=$($PY -c "import json,os; print(len(json.load(open(os.path.dirname(os.environ['VOC_CONFIG'])+'/tk_products.json',encoding='utf-8'))['products']))" 2>/dev/null || echo 0)

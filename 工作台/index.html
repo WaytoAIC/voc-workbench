@@ -662,6 +662,11 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
               <div class="panel"><h2>用户最喜欢的 3 点</h2><p class="sub">可以直接用在主图和五点里</p><div class="love" id="loves"></div></div>
               <div class="panel"><h2>和竞品比</h2><p class="sub">评分</p><div class="vs" id="vsRating"></div><p class="sub" id="vsStickySub"></p><div class="vs" id="vsSticky"></div></div>
             </div>
+            <div class="row3">
+              <div class="panel"><div><h2>好评里的「但是」</h2><p class="sub">给了 4–5 星还在说的事。大家都在忍，谁先解决谁多一个卖点</p></div><div id="oppList"></div></div>
+              <div class="panel"><div><h2>买家自己在补救</h2><p class="sub" id="diySub">买家为了能用，自己多做了什么</p></div><div id="diyList"></div></div>
+              <div class="panel"><div><h2>谁在买、用在哪</h2><p class="sub" id="segSub">评论里说了自己是谁的人</p></div><div id="segList"></div></div>
+            </div>
           </div>
         </div>
 
@@ -1547,11 +1552,33 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
     const lv=$('#loves'); lv.innerHTML='';
     if(!d.loves.length) lv.innerHTML=EMPTY('好评归类', d.n?'评论里没有打出好评标签':NOTE.reviews);
     d.loves.forEach(l=>lv.appendChild(el('div',{},`<b>${esc(l.name)} <span class="hint">· ${l.count} 人提到</span></b>${l.quote?`<span class="en">“${esc(l.quote[0])}”</span>`:''}${l.use?`<span class="hint">${esc(l.use)}</span>`:''}`)));
+    drawOpps(d);
     const vr=$('#vsRating'), vsk=$('#vsSticky'); vr.innerHTML=''; vsk.innerHTML=''; $('#vsStickySub').textContent='';
     if(!d.vs){ vr.innerHTML=EMPTY('竞品对比', d.own?NOTE.compare:'竞品页不和别人比；到自家产品页看'); return; }
     const bar=(box,rows,lo,hi,pct)=>rows.forEach(r=>{ if(r.v==null) return; box.appendChild(el('div',{class:'vsrow'+(r.me?' me':'')},`<span>${esc(r.me&&!BUILTIN?OWN_LABEL:r.name)}</span><span class="vsbar"><i style="width:${Math.max(0,Math.min((r.v-lo)/(hi-lo)*100,100))}%;${r.me&&pct?'background:var(--bad)':''}"></i></span><span class="num">${r.v}${pct?'%':''}</span>`)); });
     bar(vr,d.vs.ratings,3.5,5,false);
     if(d.vs.shares.length){ $('#vsStickySub').textContent=`差评里说「${d.vs.topTag}」的比例`; bar(vsk,d.vs.shares,0,Math.max(10,...d.vs.shares.map(r=>r.v||0)),true); }
+  }
+  /* 好评里的「但是」、买家自己在补救、谁在买：数据来自 detail.py 的 opps / diy / segments */
+  function drawOpps(d){
+    const NOTE_X='给评论补上「凑合做法 / 人群 / 场景」：跑一次 voc2 tag 品线 --extra，再跑 voc2 calc 品线';
+    const actBtn=(id,q)=>id?`<button class="btn sm primary" type="button" data-act="${id}">看行动</button>`:`<button class="btn sm" type="button" data-q="${esc(q)}">起草行动</button>`;
+    const ol=$('#oppList'); ol.innerHTML='';
+    if(!(d.opps||[]).length) ol.innerHTML=EMPTY('好评里的抱怨', d.n?'4–5 星的评论里，没有哪个问题被 3 个人以上提到':NOTE.reviews);
+    (d.opps||[]).forEach((o,i)=>ol.appendChild(el('div',{class:'issue'},`<span class="rank">${i+1}</span><div><b>${esc(o.name)}</b><p>${o.count} 人提到，其中 ${o.hiCount} 人仍给了 4–5 星（${o.hiShare}%）${o.owner?` · 该谁改：${esc(o.owner)}`:''}</p>${o.quote?`<p class="hint">“${esc(o.quote[1]||o.quote[0])}” ${esc(o.quote[2]||'')}</p>`:''}</div>${actBtn(o.act,`「${o.name}」有 ${o.hiCount} 个人给了好评还在提，怎么把它做成卖点？帮我起草一条行动`)}`)));
+    const dl=$('#diyList'), ds=$('#diySub'), y=d.diy; dl.innerHTML='';
+    if(!y){ ds.textContent='买家为了能用，自己多做了什么'; dl.innerHTML=EMPTY('这项数据',NOTE_X); }
+    else if(!y.rows.length){ ds.textContent=`读了 ${fmtN(y.n)} 条评论`; dl.innerHTML=EMPTY('买家自己补救的说法','评论里没人提到自己另外动了手'); }
+    else{ ds.innerHTML=`<b class="num">${y.people}</b> 人自己动了手才用得上（占 ${y.share}%），其中 ${y.hiShare}% 仍给了 4–5 星`;
+      y.rows.forEach((r,i)=>dl.appendChild(el('div',{class:'issue'},`<span class="rank">${i+1}</span><div><b>${esc(r.name)} <span class="chip ${r.cost==='说不清'?'plain':'warn'}">${esc(r.cost||'')}</span></b><p>${r.count} 人（${r.share}%）${r.topTag?` · 为了解决「${esc(r.topTag)}」`:''}</p>${r.quote?`<p class="hint">“${esc(r.quote[1]||r.quote[0])}” ${esc(r.quote[2]||'')}</p>`:''}</div>${r.act?actBtn(r.actId,`有 ${r.count} 个买家自己「${r.name}」才用得上，能不能把它做成标配？帮我起草一条行动`):''}`))); }
+    const sl=$('#segList'), ss=$('#segSub'), g=d.segments; sl.innerHTML='';
+    if(!g||!g.who){ ss.textContent='评论里说了自己是谁的人'; sl.innerHTML=EMPTY('这项数据',NOTE_X); return; }
+    const w=g.who, h=g.where||{rows:[],hot:[]};
+    ss.textContent=`${fmtN(w.n)} 条评论里，${w.said} 条说了自己是谁（${w.saidShare}%）；全部评论平均 ${w.avgStarAll}★`;
+    const rowsOf=(x)=>x.rows.map(r=>{ const low=!r.small&&r.avgStar<=w.avgStarAll-0.3; return `<tr><td>${esc(r.name)}${r.small?' <span class="hint">样本少</span>':''}</td><td class="n num">${r.n}</td><td class="n num"${low?' style="color:var(--bad);font-weight:700"':''}>${r.avgStar}★</td><td>${r.top.length?esc(r.top[0].name)+` <span class="hint">${r.top[0].count} 人</span>`:'<span class="hint">没人抱怨</span>'}</td></tr>`; }).join('');
+    if(!w.rows.length&&!h.rows.length){ sl.innerHTML=EMPTY('人群信息','评论里没人说自己是谁、用在哪'); return; }
+    sl.innerHTML=`<table class="subterms"><thead><tr><th>谁在买</th><th class="n">条数</th><th class="n">平均星级</th><th>最常抱怨</th></tr></thead><tbody>${rowsOf(w)||'<tr><td colspan="4" class="hint">没人说自己是谁</td></tr>'}</tbody>${h.rows.length?`<thead><tr><th>用在哪</th><th class="n">条数</th><th class="n">平均星级</th><th>最常抱怨</th></tr></thead><tbody>${rowsOf(h)}</tbody>`:''}</table>`
+      +[...w.hot,...(h.hot||[])].slice(0,3).map(x=>`<p class="sub"><span class="chip bad">集中</span> 「${esc(x.seg)}」里 ${x.segShare}% 的人在说「${esc(x.name)}」，全部评论是 ${x.allShare}%（${x.lift} 倍）</p>`).join('');
   }
   /* 用户在说什么 */
   function drawFilters(d){
@@ -1999,7 +2026,7 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
     const d=p.asin?await loadDetail(p.asin):null;
     if(curProd!==id) return;
     const note=$('#pNote');
-    ['#pSummary','#topIssues','#loves','#vsRating','#vsSticky','#themes','#themeDetail','#cloud','#journey','#stages','#retKpis','#retPlatform','#retReal','#exList','#retSku','#retRecent','#topics','#results','#polFilter','#kidFilter','#contentBox','#xplat'].forEach(i=>{ const n=$(i); if(n) n.innerHTML=''; });
+    ['#pSummary','#topIssues','#loves','#oppList','#diyList','#segList','#vsRating','#vsSticky','#themes','#themeDetail','#cloud','#journey','#stages','#retKpis','#retPlatform','#retReal','#exList','#retSku','#retRecent','#topics','#results','#polFilter','#kidFilter','#contentBox','#xplat'].forEach(i=>{ const n=$(i); if(n) n.innerHTML=''; });
     if(!d||!d.exists){ note.hidden=false; note.innerHTML=`<span class="chip plain">还没分析</span>${p.asin?`${esc(p.asin)} 还没有分析数据：到「我的产品」点「+ 添加产品」粘贴它，让 VOC Agent 跑一遍；或在终端用 import_reviews.py 导入评论表`:'这一行没有 ASIN'}${d&&d.error?`<span class="hint"> · ${esc(d.error)}</span>`:''}`;
       $('#retInsight').hidden=true; $('#pSummary').innerHTML=EMPTY('分析数据',NOTE.reviews); OPENING=false; return; }
     note.hidden=d.own; if(!d.own) note.innerHTML=`<span class="chip plain">竞品</span>这是竞品的${d.platform==='tiktok'?' TikTok 商品卡':'亚马逊'}评论分析，退货和买家消息拿不到。${d.report?`<button class="link" type="button" data-go="url:/report/${d.asin}">打开一页式报告 ↗</button>`:''}`;
