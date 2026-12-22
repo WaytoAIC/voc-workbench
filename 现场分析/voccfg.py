@@ -37,14 +37,25 @@ def find(start=None):
 
 
 def data_dir(start=None):
-    """每个 ASIN 的分析目录（<ASIN>/data.json、报告.html、dashboard.json、timeline.json、runs.jsonl 都在这）。
-    环境变量 VOC_DATA_DIR 优先；否则看口径文件所在的项目根：有 现场分析/ 就是它（本地源仓），没有就是 voc-reports/（公开版）。
-    用的是样例口径（skill/voc.config.example.json）时，项目根 = skill/ 的上一级。所有脚本都从这里取，别各写各的默认值。"""
+    """每个 ASIN 的分析目录（<ASIN>/data.json、报告.html、dashboard.json、timeline.json、runs.jsonl 都在这），返回绝对路径。按顺序：
+      1. 环境变量 VOC_DATA_DIR；
+      2. 口径文件所在的项目根：有 现场分析/ 就是它，没有就是 voc-reports/。用的是样例口径（skill/voc.config.example.json）时，项目根 = skill/ 的上一级；
+      3. 只装了技能（旁边没有 workbench/）又没建 voc.config.json：当前目录的 voc-reports/，不写到技能目录旁边。
+         以前的版本写在技能目录旁边；那里有产品数据、当前目录的 voc-reports/ 里还没有时，接着用旧的，并提醒怎么挪。
+    所有脚本都从这里取，别各写各的默认值。"""
     env = os.environ.get("VOC_DATA_DIR")
     if env:
-        return pathlib.Path(env).expanduser()
+        return pathlib.Path(env).expanduser().resolve()
     p = find(start)
-    root = p.parent.parent if p.name == "voc.config.example.json" else p.parent
+    sample = p.name == "voc.config.example.json"
+    root = p.parent.parent if sample else p.parent
+    if sample and not os.environ.get("VOC_CONFIG") and not (root / "workbench" / "voccfg.py").exists():
+        here, old = pathlib.Path.cwd() / "voc-reports", root / "voc-reports"
+        if here == old or not any(old.glob("*/data.json")):
+            return here
+        use = here if any(here.glob("*/data.json")) else old
+        sys.stderr.write(f"⚠ 旧位置 {old} 里还有产品数据，这次用的是 {use}；想放在一起，把旧位置里的东西都挪进 {here}\n")
+        return use
     local = root / "现场分析"
     return local if local.exists() else root / "voc-reports"
 

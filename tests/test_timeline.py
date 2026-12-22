@@ -114,6 +114,15 @@ class TimelineTest(unittest.TestCase):
         self.assertIn("时间线", r.stdout)
         self.assertEqual(len(out["events"]), sum(out["kinds"].values()))
 
+    def test_two_eval_files_sorted_by_date(self):
+        """评测文件不止一份时按日期排，功能卡取最新那份（以前拿字典比大小会报错）。"""
+        (self.data / "_eval" / "eval-2026-12-17.json").write_text(json.dumps(dict(EVAL, date="2026-12-17", jaccard=0.7, polarity_pct=88)), encoding="utf-8")
+        out = self.collect()
+        self.assertEqual([e["date"] for e in out["events"] if e["kind"] == "评测"], ["2026-12-17", "2026-11-07"])
+        tag = next(x for x in out["features"] if x["key"] == "tag")
+        self.assertEqual(tag["last"], "2026-12-17")
+        self.assertEqual(dict(tag["value"])["金标 Jaccard"], "0.7（方向一致 88%）")
+
     def test_empty_workspace(self):
         """什么都没有也不报错：零事件、功能卡全是 plain。"""
         empty = T.tmpdir("timeline-empty")

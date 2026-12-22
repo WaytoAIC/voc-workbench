@@ -6,8 +6,9 @@
   python3 现场分析/tag.py <ASIN>/data.json --dry-run     # 只算要处理多少条、调用几次，不调模型、不写文件
   python3 现场分析/tag.py <ASIN>/data.json --extra       # 只给已打过标的评论补「凑合做法 / 人群 / 场景」三个字段，不动 zh 和 tags（口径加了这三个字段以后，老数据补一次）
   python3 现场分析/tag.py <ASIN>/data.json --events      # 读退货 / 换货 / 买家消息的备注（import_events.py 导入的 events），每条写一个一级标签到 real
-  python3 现场分析/tag.py eval [--golden 路径] [--n 50]   # 用金标评测集重新打一遍，和金标比一致率（不碰任何 data.json）
-  python3 现场分析/tag.py golden-build [--n 50] [--force] # 从已打标的竞品里抽样建金标集（只建一次；之后人工改金标文件）
+  python3 现场分析/tag.py eval                           # 用金标评测集重新打一遍，和金标比一致率（不碰任何 data.json）；结果进时间线
+  python3 现场分析/tag.py eval --n 10                    # 只打前 10 条，或 --golden 换一份金标：算试跑，另存一份，不盖当天的正式结果、不进时间线
+  python3 现场分析/tag.py golden-build [--n 50] [--force] # 从数据目录里已打标的竞品抽样建金标集（只建一次；之后人工改金标文件）
   通用选项：--batch 20（每次调用几条）  --workers 4（并行）  --max N（最多处理几条）  --model 名字
 
 模型通道（环境变量，按顺序找）：
@@ -56,9 +57,10 @@ BATCH = int(opt("--batch", 20))
 WORKERS = int(opt("--workers", 4))
 MAXN = int(opt("--max", 0))
 TODAY = dt.date.today().isoformat()
+DATA = voccfg.data_dir(HERE)            # 每个产品的 data.json、评测结果都在这
 LINE = CFG.get("acceptance", {}).get("tag_coverage_pct", 95)
 GENERIC_POS, GENERIC_NEG = "总体满意", "总体不满"
-BAD = HERE / "_eval" / "bad"            # 没通过校验的原始回复（不进 git）
+BAD = DATA / "_eval" / "bad"            # 没通过校验的原始回复（不进 git）
 
 
 # ---------- 模型通道 ----------
@@ -484,13 +486,13 @@ def polarity(tags, neg, pos):
 
 def cmd_golden_build():
     n = int(opt("--n", 50))
-    out = golden_path()
+    out = pathlib.Path(opt("--golden") or HERE / "_eval" / "golden.json").resolve()      # 自带的样例金标（examples/golden.json）不动
     if out.exists() and "--force" not in ARGS:
         sys.exit(f"{out} 已存在：金标集建一次就够，之后人工改它；要重建加 --force")
     asins = list(CFG.get("competitors", []))
     pool = []
     for a in asins:
-        f = HERE / a / "data.json"
+        f = DATA / a / "data.json"
         if not f.exists():
             continue
         d = json.loads(f.read_text(encoding="utf-8"))
@@ -499,7 +501,7 @@ def cmd_golden_build():
             if not r.get("vine") and r.get("tags") and len(r.get("en") or "") >= 20:
                 pool.append({"asin": a, "i": i, "star": r["star"], "title": r.get("title", ""), "en": r["en"], "golden": list(r["tags"])})
     if not pool:
-        sys.exit("竞品目录里没有已打标的评论可抽")
+        sys.exit(f"{DATA} 里没有已打标的竞品评论可抽")
     random.seed(20261107)
     by_star = {}
     for x in pool:
@@ -582,7 +584,9 @@ def cmd_eval():
     line_x = acc.get("eval_extra_pct", 80)
     xpct = {f: round(xok[f] / xn[f] * 100, 1) for f in voccfg.EXTRA_FIELDS if xn[f]}
     verdict = "通过" if mj >= line_j and pp >= line_p and all(v >= line_x for v in xpct.values()) else "不通过"
-    out = g.parent / f"eval-{TODAY}.json"
+    trial = "--golden" in ARGS or "--n" in ARGS                     # 只跑几条或换了金标：分数没法和正式的比，另起名字
+    out = DATA / "_eval" / (f"试跑-{dt.datetime.now():%Y-%m-%d-%H%M%S}.json" if trial else f"eval-{TODAY}.json")     # 时间线只读 eval-*.json
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"date": TODAY, "model": CH["model"], "api": CH["api"], "base": CH["base"], "n": n, "jaccard": mj, "exact_pct": ex, "polarity_pct": pp,
                                "verdict": verdict, "lines": {"jaccard": line_j, "polarity_pct": line_p, "extra_pct": line_x}, "extra_pct": xpct, "usage": {k: stat[k] for k in ("calls", "in", "out")},
                                "per_tag": per_tag, "rows": rows_out}, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -601,7 +605,7 @@ def cmd_eval():
     print("差得最远的几条：")
     for r in bad:
         print(f"  [{r['star']}★ J={r['jaccard']}] {r['en'][:70]}…\n      金标 {r['golden']}\n      模型 {r['got']}")
-    print(f"明细：{out}")
+    print(f"明细：{out}" + ("（带了 --golden 或 --n，算试跑：不盖当天的正式结果，也不进时间线）" if trial else ""))
     if stat["other"]:
         print("词表外说法：" + "、".join(f"{k}×{v}" for k, v in sorted(stat["other"].items(), key=lambda kv: -kv[1])[:8]))
 

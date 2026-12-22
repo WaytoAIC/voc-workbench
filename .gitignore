@@ -37,6 +37,18 @@ chrome-profile/
 工作台/sent.log
 品线/*/数据/runs.jsonl
 品线/*/数据/weekly_draft.md
+品线/*/数据/_runs/
+# 接口原始返回、站外采集原文（里面有评论人的名字）
+品线/*/数据/**/*.raw.json
+品线/*/数据/**/*.raw.json.error
+品线/*/数据/**/offsite/raw.json
+品线/*/数据/**/offsite/parts/
+# 真实店铺数据、模型没过校验的原始回复、和飞书往来的中间文件
+品线/*/数据/_real/
+品线/*/数据/_eval/bad/
+品线/*/数据/_events_rows.json
+品线/*/数据/_events_pull.ndjson
+品线/*/数据/_actions_pull.ndjson
 *.manifest.json
 工作台/serve.log
 现场分析/_eval/bad/

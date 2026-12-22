@@ -112,7 +112,18 @@ def load_local():
     return json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"asOf": None, "actions": []}
 
 
+def cards():
+    """本地镜像里的卡，没有就去飞书拉；本地没有、飞书也没接，就是还没用上行动卡，说一声正常退出。"""
+    acts = load_local().get("actions")
+    if not acts and not (BASE and TABLE):
+        print("还没有行动卡")
+        sys.exit(0)
+    return acts or pull()
+
+
 def pull():
+    if not BASE or not TABLE:
+        sys.exit("voc.config.json 的 feishu.base / feishu.tables.actions 没填")
     tmp = DATA_DIR / "_actions_pull.ndjson"
     r = subprocess.run([LARK, "base", "+record-list", "--as", "bot", "--base-token", BASE, "--table-id", TABLE,
                         "--format", "ndjson", "--output", str(tmp), "--overwrite"], capture_output=True, text=True, env=ENV, cwd=HERE)
@@ -152,7 +163,7 @@ def share_between(U, tag, lo, hi):
 
 
 def readback(write=False):
-    acts = load_local().get("actions") or pull()
+    acts = cards()
     weeks = int(A.get("default_verify_weeks", 6))
     minn = int(A.get("min_reviews_for_judgement", 5))
     updates, lines = {}, []
@@ -195,7 +206,7 @@ def readback(write=False):
 
 
 def check(draft=False):
-    acts = load_local().get("actions") or pull()
+    acts = cards()
     rules = A.get("stuck_rules") or {}
     stuck = {k: [] for k in rules}
     nexts = " ".join((a.get("next") or "") + (a.get("review") or "") for a in acts)
@@ -216,14 +227,15 @@ def check(draft=False):
     print("\n".join(out))
     if draft:
         msg = "**行动项巡检**\n" + "\n".join(out[1:] or ["- 本周没有卡住的行动"]) + "\n请负责人在飞书「行动项跟踪」里处理。"
-        (HERE / "actions_check.md").write_text(msg, encoding="utf-8")
-        print(f"群消息草稿 → {HERE / 'actions_check.md'}（不会自动发）")
+        DATA_DIR.mkdir(parents=True, exist_ok=True)
+        (DATA_DIR / "actions_check.md").write_text(msg, encoding="utf-8")   # 和 weekly.py 第 7 步读的是同一个目录
+        print(f"群消息草稿 → {DATA_DIR / 'actions_check.md'}（不会自动发）")
     return stuck
 
 
 def timeline():
     data = load_local()
-    acts = data.get("actions") or pull()
+    acts = cards()
     n = 0
     for a in acts:
         a.pop("series", None)

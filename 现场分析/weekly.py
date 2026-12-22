@@ -6,15 +6,16 @@
              演示数据、还没分析过的 ASIN 不拉；自家开了脱敏投影（own.projection.enabled）时拉的是真实 ASIN，落 现场分析/_real/（不进仓）
   2 打标签   tag.py 只补新评论；自家 events 里还没读过的备注跑 tag.py --events（模型通道见 tag.py）；投影模式下打的是真实数据
   2.5 投影   own.projection.enabled 时跑 _tools/project.py --check：真实数据 → 别名 data.json（原话改写、等比扩增、日期平移），核对分布与出口扫描
-  3 算数     有新东西的竞品各跑 analyze.py；自家 analyze.py --vs 全部竞品；render.py 报告；dashboard.py 看板；--export 顺手重建离线版
+  3 算数     有新东西的竞品各跑 analyze.py；自家 analyze.py --vs 全部竞品；render.py 报告；dashboard.py 看板（只装了技能时没有它，跳过）；--export 顺手重建离线版
   4 行动卡   actions.py pull → readback（只打印；weekly.readback_write=true 才写回飞书的两个 AI 字段）→ check --draft
   5 入飞书   新评论 / 新事件写进「VOC 事件明细」（_tools/events_to_feishu.py）
   6 群草稿   现场分析/weekly_draft.md：本周新声音、最大问题变化、退货、卡住的行动。不自动发：工作台设置页「发到群」点了才发
-  7 留痕     timeline.py 重算项目时间线（工作台「资产库」页）；本周周报存 现场分析/_history/周报-<日期>.md（进 git）；
+  7 留痕     timeline.py 重算项目时间线（工作台「资产库」页）；本周周报存 现场分析/_history/周报-<日期>.md；
              weekly.commit=true 时把这次运转改动的数据、看板、行动卡、时间线、周报 commit 进仓（只 add 这几个路径，落款 weekly.commit_sign，默认 @Hermes；
-             环境变量 VOC_COMMIT_SIGN 可改；--no-commit 跳过）。仓库历史就是项目时间线，资产随每周运转自动沉淀。
+             环境变量 VOC_COMMIT_SIGN 可改；--no-commit 跳过）。数据目录在 .gitignore 里（公开版默认就是）、或者不在 git 仓里时不提交，
+             终端和最后「完成」那行会写明原因。
 口径：voc.config.json 的 weekly 段（pages / detail / competitors / feishu / readback_write / export / schedule / commit / commit_sign）。
-数据目录：VOC_DATA_DIR（默认 现场分析/；公开版默认 <项目根>/voc-reports，见 voccfg.data_dir）。
+数据目录：VOC_DATA_DIR（默认 现场分析/；公开版默认 <项目根>/voc-reports，只装了技能时是当前目录的 voc-reports，见 voccfg.data_dir）。
 --dry-run：不调卖家精灵、不调模型、不写飞书，只走本地算数和草稿，看流程通不通。
 每次的完整输出在 现场分析/_runs/weekly-<时间>.log。
 """
@@ -31,6 +32,12 @@ sys.path.insert(0, str(HERE))
 import voccfg  # noqa: E402
 
 ARGS = sys.argv[1:]
+FLAGS = {"--dry-run", "--no-pull", "--no-tag", "--no-actions", "--no-feishu", "--no-commit", "--export", "--asin", "--pages"}
+if {"-h", "--help"} & set(ARGS):
+    sys.exit(print(__doc__))
+_bad = [a for i, a in enumerate(ARGS) if a not in FLAGS and (i == 0 or ARGS[i - 1] not in ("--asin", "--pages"))]
+if _bad:                                                                      # 打错一个字就真跑：会花额度、写飞书、提交
+    sys.exit(f"不认识的参数：{' '.join(_bad)}。没有开跑；说明看 weekly.py --help")
 CFG = voccfg.load(HERE)
 W = {"pages": 3, "detail": True, "competitors": True, "feishu": True, "readback_write": False, "export": False, "commit": True, "commit_sign": "@Hermes",
      **{k: v for k, v in (CFG.get("weekly") or {}).items() if not k.startswith("_")}}
@@ -46,8 +53,10 @@ TOOLS = HERE / "_tools" if (HERE / "_tools").exists() else HERE            # 本
 ROOT = HERE.parent
 DATA = voccfg.data_dir(HERE)                                                  # VOC_DATA_DIR，否则 现场分析/（本地）或 voc-reports/（公开版）
 os.environ["VOC_DATA_DIR"] = str(DATA)                                        # 子脚本（ss_pull / actions / events_to_feishu / serve）用同一个数据目录
+os.environ["VOC_CONFIG"] = CFG["_path"]                                       # 也用同一份口径：它们在 ROOT 里跑，自己去找会找成样例。放在 data_dir 后面，因为它要看这个变量原来设没设
 WB = next((p for p in (ROOT / "工作台", ROOT / "workbench") if p.exists()), ROOT / "工作台")
 SS_PULL = next((p for p in (TOOLS / "ss_pull.py", WB / "ss_pull.py") if p.exists()), TOOLS / "ss_pull.py")
+DASH = next((p for p in (HERE / "dashboard.py", WB / "dashboard.py") if p.exists()), None)   # 只装了技能时没有
 REAL_DATA = DATA / "_real"                                                    # 投影模式：真实自家数据目录
 REAL = None
 if PROJ:
@@ -249,11 +258,14 @@ def s_calc():
         else:
             run([PY, HERE / "render.py", DATA / OWN / "data.json"])
             res["rendered"].append(OWN)
-        dash = next((p for p in (HERE / "dashboard.py", WB / "dashboard.py") if p.exists()), HERE / "dashboard.py")
-        rc, _ = run([PY, dash, DATA / OWN / "data.json", *(["--vs", *[DATA / a / "data.json" for a in comps]] if comps else [])])
-        res["dashboard"] = rc == 0
-        if rc:
-            res["ok"], res["error"] = False, f"dashboard.py 退出码 {rc}"
+        if DASH:
+            rc, _ = run([PY, DASH, DATA / OWN / "data.json", *(["--vs", *[DATA / a / "data.json" for a in comps]] if comps else [])])
+            res["dashboard"] = rc == 0
+            if rc:
+                res["ok"], res["error"] = False, f"dashboard.py 退出码 {rc}"
+        else:
+            res["note"] = "没有 dashboard.py，跳过看板（只装了技能时没有它，要看板得用完整仓库）"
+            log("  " + res["note"])
         chg = HERE / "_demo" / "build_changes.py"                             # 「改动与效果」示意周曲线往后延到最新完整周（只有本地演示仓有）
         if chg.exists() and (DATA / OWN / "changes.json").exists():
             run([PY, chg])
@@ -359,7 +371,10 @@ def s_draft():
         L += ["  " + l for l in ck.splitlines()[1:]]
     if REPORT["problems"]:
         L.append("- 本次运转有失败：" + "；".join(REPORT["problems"]))
-    L.append("- 看板、报告已更新：本机工作台 http://127.0.0.1:8790（点「产品」看详情；设置 → 资产库看时间线）")
+    if DASH:
+        L.append("- 看板、报告已更新：本机工作台 http://127.0.0.1:8790（点「产品」看详情；设置 → 资产库看时间线）")
+    elif (DATA / OWN / "报告.html").exists():
+        L.append(f"- 报告已更新：{DATA.name}/{OWN}/报告.html")
     text = "\n".join(L)
     (DATA / "weekly_draft.md").write_text(text + "\n", encoding="utf-8")
     log(text)
@@ -367,9 +382,26 @@ def s_draft():
 
 
 # ---------- 7 留痕 ----------
+GIT = ["git", "-C", str(ROOT)]
+LITERAL = [*GIT, "--literal-pathspecs"]                                   # 文件名照字面算：目录名里有 [ ] * 也不会带上别的文件
+
+
+def no_commit(res, why, tip=""):
+    """这次不提交：终端说清原因；main 再把它拼进最后「完成」那行。"""
+    res["commit"] = f"跳过（{why}）"
+    log(f"  跳过提交：{why}" + (f"。{tip}" if tip else ""))
+    return res
+
+
+def git_names(cmd, names=()):
+    """向 git 要一串文件名。用 -z 取：中文、引号、反斜杠都原样回来。"""
+    r = subprocess.run(cmd, input="\0".join(names), capture_output=True, encoding="utf-8")
+    return [x for x in r.stdout.split("\0") if x]
+
+
 def s_keep():
     res = {}
-    # 本周周报：群草稿 + 这次运转每步的数字，进 git（runs.jsonl 不进仓，这份是留给仓库历史的）
+    # 本周周报：群草稿 + 这次运转每步的数字（runs.jsonl 不进仓，这份是留给仓库历史的）
     hist = DATA / "_history"
     hist.mkdir(exist_ok=True)
     draft = (DATA / "weekly_draft.md").read_text(encoding="utf-8") if (DATA / "weekly_draft.md").exists() else ""
@@ -392,30 +424,37 @@ def s_keep():
     if tl:
         rc, out = run([PY, tl], timeout=120)
         res["timeline"] = rc == 0
-    if "--no-commit" in ARGS or not W["commit"] or DRY:
-        res["commit"] = "跳过（--no-commit / weekly.commit=false / --dry-run）"
-        return res
+    off = "--dry-run 演练" if DRY else "加了 --no-commit" if "--no-commit" in ARGS else "voc.config.json 里 weekly.commit=false" if not W["commit"] else ""
+    if off:
+        return no_commit(res, off)
     if not (ROOT / ".git").exists() or not DATA.is_relative_to(ROOT):
-        res["commit"] = "跳过（不在 git 仓里）"
-        return res
-    paths = [DATA / "actions.json", DATA / "timeline.json", hist]
+        return no_commit(res, "不在 git 仓里", "脚本和数据目录要在同一个 git 仓里才会自动提交")
+    if any(git_names([*GIT, "rev-parse", "-q", "--verify", ref]) for ref in ("MERGE_HEAD", "CHERRY_PICK_HEAD")):
+        return no_commit(res, "仓里有合并或变基没做完", "先把它做完；这次的改动留在本机，下次运转一起提交")
+    paths = [DATA / "actions.json", DATA / "actions_check.md", DATA / "timeline.json", hist]
     for a in [OWN, *COMPS]:
         for f in ("data.json", "报告.html", "dashboard.json", "alexa_compare.json", "changes.json"):
             if (DATA / a / f).exists():
                 paths.append(DATA / a / f)
     rel = [str(p.relative_to(ROOT)) for p in paths if p.exists()]
-    rc, _ = run(["git", "-C", ROOT, "add", "--", *rel], timeout=60)
+    # 被 .gitignore 忽略的不 add，否则整步报失败；--no-index = 以前强制提交过的也按规则算（不加的话 check-ignore 说没忽略，git add 又不收）
+    skip = set(git_names([*GIT, "check-ignore", "--no-index", "--stdin", "-z"], rel))
+    rel = [p for p in rel if p not in skip]
+    if not rel:
+        return no_commit(res, f"{DATA.relative_to(ROOT)}/ 在 .gitignore 里，不进 git",
+                         "想用 git 留每周历史：先放进自己的私有仓，再删掉 .gitignore 里忽略整个目录的那一行；_real/、_raw/、*.raw.json、*.raw.json.error、**/offsite/raw.json、**/offsite/parts/、_runs/、**/_eval/bad/、runs.jsonl、weekly_draft.md 这几行要有，"
+                         "免得真实店铺数据、接口原始返回、日志、运行记录和群草稿一起提交")
+    rc, _ = run([*LITERAL, "add", "--", *rel], timeout=60)
     if rc:
         res["ok"], res["error"] = False, "git add 失败"
         return res
-    staged = subprocess.run(["git", "-C", str(ROOT), "-c", "core.quotepath=false", "diff", "--cached", "--name-only"], capture_output=True, text=True).stdout.splitlines()
+    staged = git_names([*LITERAL, "diff", "--cached", "--name-only", "--no-renames", "-z", "--", *rel])      # 改名算一删一增，旧名字也要带上
     if not staged:
-        res["commit"] = "没有改动，不提交"
-        return res
+        return no_commit(res, "没有改动")
     sign = os.environ.get("VOC_COMMIT_SIGN") or W["commit_sign"]
     title = f"VOC分析: 每周运转 {STAMP:%Y-%m-%d}——新评论 {REPORT['newReviews']}、打标 {REPORT['tagged']}、入飞书 {REPORT['feishu']} 行" + ("，有失败" if REPORT["problems"] else "") + f" {sign}"
     body = "自动留痕：weekly.py 第 7 步。改动 " + "、".join(staged) + "\n" + "\n".join(f"- {n}：{'完成' if st.get('ok') else '失败'}" for n, st in REPORT["steps"].items())
-    rc, out = run(["git", "-C", ROOT, "commit", "-q", "-m", title, "-m", body], timeout=60)
+    rc, out = run([*LITERAL, "commit", "-q", "-m", title, "-m", body, "--", *staged], timeout=60)     # 只提交这次改的；别人先 git add 的还留在暂存区
     if rc:
         res["ok"], res["error"] = False, "git commit 失败（看日志：多半是这台机器的 git 没配 user.name / user.email，或 commit-msg hook 不认这个落款）"
         return res
@@ -447,7 +486,8 @@ def main():
     bits = [f"新评论 {REPORT['newReviews']}", f"打标 {REPORT['tagged']}", f"卖家精灵 {REPORT['calls']} 次", f"入飞书 {REPORT['feishu']} 行"]
     if DRY:
         bits.insert(0, "演练")
-    REPORT["note"] = "，".join(bits) + ("；失败：" + "；".join(REPORT["problems"]) if REPORT["problems"] else "")
+    kept = (REPORT["steps"].get("留痕") or {}).get("commit") or ""
+    REPORT["note"] = "，".join(bits) + (kept.replace("跳过", "；没有自动提交", 1) if kept.startswith("跳过") else "") + ("；失败：" + "；".join(REPORT["problems"]) if REPORT["problems"] else "")
     with (DATA / "runs.jsonl").open("a", encoding="utf-8") as f:
         f.write(json.dumps(REPORT, ensure_ascii=False) + "\n")
     log(f"\n完成 {REPORT['seconds']}s：{REPORT['note']}\n记录 → {DATA / 'runs.jsonl'}；日志 → {REPORT['log']}；群草稿 → {DATA / 'weekly_draft.md'}（工作台设置页点「发到群」）")

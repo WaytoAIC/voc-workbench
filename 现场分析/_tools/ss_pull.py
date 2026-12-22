@@ -20,7 +20,7 @@
 - --json：结尾多打一行 JSON {"asin","calls","units","pages","new","upgraded","total","detail","status","skipped","errors"} 给 weekly.py 读
 - 最后打印实际调用次数和扣费单位，算在用户确认的预算里
 - 评论时间 t：v2 给 yyyy-MM-dd，换成北京时间当天 0 点的毫秒（和 v1 存进 data.json 的 t 同一口径，去重才对得上）
-- 环境变量：VOC_DATA_DIR 换数据目录（默认 现场分析/）；VOC_SS_STUB=<目录> 用已存的 *.raw.json 代替联网（测试）
+- 环境变量：VOC_DATA_DIR 换数据目录（默认和别的脚本同一个，见 voccfg.data_dir）；VOC_SS_STUB=<目录> 用已存的 *.raw.json 代替联网（测试）
 """
 import datetime as dt
 import json
@@ -32,12 +32,16 @@ import time
 import urllib.error
 import urllib.request
 
-ROOT = pathlib.Path(os.environ.get("VOC_DATA_DIR") or pathlib.Path(__file__).resolve().parent.parent).expanduser()
+HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
+import voccfg  # noqa: E402
+
 CFG = pathlib.Path.home() / ".hermes/profiles/voc/config.yaml"
 STUB = pathlib.Path(os.environ["VOC_SS_STUB"]) if os.environ.get("VOC_SS_STUB") else None   # 测试用：从这个目录读已存的 *.raw.json，不联网
 ARGS = sys.argv[1:]
 if not ARGS or ARGS[0].startswith("-"):
     sys.exit(__doc__)
+ROOT = voccfg.data_dir(HERE)
 asin = ARGS[0].upper()
 pages = int(ARGS[ARGS.index("--pages") + 1]) if "--pages" in ARGS else 10
 LIMIT = max(1, min(100, int(ARGS[ARGS.index("--limit") + 1]))) if "--limit" in ARGS else 100   # asin_review_list 一次最多 100 条

@@ -3,7 +3,7 @@
 用法：python3 现场分析/_tools/import_reviews.py <评论.csv> --asin B0XXXXXXXX [--name 产品名] [--brand 品牌] [--role 自家|竞品]
                                                    [--map 星级=rating,内容=body,...] [--out <数据目录>/<ASIN>/data.json]
       其他平台：--id <商品编号> --platform tiktok|shopee|temu|...（编号只能是字母和数字，它就是数据目录下的文件夹名）
-- 设了 VOC_DATA_DIR（voc2 会设）就默认写到 $VOC_DATA_DIR/<编号>/data.json；没设写到 现场分析/<编号>/data.json。
+- 不写 --out：写到数据目录里的 <编号>/data.json，和别的脚本同一个地方（见 voccfg.data_dir，VOC_DATA_DIR 可改，voc2 会设）。
 - 列名自动认（中英文都认）：星级 / 评分 / rating · 内容 / 评论内容 / content / body · 标题 / title · 日期 / 评论时间 / date ·
   款式 / 变体 / variant / sku · vine / 送测 · vp / verified / 已验证购买。认不出的列用 --map 自己指。
 - 日期认得：2026-10-05、2026/10/05、10/5/2026、"Reviewed in the United States on October 5, 2026"。
@@ -129,9 +129,7 @@ def main():
     errs = voccfg.validate(data)
     if errs:
         sys.exit("导出的结构不对：" + "；".join(errs))
-    import os
-    base = pathlib.Path(os.environ["VOC_DATA_DIR"]) if os.environ.get("VOC_DATA_DIR") else HERE.parent
-    out = pathlib.Path(arg("--out") or base / asin / "data.json")
+    out = pathlib.Path(arg("--out") or voccfg.data_dir(HERE) / asin / "data.json")
     out.parent.mkdir(parents=True, exist_ok=True)
     if out.exists() and "--force" not in sys.argv:
         sys.exit(f"{out} 已存在，加 --force 覆盖")

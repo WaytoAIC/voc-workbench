@@ -9,7 +9,7 @@
   数据   每个 ASIN 的 data.json：评论最早 / 最新一条、最近一次拉取、退货等事件的区间
   行动   现场分析/actions.json：每张卡的计划完成 / 实际完成 / 验证到期 / Agent 读回
   播报   工作台/sent.log：发到飞书群的每一条
-  评测   现场分析/_eval/eval-*.json：打标金标评测
+  评测   数据目录的 _eval/eval-*.json：打标金标评测（带 --golden 或 --n 的试跑不叫这个名字，不算）
   计划   Hermes 定时任务（~/.hermes/profiles/<profile>/cron/jobs.json）的下次触发时间（只在本机有）
 功能价值（features）：每个功能一张卡——它做什么、累计做了多少、最近一次是什么时候、现在状态；数字全部从上面的文件里算。
 脱敏投影的自家数据只用别名侧的日期和条数，真实 ASIN 不出现在这里。
@@ -46,12 +46,24 @@ def _json(p):
         return None
 
 
-def _git(*args):
+def _git(*args, repo=None):
     try:
-        r = subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True, timeout=20)
+        r = subprocess.run(["git", "-C", str(repo or ROOT), *args], capture_output=True, text=True, timeout=20)
         return r.stdout if r.returncode == 0 else ""
     except (OSError, subprocess.TimeoutExpired):
         return ""
+
+
+def why_not_committed():
+    """每周运转会不会把结果自动提交进 git：会就返回空串，不会就返回原因。条件和 weekly.py 第 7 步一致。"""
+    repo = HERE.parent
+    if not (CFG.get("weekly") or {}).get("commit", True):
+        return "weekly.commit=false"
+    if not (repo / ".git").exists() or not DATA.is_relative_to(repo):
+        return "脚本和数据目录不在同一个 git 仓里"
+    if _git("check-ignore", "--no-index", "--", str(OUT), repo=repo):
+        return f"{DATA.relative_to(repo)}/ 在 .gitignore 里，不进 git"
+    return ""
 
 
 def _day(t):
@@ -184,7 +196,7 @@ def collect():
                 events.append(ev(f[0], "播报", f"发到 {f[2]}" + ("" if f[1] == "ok" else "（失败）"), f[3], time=f[0][11:16], ok=f[1] == "ok"))
 
     # ---- 评测 ----
-    evals = sorted(_json(p) for p in glob.glob(str(DATA / "_eval" / "eval-*.json")))
+    evals = [_json(p) for p in sorted(glob.glob(str(DATA / "_eval" / "eval-*.json")))]   # 按文件名（日期）排，别拿读出来的字典比大小
     evals = [e for e in evals if e]
     for e in evals:
         events.append(ev(e.get("date", ""), "评测", f"打标金标评测 {e.get('model', '')}", f"{e.get('n')} 条：Jaccard {e.get('jaccard')}，方向一致 {e.get('polarity_pct')}%，完全一致 {e.get('exact_pct')}%"))
@@ -286,9 +298,12 @@ def collect():
                          (real[-1].get("at") if real else None), "good" if (nxt or {}).get("enabled") else ("warn" if real else "plain"),
                          "" if (nxt or {}).get("enabled") else "本机没读到 Hermes 定时任务，看命令速查 2.5"))
     hist = sorted((DATA / "_history").glob("*.md")) if (DATA / "_history").exists() else []
-    features.append(card("history", "资产沉淀", "每次运转后自动 commit 数据、看板、行动卡和本周周报；仓库历史就是项目时间线",
+    off = why_not_committed()
+    features.append(card("history", "资产沉淀",
+                         f"每次运转后写本周周报、重算时间线，存在数据目录里；不会自动提交（{off}）" if off else "每次运转后自动 commit 数据、看板、行动卡和本周周报；仓库历史就是项目时间线",
                          [["commit", f"{len(commits)} 次"], ["周报留档", f"{len(hist)} 份"], ["文档", f"{sum(1 for e in events if e['kind'] == '文档')} 份"], ["时间线条目", f"{len(events)} 条"]],
-                         commits[0][0] if commits else None, "good" if commits else "plain", "", link=None))
+                         commits[0][0] if commits else None, "good" if commits else "plain",
+                         "想用 git 留每周历史：先放进自己的私有仓，再改 .gitignore 里的忽略规则" if "gitignore" in off else "", link=None))
 
     kinds = Counter(e["kind"] for e in events)
     return {"builtAt": f"{dt.datetime.now():%Y-%m-%d %H:%M}", "today": TODAY.isoformat(), "own": OWN, "events": events, "kinds": dict(kinds),
@@ -300,6 +315,7 @@ if __name__ == "__main__":
     if "--json" in sys.argv:
         print(json.dumps(out, ensure_ascii=False))
     else:
+        OUT.parent.mkdir(parents=True, exist_ok=True)              # 刚装好、一个产品都没分析过时，数据目录还不存在
         OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"时间线 {len(out['events'])} 条（" + "、".join(f"{k} {v}" for k, v in out["kinds"].items()) + f"），功能 {len(out['features'])} 项 → {OUT}")
         for f in out["features"]:

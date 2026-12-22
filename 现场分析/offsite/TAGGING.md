@@ -1,6 +1,6 @@
 # 站外 VOC · Reddit 打标规则
 
-输入：`offsite/parts/part<N>.json`，每个元素是一个讨论串（帖子 + 评论）。
+输入：`offsite/parts/part<N>.json`，每个元素是一个讨论串（帖子 + 评论）。从 `offsite/raw.json` 切分时去掉 `author`（用户名，打标用不上）。
 输出：`offsite/parts/tags<N>.json`，一个对象：`{ "<帖子id>": {标签}, ... }`，每个输入的帖子都要有一条；最后合并成 `offsite/tags.json`。
 
 我们的产品：见根目录 `voc.config.json` 的 `product`。

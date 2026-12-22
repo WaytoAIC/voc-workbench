@@ -2340,7 +2340,7 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
     const hd=$('#homeDataText'); if(hd&&(lr||(nx&&nx.next))) hd.textContent+=' '+[lr?`上次自动运转 ${lr.at}（${lr.ok===false?'有失败':'完成'}，${lr.note||''}）`:'', nx&&nx.next?`下次 ${nx.next}`:''].filter(Boolean).join('；')+'。';
     /* 这套工作台没有定时任务：侧栏照实写手动更新和数据到哪天（原版这里显示的是 Hermes 定时的上次 / 下次） */
     const sa=$('#sideAuto'); if(sa){ const pa=((VOC.status||{}).pulled||{}).at; sa.innerHTML=`手动更新，没装定时<br>${BUILTIN?'数据拷自原工作台':'数据拉于'} ${esc(pa?String(pa).slice(5,16):'—')}`; }
-    const rn=$('#runsNext'); if(rn) rn.textContent=nx?`Hermes 定时「${nx.name}」${nx.schedule||''}：上次 ${nx.last||'—'}（${nx.lastStatus||'—'}），下次 ${nx.next||'—'}${nx.enabled?'':'（已停用）'}。每次运转完自动 commit 数据、看板、行动卡和周报。`:'本机没读到 Hermes 定时任务（命令速查 2.5）。';
+    const rn=$('#runsNext'); if(rn) rn.textContent=nx?`Hermes 定时「${nx.name}」${nx.schedule||''}：上次 ${nx.last||'—'}（${nx.lastStatus||'—'}），下次 ${nx.next||'—'}${nx.enabled?'':'（已停用）'}。${((TL.features||[]).find(f=>f.key==='history')||{}).does||''}`:'本机没读到 Hermes 定时任务（命令速查 2.5）。';
     const fc=$('#featCards');
     if(fc){ const F=TL.features||[]; if(!F.length) fc.innerHTML=EMPTY('功能价值','跑 python3 现场分析/timeline.py');
       else fc.innerHTML=F.map(f=>`<div class="feat ${f.status||'plain'}"><h4><span>${esc(f.name)}</span>${f.last?`<span class="hint num">${esc(f.last)}</span>`:''}</h4><p>${esc(f.does)}</p><dl>${(f.value||[]).map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>${f.note?`<p class="hint">${esc(f.note)}</p>`:''}${f.link?`<button class="link" type="button" data-feishu="${esc(f.link)}">在飞书打开 ↗</button>`:''}</div>`).join(''); }
