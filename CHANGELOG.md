@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- 评论明细跟随款式、主题和评价类型筛选，显示日期、来源和匿名编号。行动卡分开标注本款与外部视频反馈。首页和行动页共用状态统计，明确展示上限和演示数据。
+- Review details now follow variant and topic filters. Video comments are grouped by source, and the dashboard uses the same action counts as the action list.
+
 ## v0.2.1 · 2026-12-22
 
 - **修时间线**：品线数据目录的 `_eval/` 里有两份以上评测结果（`eval-<日期>.json`）时，`现场分析/timeline.py` 会报错退出。现在按日期排好再读，「模型打标」卡取最新一份；数据目录还不存在时自己建。

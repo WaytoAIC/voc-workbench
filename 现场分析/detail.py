@@ -9,6 +9,7 @@
   - 竞品 = voc.config.json competitors 里有 data.json 的；旅程的「竞品平均」= 各竞品该段满意度的平均。
 """
 import datetime as dt
+import hashlib
 import json
 import os
 import pathlib
@@ -36,6 +37,24 @@ def _load(asin):
     if d:
         voccfg.canonicalize(d, CFG)
     return d
+
+
+def _review_evidence(asin, reviews):
+    """每条评论只存一次，按商品和评论编号生成稳定的展示编号。"""
+    rows = []
+    for i, r in enumerate(reviews):
+        if not r.get("tags"):
+            continue
+        ident = str(r.get("rid") or f"row-{i}")
+        key = hashlib.sha256(f"{asin}/{ident}".encode()).hexdigest()[:12]
+        try:
+            date = dt.date.fromtimestamp(r["t"] / 1000).isoformat() if r.get("t") else ""
+        except (ValueError, TypeError, OverflowError, OSError):
+            date = ""
+        rows.append({"ref": key, "date": date, "sku": r.get("sku") or "",
+                     "tags": r["tags"], "star": r.get("star"),
+                     "en": r.get("en") or "", "zh": r.get("zh") or ""})
+    return rows
 
 
 def _src(r):
@@ -83,7 +102,7 @@ def build(asin, actions=None, own_asin=None):
     stage_of = d.get("tagStage", {})
     problems = {p.get("tag", p["name"]): p for p in d.get("problems", [])}
     praises = {p.get("tag", p["name"]): p for p in d.get("praises", [])}
-    cnt = Counter(t for r in U for t in r.get("tags", []))
+    cnt = Counter(t for r in U for t in set(r.get("tags", [])))
     monthly = calc.get("monthly")
 
     # 行动卡：这个产品的、按标签对上
@@ -237,6 +256,7 @@ def build(asin, actions=None, own_asin=None):
         "pulled": d.get("pulled") or {}, "n": N, "negShare": round(sum(1 for r in U if r.get("star", 5) <= 3) / N * 100, 1) if N else None,
         "summary": d.get("summary", ""), "insight": d.get("insight", ""), "check": calc.get("check"),
         "topIssues": top_issues, "opps": opps, "diy": diy, "segments": segs, "loves": loves, "vs": vs, "themes": themes, "kids": kid_list,
+        "reviewEvidence": _review_evidence(asin, U),
         "journey": {"stages": stages, "hasComp": bool(comp_journeys), "gap": gap},
         "returns": returns,
         "changes": _json(DATA / asin / "changes.json"),                      # 「改动与效果」的周曲线 + 改动线（有这个文件才画周视图）

@@ -434,14 +434,14 @@ def build_loop(cache, content, hot_rows, hot_json):
         if not hit:
             return None
         st = collections.Counter(x["stance"] for x in hit)
-        return {"n": len(hit), "doubt": st.get("doubt", 0), "ask": st.get("ask", 0), "good": st.get("good", 0), "bad": st.get("bad", 0),
+        return {"sources": dict(collections.Counter(x["src"] for x in hit)),
+                "n": len(hit), "doubt": st.get("doubt", 0), "ask": st.get("ask", 0), "good": st.get("good", 0), "bad": st.get("bad", 0),
                 "videos": len({x["video"] for x in hit}), "ex": [[x["text"][:200], x["zh"], x["src"], x["stance"], x["video"]] for x in hit[:4]]}
 
     def vc_why(v):
         if not v:
             return ""
-        bits = [f"{n} 条{l}" for n, l in ((v["doubt"], "质疑"), (v["ask"], "提问"), (v["bad"], "已买说差"), (v["good"], "已买说好")) if n]
-        return f"视频评论区里 {v['n']} 条在说这件事（{'、'.join(bits)}，来自 {v['videos']} 条视频）"
+        return loopstate.video_scope(v)
     demo = jload(DATA / "loop_demo.json") or {}
     demo_by_tag = {c["tag"]: c for c in demo.get("cards") or [] if not c["tag"].startswith("_")}      # 已经在跑的（演示）卡：这些声音不再另起草一张
     ctx = {}

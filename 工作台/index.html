@@ -1042,6 +1042,7 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
     const kb=e.target.closest('[data-kids]'); if(kb){ const id=kb.dataset.kids; if(openKids.has(id)) openKids.delete(id); else openKids.add(id); renderProductTables(); return; }
     const n=e.target.closest('[data-nav]'); if(n){ go(n.dataset.nav); return; }
     const pr=e.target.closest('[data-prod]'); if(pr){ openProduct(pr.dataset.prod); return; }
+    if(e.target.closest('[data-decisions]')){ loopState='待决定'; loopSel=null; go('actions'); drawLoop(); $('#loopBox .subtabs')?.scrollIntoView({block:'center'}); return; }
     const ac=e.target.closest('[data-act]'); if(ac){ go('actions',{action:ac.dataset.act}); }
   });
   document.addEventListener('keydown',e=>{
@@ -1053,12 +1054,14 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
   $('#refreshBtn').addEventListener('click',()=>!BUILTIN?toast('这条品线手动更新：在终端跑 工作台/voc2 pull '+LINE.id+'，再跑 工作台/voc2 calc '+LINE.id):handOff('你点了「现在更新」',{steps:['在「运行记录」里建了任务：拉新评论和退货','拉完重算本周的分类和行动'],text:'开始了，大约 6 分钟。好了会在「VOC 播报」群里说一声，页面上的数字也会一起更新。'},'已交给 Agent：现在更新，约 6 分钟'));
 
   /* ---------- 首页 ---------- */
-  const TODO=[...ACTIONS.filter(a=>a.state==='decide').slice(0,2).map(a=>({kind:['info','待你决定'],t:`${a.prodName}：${a.title}`,p:(a.moneyHow||'').slice(0,70),m:a.money,btn:['去决定',a.id]})),
+  const actionCount=(status,state)=>VLOOP?VLOOP.cards.filter(c=>c.status===status).length:ACTIONS.filter(a=>a.state===state).length;
+  const claimNote=c=>/干得快|机洗|洗衣机|速干/.test(JSON.stringify([c.title,c.brief,c.do,c.draft]))?'快干、可机洗等性能须核对本款说明并实测，确认前请勿对外使用。':'';
+  const TODO=VLOOP?[]:[...ACTIONS.filter(a=>a.state==='decide').slice(0,2).map(a=>({kind:['info','待你决定'],t:`${a.prodName}：${a.title}`,p:(a.moneyHow||'').slice(0,70),m:a.money,btn:['去决定',a.id]})),
     ...ACTIONS.filter(a=>a.state==='wait').slice(0,1).map(a=>({kind:['warn','到期看结果'],t:a.title,p:a.result?a.result[2]:'',m:'',btn:['看结果',a.id]}))];
   if(!TODO.length&&VLOOP){
-    VLOOP.cards.filter(c=>c.status==='等验证').slice(0,1).forEach(c=>TODO.push({kind:['warn','到期看结果'],t:c.title,p:c.loop&&c.loop.fast&&c.loop.fast[0]?`${c.loop.fast[0][0]}：${c.loop.fast[0][1]}（${c.loop.fast[0][2]}）`:c.due?`${c.due.what}：${c.due.date}`:'',m:'',btn:['看结果',c.id]}));
-    VLOOP.cards.filter(c=>c.status==='待决定').slice(0,3).forEach(c=>TODO.push({kind:['info',c.action],t:c.title,p:(c.why||[]).join('；'),m:'',btn:['去决定',c.id]})); }
-  if(!TODO.length){ const o=(VOC.details||{})[((CFG.own||{}).asin||'').toUpperCase()], op=PRODUCTS.find(p=>p.own);
+    VLOOP.cards.filter(c=>c.status==='等验证').slice(0,1).forEach(c=>TODO.push({kind:['warn',c.demo?'演示 · 等验证':'等验证'],t:esc(c.title),p:c.loop&&c.loop.fast&&c.loop.fast[0]?`${c.loop.fast[0][0]}：${c.loop.fast[0][1]}（${c.loop.fast[0][2]}）`:c.due?`${c.due.what}：${c.due.date}`:'',m:'',btn:['看结果',c.id]}));
+    VLOOP.cards.filter(c=>c.status==='待决定').slice(0,3).forEach(c=>TODO.push({kind:['info',(c.demo?'演示 · ':'')+esc(c.action)],t:esc(c.title),p:esc([...(c.why||[]),claimNote(c)].filter(Boolean).join('；')),m:'',btn:['去决定',c.id]})); }
+  if(!VLOOP&&!TODO.length){ const o=(VOC.details||{})[((CFG.own||{}).asin||'').toUpperCase()], op=PRODUCTS.find(p=>p.own);
     if(o&&o.topIssues&&op) o.topIssues.forEach(t=>TODO.push({kind:['info','最该改'],t:`${op.name}：${t.name}`,p:`${t.count} 人提到（${t.share}%），其中 ${t.lowStar}% 给了 1–3 星${t.owner?' · 该谁改：'+t.owner:''}`,m:'',prod:op.id})); }
   TODO.forEach((x,i)=>{
     const right=x.inline
@@ -1067,8 +1070,8 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
     $('#todo').appendChild(el('div',x.inline?{class:'todo-item'}:x.prod?{class:'todo-item click','data-prod':x.prod}:{class:'todo-item click','data-act':x.btn[1]},`<span class="chip ${x.kind[0]}">${x.kind[1]}</span><div><div class="t">${x.t}</div><p>${x.p}</p></div><span class="money">${x.m}${x.m?'<small>估算影响</small>':''}</span>${right}`));
   });
   { const setB=(nav,n,hot)=>{ const b=$(`.nav[data-nav="${nav}"] .badge`); if(!b) return; if(!n){ b.hidden=true; return; } b.hidden=false; b.textContent=n; b.classList.toggle('hot',!!hot); };
-    const dec=ACTIONS.filter(a=>a.state==='decide').length;
-    setB('home',TODO.length,true); setB('products',PRODUCTS.filter(p=>p.watch!==false).length,false); setB('actions',BUILTIN?dec:ACTIONS.length&&dec,true); }
+    const dec=actionCount('待决定','decide');
+    setB('home',TODO.length,true); setB('products',PRODUCTS.filter(p=>p.watch!==false).length,false); setB('actions',dec,true); }
   function bindNewProd(){ if(!$('#startWatch')) return; $('#startWatch').addEventListener('click',()=>startWatch('p3')); $('#skipWatch').addEventListener('click',skipP3); }
   function skipP3(){ const box=$('#newProdBtns'), html=box.outerHTML; box.outerHTML='<span class="chip plain" id="newProdBtns">已跳过</span>';
     toast('好，「夜光楼梯踏板」先不分析。以后想加，在「我的产品」里点「开始分析」。',{label:'撤销',fn:()=>{ $('#newProdBtns').outerHTML=html; bindNewProd(); }}); }
@@ -1189,11 +1192,11 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
   function drawDash(){
     if(!DASH.snaps||!DASH.snaps.length){ const b=$('#dash'); if(b) b.innerHTML='<p class="hint">还没有看板数据：跑 现场分析/dashboard.py</p>'; return; }
     const S=DASH.snaps[dbWeek], P=dbWeek?DASH.snaps[dbWeek-1]:null, K=S.kpi, C=DASH.compare, T=DASH.trend, O=DASH.owners, latest=dbWeek===DASH.snaps.length-1;
-    const prevWk=T[S.idx-1].week, dec=ACTIONS.filter(a=>a.state==='decide').length, doing=ACTIONS.filter(a=>a.state==='doing').length, wait=ACTIONS.filter(a=>a.state==='wait').length;
+    const prevWk=T[S.idx-1].week, dec=actionCount('待决定','decide'), doing=actionCount('执行中','doing'), wait=actionCount('等验证','wait');
     const FR=DASH.fresh||{}, CU=DASH.cumulative||{}, LE=FR.lastEvent||{};
     $('#homeSub').textContent=latest
-      ?`截至 ${DASH.runDate||DASH.asOf}，最新完整周（${S.week}）${K.voices.now?`新增 ${K.voices.now} 条用户声音，差评占比 ${K.negShare.now}%`:`没有新声音（评论最新到 ${FR.lastReview||'—'}，退货最新到 ${LE['退货']||'—'}）`}；有 ${TODO.length} 件事需要你处理。`
-      :`正在看 ${S.week} 这周的看板；有 ${TODO.length} 件事需要你处理。`;
+      ?`截至 ${DASH.runDate||DASH.asOf}，最新完整周（${S.week}）${K.voices.now?`新增 ${K.voices.now} 条用户声音，差评占比 ${K.negShare.now}%`:`没有新声音（评论最新到 ${FR.lastReview||'—'}，退货最新到 ${LE['退货']||'—'}）`}；${VLOOP?`待决定共 ${dec} 项，首页展示 ${Math.min(3,dec)} 项；等验证共 ${wait} 项，展示 ${Math.min(1,wait)} 项。${VLOOP.cards.some(c=>c.demo)?'统计含演示卡。':''}`:`有 ${TODO.length} 件事需要你处理。`}`
+      :`正在看 ${S.week} 这周的看板；${VLOOP?`待决定共 ${dec} 项，首页展示 ${Math.min(3,dec)} 项；等验证共 ${wait} 项，展示 ${Math.min(1,wait)} 项。${VLOOP.cards.some(c=>c.demo)?'统计含演示卡。':''}`:`有 ${TODO.length} 件事需要你处理。`}`;
     const kpi=(c,k,v,dl,sub)=>`<div class="db-kpi" style="border-left-color:${c}"><span>${k}</span>${v}${dl}<small>${sub}</small></div>`;
     const sp=K.voices.split;
     const kpis=[
@@ -1202,7 +1205,7 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
       kpi('var(--db3)','这周退货',`<b>${K.returns.now}<small>件</small></b>`,dbDelta(K.returns.now,K.returns.prev,' 件',true),`近 4 周 ${K.returns.d4} 件`),
       kpi('var(--db4)','最大的问题',`<b class="t">${K.top.tag}</b>`,dbDelta(K.top.now,K.top.prev,' 个点',true),`这周 ${K.top.now}% 的评论在说`),
       kpi('var(--dbair)',`和 ${C.names.length} 个竞品比`,`<b class="t">短板 ${C.weak.length} · 卖点 ${C.strong.length}</b>`,'',`短板：${C.weak.join('、')||'无'}；卖点：${C.strong.join('、')||'无'}`),
-      kpi('var(--db2)','等你拍板的行动',`<b>${dec}<small>个</small></b>`,'',`执行中 ${doing} · 等验证 ${wait}${latest?'':'（当前状态）'}`)];
+      kpi('var(--db2)','等你拍板的行动',VLOOP?`<button type="button" data-decisions aria-label="查看待决定的 ${dec} 项行动" style="border:0;background:none;padding:0;color:inherit;font:inherit;cursor:pointer"><b>${dec}<small>个 ↗</small></b></button>`:`<b>${dec}<small>个</small></b>`,'',`执行中 ${doing} · 等验证 ${wait}${latest?'':'（当前状态）'}`)];
 
     // 分析结论
     const Pa=S.pareto, H=S.hot, J=S.journey.filter(s=>s.bad>s.good).sort((a,b)=>(a.good-a.bad)-(b.good-b.bad)), R=S.returns, M=S.messages;
@@ -1594,15 +1597,25 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
     if(!list.some(t=>t.i===theme)) theme=list[0].i;
     const max=Math.max(...list.map(t=>t.cnt),1);
     list.forEach(t=>{ const b=el('button',{class:'theme',type:'button','aria-pressed':t.i===theme?'true':'false'},
-      `<span class="nm"><span class="chip ${t.pol==='neg'?'bad':'good'}">${t.pol==='neg'?'抱怨':'好评'}</span>${esc(t.t)}</span><span class="bar"><i style="width:${t.cnt/max*100}%;background:var(--${t.pol==='neg'?'bad':'good'})"></i></span><span class="num" style="text-align:right">${t.cnt} 人</span>`);
+      `<span class="nm"><span class="chip ${t.pol==='neg'?'bad':'good'}">${t.pol==='neg'?'抱怨':'好评'}</span>${esc(t.t)}</span><span class="bar"><i style="width:${t.cnt/max*100}%;background:var(--${t.pol==='neg'?'bad':'good'})"></i></span><span class="num" style="text-align:right">${t.cnt} 条</span>`);
       b.addEventListener('click',()=>{theme=t.i;drawThemes();}); box.appendChild(b); });
     const t=d.themes[theme];
     const tot=t.count||1, kidTop=Object.entries(t.kids).sort((a,b)=>b[1]-a[1])[0];
     const kidNote=kid==='all'&&kidTop&&d.kids.length>1&&kidTop[1]/tot>.6?`<p class="sub">${Math.round(kidTop[1]/tot*100)}% 来自「${esc(kidTop[0])}」，集中在这一个款式</p>`:'';
-    det.innerHTML=`<div><h2>${esc(t.t)}</h2><p class="sub">${kid==='all'?t.count:(t.kids[kid]||0)} 人提到 · ${kid==='all'?'全部款式':esc(kid)}${t.trend?` · 按月${trendZh(t.trend)}`:''}${t.owner?` · 该谁改：${esc(t.owner)}`:''}</p>${kidNote}</div>
-      ${t.q.length?t.q.map(([en,zh,src])=>`<div class="quote"><span class="en">${esc(en)}</span><span class="zh">${esc(zh||'')}</span><span class="src">${esc(src||'')}</span></div>`).join(''):'<p class="hint">没有原话</p>'}
+    const hits=(d.reviewEvidence||[]).filter(r=>r.tags.includes(t.tag)&&(kid==='all'||r.sku===kid));
+    const quote=r=>`<div class="quote"><span class="en">${esc(r.en)}</span><span class="zh">${esc(r.zh)}</span><span class="src">${esc(r.star||'—')}★ · ${esc(r.sku||'款式未记录')} · ${esc(r.date||'日期未记录')} · ${d.platform==='tiktok'?'TikTok Shop':'Amazon'} · #${esc(r.ref)}</span></div>`;
+    const n=kid==='all'?t.count:t.kids[kid];
+    det.innerHTML=`<div><h2>${esc(t.t)}</h2><p class="sub">${n} 条评论 · ${kid==='all'?'全部款式':esc(kid)}${kid==='all'&&t.trend?` · 按月${trendZh(t.trend)}`:''}${t.owner?` · 该谁改：${esc(t.owner)}`:''}</p>${kidNote}</div>
+      ${hits.length?`<p class="hint">${hits.length>2?'先展示 2 条 · ':''}匿名编号仅用于本地核对，无单条评论外链。</p>`:'<p class="hint">未加载评论明细，请更新工作台服务后刷新。</p>'}
+      ${hits.slice(0,2).map(quote).join('')}
+      ${hits.length>2?`<details class="allReviews"><summary class="btn" style="cursor:pointer">查看全部 ${hits.length} 条评论</summary><div style="display:grid;gap:12px;margin-top:12px"></div></details>`:''}
       ${t.act?`<div class="btns"><button class="btn primary" type="button" data-act="${t.act}">看对应的行动</button></div>`:t.pol==='neg'?`<div class="btns"><button class="btn" type="button" data-q="「${esc(t.t)}」这些人都说了什么？该怎么改？">问 Agent</button></div>`:`<p class="hint">${t.use?esc(t.use):'这是用户喜欢的地方，可以直接用在主图和五点里'}</p>`}`;
-    d.themes.slice().sort((a,b)=>b.count-a.count).forEach(x=>cl.appendChild(el('span',{class:x.pol==='neg'?'search':'say',title:`${x.count} 人提到`,style:`font-size:${12+Math.round(Math.sqrt(x.count)*1.35)}px`},x.t)));
+    const more=det.querySelector('.allReviews');
+    if(more) more.ontoggle=()=>{
+      more.querySelector('summary').textContent=more.open?`收起评论（共 ${hits.length} 条）`:`查看全部 ${hits.length} 条评论`;
+      more.querySelector('div').innerHTML=more.open?hits.slice(2).map(quote).join(''):'';
+    };
+    list.forEach(x=>cl.appendChild(el('span',{class:x.pol==='neg'?'search':'say',title:`${x.cnt} 条评论`,style:`font-size:${12+Math.round(Math.sqrt(x.cnt)*1.35)}px`},esc(x.t))));
   }
   /* 用户旅程 */
   function drawJourney(anim){
@@ -1910,12 +1923,14 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
   function drawLoop(){
     const box=$('#loopBox'); if(!box||!VLOOP) return;
     const cards=VLOOP.cards||[], inState=cards.filter(c=>c.status===loopState);
+    const badge=$('.nav[data-nav="actions"] .badge'), dec=actionCount('待决定','decide');
+    if(badge){ badge.hidden=!dec; badge.textContent=dec; badge.classList.toggle('hot',!!dec); }
     if(!loopSel||!inState.some(c=>c.id===loopSel)) loopSel=(inState[0]||{}).id||null;
     const c=cards.find(x=>x.id===loopSel);
     let h=`<div class="pagehead"><div><h1>行动</h1><p>在 TikTok 上，一个声音不只是「该谁改」，而是「用哪种行动接」：做内容、改产品、改商品卡、客服履约。内容最快，发出去几天就能看到反馈。</p></div>${FS_LOOP?`<div class="btns"><a class="btn" href="${esc(FS_LOOP)}" target="_blank" rel="noopener">在飞书里拍板<span class="ext" aria-hidden="true">↗</span></a><button class="btn primary" type="button" data-fsync>和飞书同步</button><span class="hint" id="fsAt">${loopSynced?'上次同步 '+esc(loopSynced):'还没同步过'}</span></div>`:''}</div>`;
     h+=`<div class="panel"><div><h2>声音 → 用什么接</h2><p class="sub">两种声音一起看：${esc(VLOOP.own.name)} 的 ${NUM((VLOOP.voices||{}).reviews)} 条商品卡评论，和视频评论区里说到具体事情的 ${NUM((VLOOP.voices||{}).videoComments)} 条（来自 ${(VLOOP.voices||{}).videoCommentsFrom||0} 条视频：品类爆款 + 对标品和竞品的带货视频）。${esc(VLOOP.note||'')}</p></div><div class="tablewrap"><table><thead><tr><th>买家在说</th><th class="n">商品卡评论</th><th class="n">竞品平均</th><th>视频评论区</th><th>对标品的视频讲了吗</th><th>是什么性质</th><th>用什么接</th><th></th></tr></thead><tbody>
       ${VLOOP.rows.map(r=>`<tr><td><span class="chip ${r.pol==='neg'?'bad':'good'}">${r.pol==='neg'?'抱怨':'好评'}</span> ${esc(r.tag)}</td><td class="n num">${r.onlyVideo&&!r.count?'<span class="hint">没人提</span>':`${r.count}<span class="hint"> · ${r.share}%</span>`}</td><td class="n num">${r.compAvg==null?'<span class="hint">—</span>':r.compAvg+'%'}${r.weak?' <span class="chip bad">更高</span>':''}</td>
-        <td>${r.vc?`<b class="num">${r.vc.n}</b> 条<span class="hint"> · ${[[r.vc.doubt,'质疑'],[r.vc.ask,'提问'],[r.vc.bad,'说差'],[r.vc.good,'说好']].filter(x=>x[0]).map(x=>x[1]+' '+x[0]).join(' · ')}</span>`:'<span class="hint">—</span>'}</td>
+        <td>${r.vc?`<b class="num">${r.vc.n}</b> 条<span class="hint"> · ${esc(r.videoScope||'来源待核，仅供参考')}</span>`:'<span class="hint">—</span>'}</td>
         <td>${r.told?`${r.told} / ${r.toldOf} 条${r.pol==='neg'?'在讲相反的':'在讲'}`:'<span class="hint">没讲</span>'}</td><td>${esc(r.nature)}</td><td><span class="chip ${ACT_KIND[r.action]||'plain'} actchip">${esc(r.action)}</span></td><td>${r.card?`<button class="link" type="button" data-act="${esc(r.card)}">看行动卡</button>`:''}</td></tr>`).join('')}
       </tbody></table></div>
       <p class="hint">${Object.entries(VLOOP.actions||{}).map(([k,v])=>`<b>${esc(k)}</b>：${esc(v)}`).join(' ｜ ')}</p>${OPS&&EVALS?`<p class="sub">这张表的标签和评论归类是模型做的，人复核了 ${EVALS.reduce((a,e)=>a+e.reviewed,0)} / ${EVALS.reduce((a,e)=>a+e.total,0)} 条。<button class="link" type="button" data-evgo>去评测</button></p>`:''}</div>`;
@@ -1927,6 +1942,7 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
     const B=c.brief||{}, V=c.verify||{}, Lp=c.loop, li=a=>a&&a.length?`<ul class="blist">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p class="hint">—</p>';
     let h=`<div class="head"><div><div class="meta" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px"><span class="chip ${ACT_KIND[c.action]||'plain'}">${esc(c.action)}</span><span class="chip plain">${esc(c.kind)}行动</span><span class="chip plain">${esc(c.status)}</span>${c.demo?'<span class="chip warn">演示数据</span>':''}</div><h2>${esc(c.title)}</h2><p class="sub">${(c.why||[]).map(esc).join('；')}</p></div></div>`;
     if(c.demo&&VLOOP.demoNote) h+=`<p class="hint">${esc(VLOOP.demoNote)}</p>`;
+    if(claimNote(c)) h+='<p class="chip warn" style="white-space:normal">文案待验证 · '+claimNote(c)+'</p>';
     h+=nowBlock(c);
     if(Lp){
       if(c.timeline) h+=`<section class="blk"><div class="blk-h"><h3>走到哪一步</h3></div><div class="tline">${c.timeline.map(([d,t])=>`<div><b>${esc(d)}</b>${esc(t)}</div>`).join('')}</div>${Lp.progress?`<div class="result"><span class="chip plain">执行中</span><div><b>${esc(Lp.progress)}</b><p>${esc(Lp.by||'')}</p></div><a class="link" href="${esc(VLOOP.framelab)}" target="_blank" rel="noopener">打开内容复刻工作台 ↗</a></div>`:''}</section>`;
@@ -1936,7 +1952,20 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
       if(Lp.slow) h+=`<section class="blk"><div class="blk-h"><h3>慢圈：${esc(Lp.slow.weeks||'几周后')}，看商品评论</h3></div><div class="success">${esc(Lp.slow.metric)}：之前 <b>${esc(Lp.slow.before)}</b> → <b>${esc(Lp.slow.after)}</b>${Lp.slow.n?`（${esc(Lp.slow.n)}）`:''}${Lp.judgement?` <span class="chip ${Lp.judgement==='有效'?'good':'warn'}">${esc(Lp.judgement)}</span>`:''}</div>${Lp.review?`<p class="sub">复盘：${esc(Lp.review)}</p>`:''}</section>`;
     }
     const RW=(VLOOP.rows||[]).find(r=>r.tag===c.tag), VC=RW&&RW.vc;
-    if(VC) h+=`<section class="blk"><div class="blk-h"><h3>依据：视频评论区里怎么说</h3><span class="hint">${VC.n} 条，来自 ${VC.videos} 条视频</span></div><div class="vcell">${vplay({id:VC.ex[0][4]})}<div style="display:grid;gap:8px">${VC.ex.map(([en,zh,src,st])=>`<div class="quote"><span class="en">${esc(en)}</span>${zh&&zh!==en?`<span class="zh">${esc(zh)}</span>`:''}<span class="src"><span class="chip ${(STZH[st]||['','plain'])[1]}">${(STZH[st]||[st])[0]}</span> ${esc(src)}的视频评论</span></div>`).join('')}</div></div></section>`;
+    if(VC){
+      h+=`<section class="blk"><div class="blk-h"><h3>视频评论来源</h3><span class="hint">${VC.n} 条，来自 ${VC.videos} 条视频</span></div><p class="sub">${esc(RW.videoScope||'来源待核，仅供参考')}</p>`;
+      const groups=new Map();
+      for(const ex of VC.ex||[]){
+        const source=ex[2]||'来源待核';
+        if(!groups.has(source)) groups.set(source,[]);
+        groups.get(source).push(ex);
+      }
+      for(const [src,examples] of groups){
+        h+=`<h4>${src==='对标品'?'本款视频 · 未核实购买':esc(src)+' · 非本款证据，仅供参考'}</h4>`;
+        h+=examples.map(([en,zh,,st,id])=>`<div class="vcell">${id?vplay({id}):'<span></span>'}<div class="quote"><span class="en">${esc(en)}</span>${zh&&zh!==en?`<span class="zh">${esc(zh)}</span>`:''}<span class="src">${esc(src==='对标品'?'本款':src)}视频 · ${esc(({good:'正面反馈',bad:'负面反馈'})[st]||(STZH[st]||[st])[0])}</span></div></div>`).join('');
+      }
+      h+='</section>';
+    }
     if(c.voice&&c.voice.length) h+=`<section class="blk"><div class="blk-h"><h3>依据：商品卡评论原话</h3></div>${c.voice.map(([en,zh,src])=>`<div class="quote"><span class="en">${esc(en)}</span><span class="zh">${esc(zh||'')}</span><span class="src">${esc(src||'')}</span></div>`).join('')}</section>`;
     if(c.questions) h+=`<section class="blk"><div class="blk-h"><h3>先回答哪几个问题</h3><span class="hint">品类爆款评论区里问得最多的</span></div>${c.questions.map(q=>`<div class="result"><span class="chip info">${q.n} 次</span><div><b>${esc(q.q)}</b><p>${q.ex&&q.ex[0]?'“'+esc(q.ex[0][0])+'”':''}</p></div><span></span></div>`).join('')}</section>`;
     if(c.kind==='内容'||B.show&&B.show.length) h+=`<section class="blk"><div class="blk-h"><h3>内容怎么拍</h3><span class="who ai">口径里的起步建议</span></div><div class="b3"><div><h4>要讲</h4>${li(B.say)}</div><div><h4>必须拍到</h4>${li(B.show)}</div><div><h4>不要</h4>${li(B.dont)}</div></div>${B.card?`<p class="sub">商品卡同步改：${esc(B.card)}</p>`:''}${B.product?`<p class="sub">产品同步查：${esc(B.product)}</p>`:''}</section>`;
@@ -2330,7 +2359,7 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
   { const own=DETAILS[OWN_ASIN]||{}; const voices=(own.n||0)+Object.values(EVN).reduce((a,b)=>a+(b||0),0);
     $('#libVoices').textContent=voices?voices.toLocaleString():'—';
     $('#libTags').textContent=`${((STT.tags||{}).neg||0)+((STT.tags||{}).pos||0)} 类`; $('#libTagsSub').textContent=CK?`能归进 ${CK.taggedPct}% 的自家原话；词表外的说法 tag.py 会列出来`:'一级固定、别名合并，站内站外同一套';
-    const done=ACTIONS.filter(a=>a.result), eff=done.filter(a=>a.result[1]==='有效').length, bad=done.filter(a=>a.result[1]==='无效').length, wait=ACTIONS.filter(a=>a.state==='wait').length;
+    const done=ACTIONS.filter(a=>a.result), eff=done.filter(a=>a.result[1]==='有效').length, bad=done.filter(a=>a.result[1]==='无效').length, wait=actionCount('等验证','wait');
     $('#libDone').textContent=done.length?`${eff} 有效 · ${bad} 无效`:'—'; $('#libDoneSub').textContent=wait?`还有 ${wait} 条在等结果`:'到期读回后会写在这里';
     const lr=$('#libResults'); if(!done.length) lr.innerHTML=EMPTY('验证过的做法','行动卡到期后 actions.py readback 写回「AI判断」');
     done.forEach(a=>lr.appendChild(el('div',{class:'result'},`<span class="chip ${a.result[0]}">${a.result[1]}</span><div><b>${esc(a.title)}</b><p>${esc(a.result[2]||'')}</p></div><button class="link" type="button" data-act="${a.id}">详情</button>`))); }
@@ -2622,7 +2651,7 @@ table.subterms th,table.subterms td{padding:6px 8px;background:transparent}
 
   /* 起始页 */
   let start='home'; const h=location.hash.slice(1);
-  if(TITLES[h]&&h!=='product') start=h; else { try{ const s=localStorage.getItem('voc-v5'); if(s&&TITLES[s]&&s!=='product') start=s; }catch(e){} }
+  if(TITLES[h]&&h!=='product') start=h; else { try{ const s=localStorage.getItem('voc-v5'); if(s&&TITLES[s]&&s!=='product'&&(s!=='opps'||BUILTIN)) start=s; }catch(e){} }
   go(start); booted=true;
   try{ document.fonts.ready.then(()=>inkAll(true)); }catch(e){}
   addEventListener('resize',()=>inkAll(true));

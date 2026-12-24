@@ -209,6 +209,26 @@ def add_topic(state, topic):
     return cu["id"], "起好了"
 
 
+def video_scope(vc):
+    """旧快照只保留前四条样例。未保留来源的部分不可外推。"""
+    counts = vc.get("sources") or {}
+    if not counts:
+        for ex in vc.get("ex") or []:
+            src = ex[2] if len(ex) > 2 else ""
+            counts[src] = counts.get(src, 0) + 1
+    own = counts.get("对标品", 0)
+    peer = counts.get("竞品", 0)
+    popular = counts.get("品类爆款", 0)
+    unknown = max(0, vc["n"] - own - peer - popular)
+    parts = [f"本款视频 {own} 条"]
+    for name, n in (("竞品视频", peer), ("品类爆款", popular), ("来源待核", unknown)):
+        if n:
+            parts.append(f"{name} {n} 条")
+    if peer or popular or unknown:
+        parts.append("外部及未核实评论仅供参考")
+    return " · ".join(parts)
+
+
 def apply(loop, state, cfg, data_dir=None, own=None):
     """把人的决定叠到重算出来的卡上；算到期和卡住；返回新的 loop（不改传进来的）。"""
     if not loop:
@@ -272,6 +292,13 @@ def apply(loop, state, cfg, data_dir=None, own=None):
         if flags:
             c["stuck"] = [V["stuck"][f] for f in flags]
             stuck_all.append({"id": c["id"], "title": c.get("title"), "why": c["stuck"]})
+    out["rows"] = [dict(r, videoScope=video_scope(r["vc"])) if r.get("vc") else r
+                   for r in loop.get("rows", [])]
+    scopes = {r["tag"]: r["videoScope"] for r in out["rows"] if r.get("videoScope")}
+    for card in cards:
+        scope = scopes.get(card.get("tag"))
+        if scope and card.get("why"):
+            card["why"] = [scope if w.startswith("视频评论区里") else w for w in card["why"]]
     out["cards"] = cards
     out["verifyRules"] = {k: V[k] for k in ("fast_days", "slow_weeks", "min_new_reviews", "min_comments", "effective_drop")}
     out["stuck"] = stuck_all
