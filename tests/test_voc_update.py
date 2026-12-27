@@ -172,8 +172,24 @@ class RealUpgrade(unittest.TestCase):
             original["lines"][0]["name"] = "保留原来的品线名"
             (dest / "lines.json").write_bytes(u.encode(original))
             (dest / ".env").write_bytes(b"LOCAL=demo")
-            before = {p.relative_to(dest): u.sha(p.read_bytes()) for p in dest.rglob("*")
-                      if p.is_file() and ".git" not in p.parts and not u.managed(p.relative_to(dest).as_posix())}
+            # Some Windows Git installations expose directory links as file reparse points.
+            # Verify the links themselves, never traverse their targets to take a data snapshot.
+            def snapshot():
+                out = {}
+                for directory, dirs, files in os.walk(dest, followlinks=False):
+                    if ".git" in dirs:
+                        dirs.remove(".git")
+                    if Path(directory) == dest and "runs" in dirs:
+                        dirs.remove("runs")
+                    for name in dirs + files:
+                        path = Path(directory) / name
+                        rel = path.relative_to(dest).as_posix()
+                        if path.is_symlink():
+                            out[rel] = os.readlink(path)
+                        elif name in files and rel != u.INDEX and not u.managed(rel):
+                            out[rel] = u.sha(path.read_bytes())
+                return out
+            before = snapshot()
             # Recreate a fixture archive from the checkout with canonical LF endings.
             from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
             from cryptography.hazmat.primitives.serialization import Encoding, PublicFormat
@@ -193,10 +209,10 @@ class RealUpgrade(unittest.TestCase):
                 self.assertFalse(offer["conflicts"])
                 result = u.operation(dest, "apply", offer["approval"])
                 self.assertEqual(result["result"], "updated")
-                for n, h in before.items():
-                    self.assertEqual(u.sha((dest / n).read_bytes()), h)
+                self.assertEqual(snapshot(), before)
                 u.operation(dest, "rollback", result["backup"])
                 self.assertFalse((dest / u.INDEX).exists())
+                self.assertEqual(snapshot(), before)
 
 
 if __name__ == "__main__":
