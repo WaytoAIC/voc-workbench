@@ -21,7 +21,11 @@
     "#voc-release-panel button:hover,.voc-ver-bar button:hover{filter:brightness(.94)}",
     "#voc-release-panel .vu-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:17px}",
     ".voc-ver-bar{display:flex;align-items:center;gap:9px;background:var(--surface,#fff);border:1px solid var(--line,#dce3ef);border-radius:12px;margin-bottom:16px;padding:14px 17px;font-size:14px;color:var(--ink,#13233e)}",
-    ".voc-ver-bar button{margin-left:auto}.voc-ver-bar small{color:var(--muted,#61718b)}",
+    ".voc-ver-bar button{margin-left:auto;flex:none}.voc-ver-bar small{color:var(--muted,#61718b)}",
+    ".voc-ver-info{display:flex;flex-wrap:wrap;gap:5px 11px;align-items:center;min-width:0}",
+    ".voc-ver-info .vu-ready{color:#14643c}.voc-ver-info .vu-missing{color:#a3480a}",
+    ".voc-ver-info .vu-receipt{flex-basis:100%;overflow-wrap:anywhere;user-select:text}",
+    ".vu-receipt code{font:12px/1.4 ui-monospace,monospace;user-select:all;overflow-wrap:anywhere}",
     "#voc-release-panel .vu-warning{color:#a2391c;background:#fff2e9;border-radius:8px;padding:10px}",
     "@media(max-width:600px){#voc-release-panel{right:16px;top:auto;bottom:16px}.voc-ver-bar{flex-wrap:wrap}}"
   ].join("\n");
@@ -36,9 +40,28 @@
   const manual = el("button", "检查更新", settings ? "" : "pillbtn");
   manual.type = "button";
   const label = el("small");
+  const readiness = el("small");
+  const receipt = el("small", "", "vu-receipt");
+  function backupText(id) {
+    const row = el("span", "备份编号 ", "vu-receipt");
+    row.append(el("code", id));
+    return row;
+  }
+  function showStatus(s) {
+    label.textContent = "v" + s.version;
+    readiness.className = s.verifier_ready ? "vu-ready" : "vu-missing";
+    readiness.textContent = s.verifier_ready
+      ? (s.project_venv ? "验签就绪 · 项目环境" : "验签就绪")
+      : "缺少验签组件，请让 AI 在项目环境中安装 cryptography";
+    receipt.hidden = !s.backup;
+    receipt.replaceChildren();
+    if (s.backup) receipt.append(backupText(s.backup));
+  }
   if (settings) {
     const bar = el("div", "", "voc-ver-bar");
-    bar.append(el("b", "工作台版本"), label, manual);
+    const info = el("div", "", "voc-ver-info");
+    info.append(el("b", "工作台版本"), label, readiness, receipt);
+    bar.append(info, manual);
     settings.prepend(bar);
   } else {
     document.getElementById("agentBtn")?.before(manual);
@@ -133,11 +156,13 @@
     if (!daily) show("正在检查正式版…");
     try {
       session = await request("status");
-      label.textContent = "v" + session.version;
+      showStatus(session);
       const updated = sessionStorage.getItem("vocUpdated");
       if (daily && updated === session.version) {
         sessionStorage.removeItem("vocUpdated");
-        message("已升级到 v" + updated, "工作台已重新启动。原有品线已通过读取检查。");
+        show("已升级到 v" + updated, "工作台已重新启动。原有品线已通过读取检查。");
+        if (session.backup) panel.append(backupText(session.backup));
+        buttons(["知道了", close, true]);
         return;
       }
       const result = await request("check", {daily});

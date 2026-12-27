@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## v0.3.2 · 2026-12-27
+
+- 在设置中直接查看验签环境与最近一次升级的备份编号。升级完成、自动重启后，确认框会同时显示新版本和备份编号。
+- Settings show signature verification readiness and the latest backup ID. The success message includes the backup ID after the workbench restarts.
+
 ## v0.3.1 · 2026-12-27
 
 - 重新打开工作台时自动使用项目里已就绪的验签环境。遇到无法核实任务状态的情况，保留原程序并说明需要的权限。
