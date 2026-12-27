@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## v0.3.1 · 2026-12-27
+
+- 重新打开工作台时自动使用项目里已就绪的验签环境。遇到无法核实任务状态的情况，保留原程序并说明需要的权限。
+- 保留升级当天的检查记录，网页和 AI 继续共用。接入指南补充了依赖准备、重新打开和验收步骤。
+- The public server and update CLI reuse a working project virtual environment on restart. Failed process checks now stop installation with an actionable error.
+- A completed upgrade counts as today's check across the browser and CLI. The guide now covers setup and restart verification.
+
 ## v0.3.0 · 2026-12-27
 
 - 新增正式版每日检查、明天提醒和确认升级。网页与 AI 共用检查记录，老用户可从 Git 或 ZIP 安装接入。

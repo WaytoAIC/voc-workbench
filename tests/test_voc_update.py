@@ -53,7 +53,7 @@ class UpdateTests(unittest.TestCase):
                     "history": {"1.2.2": {n: u.sha(b) for n, b in self.old.items()}}}
         self.latest = self.mock("latest", return_value=(self.v, {}))
         self.mock("asset", side_effect=lambda v, n, meta: self.envelope() if n == u.INDEX else self.zip)
-        self.mock("busy", return_value=None)
+        self.mock("scan_tasks", return_value=None)
         self.probe = self.mock("probe", return_value=None)
 
     def mock(self, name, *args, **kw):
@@ -77,6 +77,32 @@ class UpdateTests(unittest.TestCase):
         self.mock("today", return_value="2099-01-01")
         self.assertFalse(u.check(self.root, True).get("muted"))
         self.assertEqual(self.latest.call_count, 3)
+
+    def test_completed_install_counts_as_check(self):
+        self.apply()
+        self.latest.reset_mock()
+        self.assertTrue(u.check(self.root, True)["cached"])
+        self.latest.assert_not_called()
+        self.mock("today", return_value="2099-01-01")
+        self.assertEqual(u.check(self.root, True)["result"], "current")
+        self.latest.assert_called_once()
+
+    def test_process_access_failure_keeps_original_files(self):
+        for error in [PermissionError(), u.subprocess.TimeoutExpired("ps", 5),
+                      u.subprocess.CalledProcessError(1, "ps")]:
+            with self.subTest(error=error), patch.object(u, "scan_tasks", side_effect=error):
+                with self.assertRaisesRegex(u.Stop, "无法核实"):
+                    self.apply()
+                self.assertFalse((self.root / u.INDEX).exists())
+                self.assertFalse(u.status(self.root)["pending"])
+                self.assertIn("查询本机进程", u.status(self.root)["last"]["message"])
+                for name, data in self.old.items():
+                    self.assertEqual((self.root / name).read_bytes(), data)
+        # Also reject an inaccessible process table at the final pre-write check.
+        with patch.object(u, "scan_tasks", side_effect=[None, PermissionError()]):
+            with self.assertRaisesRegex(u.Stop, "无法核实"):
+                self.apply()
+        self.assertFalse(list(u.state(self.root).glob("*/backup.json")))
 
     def test_offline(self):
         self.latest.side_effect = u.Stop("offline")
@@ -158,6 +184,48 @@ class UpdateTests(unittest.TestCase):
         release = u.verify(u.read(HERE / u.INDEX))
         self.assertEqual(u.actual(HERE, release["files"]), release["files"])
         self.assertEqual(release["version"], u.VERSION)
+
+
+class ReadinessTests(unittest.TestCase):
+    def test_macos_scan_requires_process_list_and_cwd(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(u.sys, "platform", "darwin"), \
+             patch.object(u.subprocess, "check_output") as ps, patch.object(u.subprocess, "run") as lsof:
+            root = Path(tmp).resolve()
+            ps.return_value = b""
+            with self.assertRaisesRegex(u.Stop, "无法核实"):
+                u.busy(root)
+            ps.return_value = f"{os.getpid()} python\n666 python serve.py --port 1234".encode()
+            lsof.return_value = u.subprocess.CompletedProcess([], 1, stdout=b"")
+            with self.assertRaisesRegex(u.Stop, "无法核实"):
+                u.busy(root)
+            lsof.return_value = u.subprocess.CompletedProcess([], 0, stdout=f"n{root}".encode())
+            if os.name != "nt":
+                with self.assertRaisesRegex(u.Stop, "尚未退出"):
+                    u.busy(root)
+            lsof.return_value = u.subprocess.CompletedProcess([], 0, stdout=b"n/another-install")
+            u.busy(root)
+
+    def test_project_python_requires_functional_verifier(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {"PYTHON": ""}):
+            root = Path(tmp).resolve() / "Example Space"
+            env = root / ".venv"
+            exe = env / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
+            exe.parent.mkdir(parents=True)
+            exe.touch(mode=0o755)
+            self.assertIsNone(u.project_python(root))
+            (env / "pyvenv.cfg").touch()
+            with patch.object(u.subprocess, "run") as probe:
+                probe.return_value.returncode = 1
+                self.assertIsNone(u.project_python(root))
+                probe.return_value.returncode = 0
+                self.assertEqual(u.project_python(root), exe)
+                with patch.object(u.sys, "prefix", str(env)):
+                    self.assertIsNone(u.project_python(root))
+                with patch.dict(os.environ, {"PYTHON":"custom"}), patch.object(u, "verifier_ready", return_value=True):
+                    self.assertIsNone(u.project_python(root))
+            with patch.object(u.os, "execv") as restart:
+                u.use_project_python(root)
+                restart.assert_not_called()
 
 
 @unittest.skipUnless(os.getenv("VOC_TEST_OLD"), "CI uses a separate old checkout")

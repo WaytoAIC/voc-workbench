@@ -21,7 +21,7 @@ import urllib.parse
 import urllib.request
 import zipfile
 
-VERSION = "0.3.0"
+VERSION = "0.3.1"
 PUBLIC_KEY = "725a09b563087ab83af04fdb7814db7b722cc83af40553a38a08f51cb8ccd2fa"
 REPO = "WaytoAIC/voc-workbench"
 API = "https://api.github.com/repos/" + REPO + "/releases"
@@ -312,10 +312,22 @@ def payload(doc, data):
         return result
 
 
+SCAN_ERROR = ("无法核实工作台或分析任务的运行状态，已停止更新。请允许官方更新器查询本机进程后重新检查。"
+              "不要修改更新器、跳过检查或强行覆盖文件。")
+
+
 def busy(root):
     need(not (state(root) / "busy").exists(), "还有工作在运行，请完成后再更新")
+    try:
+        scan_tasks(root)
+    except (OSError, subprocess.SubprocessError) as exc:
+        raise Stop(SCAN_ERROR) from exc
+
+
+def scan_tasks(root):
     if sys.platform == "darwin":
         rows = subprocess.check_output(["/bin/ps", "-ax", "-o", "pid=,command="], timeout=5).decode(errors="replace")
+        need(any(row.split(None, 1)[0] == str(os.getpid()) for row in rows.splitlines() if row.strip()), SCAN_ERROR)
         for row in rows.splitlines():
             parts = row.split(None, 1)
             if len(parts) != 2 or not parts[0].isdigit() or int(parts[0]) == os.getpid():
@@ -323,17 +335,19 @@ def busy(root):
             cmd = parts[1]
             if not re.search(r"(?:^|[/\\ ])(?:serve|tag|import_reviews|pipeline|weekly|weekly_loop|loop|loop_feishu|fm_pull|ss_pull)\.py(?:\s|$)", cmd):
                 continue
+            path = str(root)
+            need(path + "/" not in cmd, "工作台或分析任务尚未退出")
             proc = subprocess.run(["/usr/sbin/lsof", "-a", "-p", parts[0], "-d", "cwd", "-Fn"],
                                   capture_output=True, timeout=6)
-            path = str(root)
-            need(path + "/" not in cmd and not any(n == "n" + path or n.startswith("n" + path + "/")
-                 for n in proc.stdout.decode(errors="replace").splitlines()), "工作台或分析任务尚未退出")
+            cwd = [n[1:] for n in proc.stdout.decode(errors="replace").splitlines() if n.startswith("n/")]
+            need(proc.returncode == 0 and len(cwd) == 1, SCAN_ERROR)
+            need(not (cwd[0] == path or cwd[0].startswith(path + "/")), "工作台或分析任务尚未退出")
     elif os.name == "nt":
         script = ("Get-CimInstance Win32_Process -Filter \"Name LIKE 'python%.exe'\" -ErrorAction Stop | "
-                  "Where-Object {$_.ProcessId -ne " + str(os.getpid()) + "} | ForEach-Object {$_.CommandLine}")
+                  "ForEach-Object { if (!$_.CommandLine) { throw 'No command line' }; $_.CommandLine }")
         proc = subprocess.run(["powershell.exe", "-NoProfile", "-NonInteractive", "-Command", script],
                               capture_output=True, timeout=12)
-        need(proc.returncode == 0, "无法确认运行状态，请先关闭分析任务")
+        need(proc.returncode == 0 and proc.stdout.strip(), SCAN_ERROR)
         pattern = rb"(?:^|[\\/\s])(?:serve|tag|import_reviews|pipeline|weekly|weekly_loop|loop|loop_feishu|fm_pull|ss_pull)\.py(?:[\s\x22]|$)"
         need(not re.search(pattern, proc.stdout, re.I), "请先结束其他运行中的工作台和分析任务")
 
@@ -414,6 +428,7 @@ def install(root, approval):
     report = plan(root, env)
     need(report["version"] == v and report["approval"] == approval, "版本或本地文件已变，请重新检查并确认")
     need(not report["conflicts"], "以下文件有自己的改动，未覆盖：" + "、".join(report["conflicts"]))
+    busy(root)
     doc = env["release"]
     data = payload(doc, asset(v, PACKAGE, meta))
     data[INDEX] = encode(env)
@@ -446,7 +461,8 @@ def install(root, approval):
         need(actual(root, doc["files"]) == doc["files"], "安装后内容不符")
         probe(root)
         save(d / "backup-id.json", tx)
-        (d / "check.json").unlink(missing_ok=True)
+        save(d / "check.json", {"day": today(), "base": v,
+                                "report": {"result": "current", "installed": v, "version": v}})
         (d / "pending.json").unlink()
     except BaseException:
         restore(root, tx, True)
@@ -484,16 +500,55 @@ def operation(root, action, token):
             raise
 
 
+def verifier_ready():
+    try:
+        from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
+        return True
+    except (ImportError, OSError):
+        return False
+
+
+def project_python(root):
+    # Only look inside this installation. Keep an explicitly selected working Python.
+    env = root / ".venv"
+    if env.is_symlink() or not (env / "pyvenv.cfg").is_file() or Path(sys.prefix).resolve() == env.resolve():
+        return None
+    if os.environ.get("PYTHON") and verifier_ready():
+        return None
+    exe = env / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
+    if exe.parent.is_symlink() or not exe.is_file() or not os.access(exe, os.X_OK):
+        return None
+    try:
+        probe = subprocess.run([str(exe), "-I", "-B", "-c",
+                                "from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey"],
+                               cwd=root, capture_output=True, timeout=5)
+        return exe if probe.returncode == 0 else None
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
+def use_project_python(root):
+    # Never launch an executable from an arbitrary --root passed to the standalone installer.
+    if (Path(__file__).resolve() != root / "工作台/voc_update.py" or
+            not (root / INDEX).is_file() or (root / "scripts/export_public.py").exists()):
+        return
+    exe = project_python(root)
+    if exe and Path(sys.executable).absolute() != exe.absolute():
+        os.execv(str(exe), [str(exe), "-B", *sys.argv])
+
+
 def status(root):
     d = state(root)
     info = current(root)
-    return {"version": info["release"]["version"] if info else "未接入", "backup": read(d / "backup-id.json"),
+    return {"verifier_ready": verifier_ready(), "project_venv": Path(sys.prefix).resolve() == (root / ".venv").resolve(),
+            "version": info["release"]["version"] if info else "未接入", "backup": read(d / "backup-id.json"),
             "pending": bool(read(d / "pending.json")), "last": read(d / "last.json")}
 
 
 def serve(root, handler, port):
     """Only the public interactive server has this wrapper. Offline exports have no updater."""
     import http.server
+    use_project_python(root)
     d = state(root)
     key = secrets.token_urlsafe(32)
     session = secrets.token_hex(10)
@@ -617,6 +672,7 @@ def main():
     parser.add_argument("--version")
     args = parser.parse_args()
     root = args.root.resolve()
+    use_project_python(root)
     if args.action == "recover":
         need((root / "runs/voc-update/pending.json").is_file(), "没有待恢复的操作")
     else:

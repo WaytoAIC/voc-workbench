@@ -76,9 +76,9 @@
 
 ## 已经安装过工作台？
 
-**请先保留原目录。** 第一次按 [老用户接入指南](docs/云更新.md) 操作，Git 克隆和 ZIP 解压版都可以接入。以后每天第一次打开工作台或请 AI 工作时会检查正式版。点击「立即升级」或向 AI 确认后，自动备份、安装并验证。侧边栏「设置 → 检查更新」可手动检查。「更新数据」只处理评论和业务数据。
+**请先保留原目录。** 可让 AI 在原目录准备验签环境，确认后再升级。接入后正常打开即可，无需手动激活项目的 .venv。第一次按 [老用户接入指南](docs/云更新.md) 操作，Git 克隆和 ZIP 解压版都可以接入。以后每天第一次打开工作台或请 AI 工作时会检查正式版。点击「立即升级」或向 AI 确认后，自动备份、安装并验证。侧边栏「设置 → 检查更新」可手动检查。「更新数据」只处理评论和业务数据。
 
-Already installed? Keep your existing folder and follow the [one-time setup](docs/云更新.md). Both Git and ZIP installations can opt in. The app checks stable releases once per local day. It asks before installing, backs up program files and keeps your data in place. Install cryptography in the same Python environment for signature verification.
+Already installed? Keep your existing folder and follow the [one-time setup](docs/云更新.md). Both Git and ZIP installations can opt in. The app checks stable releases once per local day. It asks before installing, backs up program files and keeps your data in place. Install cryptography in the project .venv once. The public server and updater reuse this environment on restart.
 
 自带一条示例品线「浴室地垫」：TikTok 4 款 + 亚马逊 3 款，约 1500 条评论、58 条带货视频、257 条品类爆款视频及评论区，全部是 2026-12 拉的真实公开数据。
 

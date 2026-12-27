@@ -71,7 +71,7 @@ fi
 case "$CMD" in
   up)
     if curl -s -m 2 "http://127.0.0.1:$PORT/api/health" >/dev/null; then echo "已经在跑：http://127.0.0.1:$PORT"; else
-      nohup $PY 工作台/serve.py --port "$PORT" >"$LOG" 2>&1 &
+      nohup "$PY" 工作台/serve.py --port "$PORT" >"$LOG" 2>&1 &
       sleep 2; curl -s -m 3 "http://127.0.0.1:$PORT/api/health" >/dev/null && echo "起来了：http://127.0.0.1:$PORT" || { echo "没起来，看 $LOG"; tail -5 "$LOG"; exit 1; }
     fi
     [ "${1:-}" = "--no-open" ] || open "http://127.0.0.1:$PORT" ;;
