@@ -72,7 +72,13 @@
 - 产品总览除了「最该改的 3 件事」，还单独列出：好评里的「但是」（给了 4–5 星还在说的问题）、买家自己在补救（另垫防滑垫、自己裁剪……）、谁在买和用在哪。
 - 两个平台的评论放进同一套标签：亚马逊评论 + TikTok 商品卡评论 + TikTok 视频评论区。
 - 页面上的数字全部由脚本算，模型只负责读评论、写中文意思、归类（只能用口径里的词）。
-- 本机跑，只用 Python 标准库，不需要装任何依赖。
+- 基本分析在本机运行，只用 Python 标准库。安装新版前用 cryptography 验证官方签名。
+
+## 已经安装过工作台？
+
+**请先保留原目录。** 第一次按 [老用户接入指南](docs/云更新.md) 操作，Git 克隆和 ZIP 解压版都可以接入。以后每天第一次打开工作台或请 AI 工作时会检查正式版。点击「立即升级」或向 AI 确认后，自动备份、安装并验证。侧边栏「设置 → 检查更新」可手动检查。「更新数据」只处理评论和业务数据。
+
+Already installed? Keep your existing folder and follow the [one-time setup](docs/云更新.md). Both Git and ZIP installations can opt in. The app checks stable releases once per local day. It asks before installing, backs up program files and keeps your data in place. Install cryptography in the same Python environment for signature verification.
 
 自带一条示例品线「浴室地垫」：TikTok 4 款 + 亚马逊 3 款，约 1500 条评论、58 条带货视频、257 条品类爆款视频及评论区，全部是 2026-12 拉的真实公开数据。
 

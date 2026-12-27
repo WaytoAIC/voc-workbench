@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## v0.3.0 · 2026-12-27
+
+- 新增正式版每日检查、明天提醒和确认升级。网页与 AI 共用检查记录，老用户可从 Git 或 ZIP 安装接入。
+- 安装前校验签名并备份程序，自动检查原有品线，遇到自定义程序改动会停止。分析数据与配置留在本地。
+- Added daily stable release checks, deferral and approval from the browser or AI. Existing Git and ZIP copies can enroll once.
+- Updates verify signatures, back up code, check product lines and stop on local code changes. Local data and configuration stay in place.
+
 - 评论明细跟随款式、主题和评价类型筛选，显示日期、来源和匿名编号。行动卡分开标注本款与外部视频反馈。首页和行动页共用状态统计，明确展示上限和演示数据。
 - Review details now follow variant and topic filters. Video comments are grouped by source, and the dashboard uses the same action counts as the action list.
 

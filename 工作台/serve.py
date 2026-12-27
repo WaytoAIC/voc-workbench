@@ -665,6 +665,15 @@ if __name__ == "__main__":
         sys.exit("找不到页面：工作台/index.html")
     if not LINES:
         sys.exit("lines.json 里没有能加载的品线")
+    # Only the exported student edition ships this component.
+    if (HERE / "voc_update.py").is_file() and (ROOT / "voc-release.json").is_file():
+        sys.path.insert(0, str(HERE))
+        import voc_update
+        try:
+            voc_update.serve(ROOT, Handler, PORT)
+        except voc_update.Stop as exc:
+            sys.exit(str(exc))
+        sys.exit(0)
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
     print(f"VOC 工作台（亚马逊 + TikTok）：http://127.0.0.1:{PORT}   品线：{'、'.join(l.name for l in LINES.values())}  （Ctrl+C 停止）")
     srv.serve_forever()

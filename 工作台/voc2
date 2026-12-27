@@ -61,6 +61,13 @@ tag_all() {
 }
 
 CMD="${1:-}"; shift || true
+# Public installs serialize data jobs with program updates.
+if [ -f 工作台/voc_update.py ] && [ -f voc-release.json ] && [ "${VOC_JOB_LOCKED:-}" != 1 ]; then
+  case "$CMD" in
+    up|down|stop|restart|status|log|lines|"") ;;
+    *) exec "$PY" -B 工作台/voc_update.py run-job "$CMD" "$@" ;;
+  esac
+fi
 case "$CMD" in
   up)
     if curl -s -m 2 "http://127.0.0.1:$PORT/api/health" >/dev/null; then echo "已经在跑：http://127.0.0.1:$PORT"; else
