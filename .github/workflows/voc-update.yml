@@ -28,7 +28,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python -m pip install --only-binary=:all: cryptography
+      - run: "python -m pip install --only-binary=:all: cryptography"
       - name: Verify the published files and rehearse an upgrade and rollback
         working-directory: current
         env:
