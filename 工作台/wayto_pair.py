@@ -89,7 +89,7 @@ class Release:
             raw=self.index(env)
             files[u.INDEX]=[u.sha(raw),len(raw),self.spec["modes"][u.INDEX]]
         return dict(app=self.APP,version=v,seq=major*10**12+minor*10**6+patch,files=files,
-                    notes=" ".join(doc["notes"]),archive=doc.get("zip_sha256"))
+                    notes=" ".join(doc.get("notes",[])),archive=doc.get("zip_sha256"))
 
     def index(self,env):
         return u.encode(env)+(b"\n" if self.spec.get("newline") else b"")
