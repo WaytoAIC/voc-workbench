@@ -21,7 +21,7 @@ import urllib.parse
 import urllib.request
 import zipfile
 
-VERSION = "0.4.0"
+VERSION = "0.4.1"
 PUBLIC_KEY = "725a09b563087ab83af04fdb7814db7b722cc83af40553a38a08f51cb8ccd2fa"
 REPO = "WaytoAIC/voc-workbench"
 API = "https://api.github.com/repos/" + REPO + "/releases"

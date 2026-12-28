@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## v0.4.1 · 2026-12-28
+
+- 设置页列出每款已接入产品的版本，方便升级后核对。
+- Settings now display the installed version of each linked product.
+
 ## v0.4.0 · 2026-12-28
 
 - Mac 独立安装可与看图复刻工具统一查新版。网页与 AI 共享每日记录，一次确认整批升级。

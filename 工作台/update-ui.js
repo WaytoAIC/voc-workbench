@@ -48,7 +48,10 @@
     return row;
   }
   function showStatus(s) {
-    label.textContent = "v" + s.version + (s.joint ? " · 已接入统一更新" : "");
+    const names = {"voc-workbench":"VOC 工作台", "screenshot-to-skill":"看图复刻工具"};
+    label.textContent = s.joint
+      ? Object.entries(s.products).map(([k,v]) => (names[k] || k) + " v" + v).join("  ·  ")
+      : "v" + s.version;
     readiness.className = s.verifier_ready ? "vu-ready" : "vu-missing";
     readiness.textContent = s.verifier_ready
       ? (s.project_venv ? "验签就绪 · 项目环境" : "验签就绪")
