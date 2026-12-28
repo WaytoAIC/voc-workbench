@@ -31,6 +31,11 @@ class Joint(unittest.TestCase):
                 p=root/n
                 p.parent.mkdir(parents=True,exist_ok=True)
                 shutil.copy2(BASE/n,p)
+            # A foreign --root cannot control another installed copy.
+            spec=importlib.util.spec_from_file_location("installed_voc",root/"工作台/voc_update.py")
+            installed=importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(installed)
+            external,u=u,installed
             orig={n:n.encode() for n in w.FILES}
             orig["SKILL.md"]=b"---\nname: screenshot-to-skill\n---\n"
             orig["examples/order.json"]=u.encode([dict(id=i) for i in range(13)])
@@ -51,11 +56,13 @@ class Joint(unittest.TestCase):
                      previous=manifest("1.0.0",orig),zip_sha256=u.sha(buf.getvalue()))
             key=Ed25519PrivateKey.generate()
             env=dict(release=doc,signature=key.sign(u.encode(doc)).hex())
-            with patch.object(w,"PUB",key.public_key().public_bytes(Encoding.Raw,PublicFormat.Raw).hex()), \
+            with patch.object(w,"u",u), patch.object(w,"PUB",key.public_key().public_bytes(Encoding.Raw,PublicFormat.Raw).hex()), \
                  patch.object(w,"upstream",side_effect=lambda k:voc if k==w.VOC else env) as upstream, \
                  patch.object(w,"asset",return_value=buf.getvalue()) as download, \
                  patch.object(u,"probe"), patch.object(u,"scan_tasks"):
                 w.connect(root,skill)
+                with self.assertRaises(external.Stop):
+                    external.check(root,True)
                 offer=u.check(root,True)
                 self.assertEqual(len(offer["updates"]),1)
                 self.assertTrue(u.check(root,True)["muted"])
