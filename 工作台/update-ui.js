@@ -48,7 +48,7 @@
     return row;
   }
   function showStatus(s) {
-    label.textContent = "v" + s.version;
+    label.textContent = "v" + s.version + (s.joint ? " · 已接入统一更新" : "");
     readiness.className = s.verifier_ready ? "vu-ready" : "vu-missing";
     readiness.textContent = s.verifier_ready
       ? (s.project_venv ? "验签就绪 · 项目环境" : "验签就绪")
@@ -105,7 +105,7 @@
   async function install(offer) {
     if (installing) return;
     installing = true;
-    show("正在升级到 v" + offer.version, "正在核对签名、备份并重启工作台。请暂时不要编辑数据或关闭页面。");
+    show(offer.updates ? "正在统一升级" : "正在升级到 v" + offer.version, "正在核对签名、备份并重启工作台。请暂时不要编辑数据或关闭页面。");
     try {
       await request("apply", {approval:offer.approval});
       for (let i = 0; i < 240; i++) {
@@ -127,7 +127,9 @@
     }
   }
   function offerUpdate(offer) {
-    show("可以升级到 v" + offer.version, "当前版本 v" + offer.installed);
+    if (offer.updates) {
+      show("有 " + offer.updates.length + " 项更新", "已接入的工具一起检查，确认后会先备份，再重启工作台。");
+    } else show("可以升级到 v" + offer.version, "当前版本 v" + offer.installed);
     const list = el("ul");
     for (const n of offer.notes) list.append(el("li", n));
     panel.append(list);
@@ -137,14 +139,14 @@
     panel.append(details);
     panel.append(el("p", "请先保存编辑。升级会备份程序并重启工作台，保留品线、评论、行动卡和本机配置。"));
     const later = ["明天提醒", async () => {
-      try { await request("later", {version:offer.version}); close(); }
+      try { await request("later", {version:offer.version, approval:offer.approval}); close(); }
       catch (e) { message("未能保存提醒", e.message); }
     }];
     if (offer.conflicts.length) {
       panel.append(el("p", "这些文件有本地改动，已暂停升级。请先让 AI 核对差异：" + offer.conflicts.join("、"), "vu-warning"));
       buttons(later, ["关闭", close]);
     } else {
-      buttons(later, ["立即升级", () => install(offer), true]);
+      buttons(later, [offer.updates ? "全部升级" : "立即升级", () => install(offer), true]);
     }
   }
   async function check(daily) {
@@ -160,7 +162,9 @@
       const updated = sessionStorage.getItem("vocUpdated");
       if (daily && updated === session.version) {
         sessionStorage.removeItem("vocUpdated");
-        show("已升级到 v" + updated, "工作台已重新启动。原有品线已通过读取检查。");
+        show(session.joint ? "统一升级完成" : "已升级到 v" + updated, "工作台已重新启动。原有品线已通过读取检查。");
+        if (session.joint) for (const [id, v] of Object.entries(session.products))
+          panel.append(el("p", id + "  v" + v));
         if (session.backup) panel.append(backupText(session.backup));
         buttons(["知道了", close, true]);
         return;
@@ -171,7 +175,7 @@
       else if (!daily) message("已是最新正式版", "当前版本 v" + session.version);
     } catch (e) {
       manual.title = e.message;
-      if (!daily || /验签组件|恢复/.test(e.message)) message("暂时无法检查更新", e.message);
+      if (!daily || /验签组件|恢复|整批暂停/.test(e.message)) message("暂时无法检查更新", e.message);
     } finally {
       manual.disabled = false;
       pending = false;

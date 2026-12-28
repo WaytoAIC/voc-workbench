@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## v0.4.0 · 2026-12-28
+
+- Mac 独立安装可与看图复刻工具统一查新版。网页与 AI 共享每日记录，一次确认整批升级。
+- Independent Mac installations can share daily checks, approval and rollback with Screenshot to Skill.
+
 ## v0.3.2 · 2026-12-27
 
 - 在设置中直接查看验签环境与最近一次升级的备份编号。升级完成、自动重启后，确认框会同时显示新版本和备份编号。

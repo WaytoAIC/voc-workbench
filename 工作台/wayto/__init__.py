@@ -1,0 +1,1 @@
+"""Bundled WaytoAIC update coordinator."""

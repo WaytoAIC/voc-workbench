@@ -154,3 +154,7 @@ python3 -m unittest discover -s tests
 MIT。示例数据只供学习使用。
 
 由 [Way to AIC](https://github.com/WaytoAIC) 出品。
+
+## 统一更新 · Shared updates
+
+可选接入[看图复刻工具与 VOC 统一更新](docs/云更新.md)。Mac 上每天只提醒一次。One daily prompt covers both linked products on macOS.

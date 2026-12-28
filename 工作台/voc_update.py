@@ -21,7 +21,7 @@ import urllib.parse
 import urllib.request
 import zipfile
 
-VERSION = "0.3.2"
+VERSION = "0.4.0"
 PUBLIC_KEY = "725a09b563087ab83af04fdb7814db7b722cc83af40553a38a08f51cb8ccd2fa"
 REPO = "WaytoAIC/voc-workbench"
 API = "https://api.github.com/repos/" + REPO + "/releases"
@@ -263,7 +263,33 @@ def today():
     return datetime.date.today().isoformat()
 
 
+def shared_file(name):
+    return Path.home()/".waytoaic"/"updates-v1"/name
+
+
+def enrolled(root):
+    if os.name!="posix":
+        return False
+    path=shared_file("registry.json")
+    if not path.is_file():
+        return False
+    data=read(path)
+    return data.get("voc-workbench",{}).get("root")==str(root)
+
+
+def joint(root):
+    need(os.name=="posix" and Path(__file__).resolve()==root/"工作台/voc_update.py",
+         "请使用原工作台内置的统一更新入口")
+    need(verifier_ready(),"升级需要验签组件，请在工作台项目环境准备 cryptography")
+    if __name__=="__main__":
+        sys.modules.setdefault("voc_update",sys.modules[__name__])
+    import wayto_pair
+    return wayto_pair
+
+
 def check(root, daily=False):
+    if enrolled(root):
+        return joint(root).preview(root,daily)
     d = state(root)
     with lock(d, wait=12):
         need(not (d / "pending.json").exists(), "上次更新中断，请运行 recover")
@@ -291,7 +317,9 @@ def check(root, daily=False):
         return report
 
 
-def later(root, v):
+def later(root, v, approval=None):
+    if enrolled(root):
+        return joint(root).execute(root,"later",approval)
     version(v)
     save(state(root) / "later.json", [today(), v])
     return {"result": "later"}
@@ -482,7 +510,9 @@ def operation(root, action, token):
     d = state(root)
     with lock(d), lock(d, "job"):
         try:
-            if action == "apply":
+            if enrolled(root):
+                result = joint(root).execute(root,action,token)
+            elif action == "apply":
                 result = install(root, token)
             else:
                 busy(root)
@@ -540,9 +570,14 @@ def use_project_python(root):
 def status(root):
     d = state(root)
     info = current(root)
-    return {"verifier_ready": verifier_ready(), "project_venv": Path(sys.prefix).resolve() == (root / ".venv").resolve(),
-            "version": info["release"]["version"] if info else "未接入", "backup": read(d / "backup-id.json"),
-            "pending": bool(read(d / "pending.json")), "last": read(d / "last.json")}
+    linked = enrolled(root)
+    shared = read(shared_file("last.json"),{}) if linked else {}
+    products = ({k:v["current"]["manifest"]["version"] for k,v in read(shared_file("registry.json")).items()}
+                if linked else {})
+    return {"products": products, "joint": linked, "verifier_ready": verifier_ready(), "project_venv": Path(sys.prefix).resolve() == (root / ".venv").resolve(),
+            "version": info["release"]["version"] if info else "未接入", "backup": shared.get("backup") or read(d / "backup-id.json"),
+            "pending": bool(read(d / "pending.json")) or (linked and shared_file("pending.json").exists()),
+            "last": read(d / "last.json")}
 
 
 def serve(root, handler, port):
@@ -598,11 +633,11 @@ def serve(root, handler, port):
                 if self.path.split("?")[0] == "/api/update/check":
                     return self._j(check(root, daily=req.get("daily") is True))
                 if self.path.split("?")[0] == "/api/update/later":
-                    return self._j(later(root, req["version"]))
+                    return self._j(later(root, req["version"],req.get("approval")))
                 need(self.path.split("?")[0] == "/api/update/apply", "未知动作")
-                offer = read(d / "check.json", {}).get("report", {})
+                offer = (joint(root).offer() if enrolled(root) else read(d / "check.json", {}).get("report", {}))
                 token = req.get("approval")
-                need(token and token == offer.get("approval") and not offer["conflicts"], "请重新查看更新和本地改动")
+                need(token and token == offer.get("approval") and not offer.get("conflicts"), "请重新查看更新和本地改动")
                 with gate:
                     need(not jobs["action"] and not jobs["running"], "正在处理任务，请稍后再试")
                     with lock(d, "job"):
@@ -613,7 +648,7 @@ def serve(root, handler, port):
                 return self._j({"error": failure(exc)}, 409)
 
     with lock(d, "service"):
-        need(not (d / "pending.json").exists(), "上次更新中断，请先用独立接入工具执行 recover")
+        need(not status(root)["pending"], "上次更新中断，请先执行 recover")
         with http.server.ThreadingHTTPServer(("127.0.0.1", port), Live) as srv:
             srv.daemon_threads = False
             save(d / "live.json", {"port": port, "session": session})
@@ -627,7 +662,7 @@ def serve(root, handler, port):
             operation(root, "apply", jobs["action"])
         except Exception as exc:
             save(d / "last.json", {"result": "error", "message": failure(exc)})
-            if (d / "pending.json").exists():
+            if status(root)["pending"]:
                 raise
     os.execv(sys.executable, [sys.executable, "-B", str(root / "工作台/serve.py"), "--port", str(port)])
 
@@ -648,7 +683,7 @@ def active_apply(root, token, live):
         try:
             seen = query("status")
             if seen["session"] != old["session"]:
-                need(seen["last"] and seen["last"]["result"] == "updated" and seen["version"] != old["version"],
+                need(seen["last"] and seen["last"]["result"] == "updated" and (seen["version"] != old["version"] or seen["last"].get("verified")),
                      (seen["last"] or {}).get("message", "更新没有完成"))
                 return seen["last"]
         except OSError:
@@ -661,29 +696,34 @@ def main():
         root = Path(__file__).resolve().parents[1]
         d = state(root)
         with lock(d, "job"):
-            need(not (d / "pending.json").exists(), "请先恢复中断的升级")
+            need(not status(root)["pending"], "请先恢复中断的升级")
             env = dict(os.environ, VOC_JOB_LOCKED="1")
             sys.exit(subprocess.call(["/bin/bash", str(root / "工作台/voc2"), *sys.argv[2:]], cwd=root, env=env))
     parser = argparse.ArgumentParser(description="VOC 官方更新工具")
-    parser.add_argument("action", choices=["check", "apply", "later", "rollback", "recover", "status"])
+    parser.add_argument("action", choices=["connect", "check", "apply", "later", "rollback", "recover", "status"])
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--daily", action="store_true")
     parser.add_argument("--approve", default="")
     parser.add_argument("--version")
+    parser.add_argument("--skill",type=Path)
     args = parser.parse_args()
     root = args.root.resolve()
     use_project_python(root)
     if args.action == "recover":
-        need((root / "runs/voc-update/pending.json").is_file(), "没有待恢复的操作")
+        need((root / "runs/voc-update/pending.json").is_file() or (enrolled(root) and shared_file("pending.json").is_file()), "没有待恢复的操作")
     else:
         current(root)
     d = state(root)
+    if args.action == "connect":
+        with lock(d,"service"), lock(d), lock(d,"job"):
+            busy(root)
+            return joint(root).connect(root,args.skill)
     if args.action == "status":
         return status(root)
     if args.action == "check":
         return check(root, args.daily)
     if args.action == "later":
-        return later(root, args.version)
+        return later(root, args.version,args.approve)
     with contextlib.ExitStack() as locks:
         try:
             locks.enter_context(lock(d, "service"))
