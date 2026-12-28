@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## v0.4.2 · 2026-12-28
+
+- Mac 无窗口启动会等待本机服务就绪，核对端口、工作台会话和版本。若端口已被其他服务占用，保留原服务并提示。支持补登记独立安装的看图复刻工具 1.1.1。
+- On macOS the launcher now checks readiness, port, session and version before reporting success. It leaves other services untouched. Existing standalone Screenshot to Skill 1.1.1 installations can also join.
+
 ## v0.4.1 · 2026-12-28
 
 - 设置页列出每款已接入产品的版本，方便升级后核对。

@@ -147,10 +147,22 @@ def item(root, key, env):
     legacy=not is_voc and not location(root,HOOK).exists()
     if not is_voc and not legacy:
         current=signed_skill(env)
-        if current["version"]!="1.1.0" and any(
-                not location(root,n).is_file() or u.sha(location(root,n).read_bytes())!=h
-                for n,h in current["files"].items()):
-            env=json.loads(asset(SKILL,"1.1.0","skill-release.json"))
+        def matches(doc):
+            return all(location(root, n).is_file() and u.sha(location(root, n).read_bytes()) == h
+                       for n, h in doc["files"].items())
+
+        if not matches(current):
+            for prior in ("1.1.1", "1.1.0"):
+                if u.version(prior) >= u.version(current["version"]):
+                    continue
+                earlier = json.loads(asset(SKILL, prior, "skill-release.json"))
+                doc = signed_skill(earlier)
+                require(doc["version"] == prior, "Skill 历史版本与签名不符")
+                if matches(doc):
+                    env = earlier
+                    break
+            else:
+                raise ValueError("Skill 程序有本地修改或版本未知，已保留原文件")
     doc=policy.project(env,legacy) if not is_voc else u.verify(env)
     for n in list(doc["files"])+([u.INDEX] if is_voc else []):
         meta=f.file_info(location(root,n))

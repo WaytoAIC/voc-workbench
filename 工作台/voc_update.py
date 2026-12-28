@@ -21,7 +21,7 @@ import urllib.parse
 import urllib.request
 import zipfile
 
-VERSION = "0.4.1"
+VERSION = "0.4.2"
 PUBLIC_KEY = "725a09b563087ab83af04fdb7814db7b722cc83af40553a38a08f51cb8ccd2fa"
 REPO = "WaytoAIC/voc-workbench"
 API = "https://api.github.com/repos/" + REPO + "/releases"
@@ -667,6 +667,76 @@ def serve(root, handler, port):
     os.execv(sys.executable, [sys.executable, "-B", str(root / "工作台/serve.py"), "--port", str(port)])
 
 
+def startup_port():
+    value = os.environ.get("VOC2_PORT") or "8796"
+    need(re.fullmatch("[1-9][0-9]{0,4}", value) and int(value) <= 65535,
+         "请检查 VOC2_PORT，端口应为 1 到 65535 的整数")
+    return int(value)
+
+
+def running_instance(root, port):
+    """Match the on-disk receipt to this listener, without redirects or credentials in output."""
+    import http.client
+    live = read(state(root) / "live.json", {})
+    if live.get("port") != port or not live.get("session"):
+        return None
+    conn = http.client.HTTPConnection("127.0.0.1", port, timeout=2)
+    try:
+        conn.request("GET", "/api/update/status", headers={"X-VOC-Client": "workbench"})
+        res = conn.getresponse()
+        need(res.status == 200, "原端口正被其他服务使用，请核对端口")
+        seen = json.loads(res.read(65536))
+    except ConnectionRefusedError:
+        return None
+    except (OSError, http.client.HTTPException, ValueError) as exc:
+        raise Stop("无法确认原端口上的工作台身份，请检查正在运行的服务") from exc
+    finally:
+        conn.close()
+    need(isinstance(seen, dict) and seen.get("session") == live["session"],
+         "原端口与此安装的服务会话不符，未接管或结束其他服务")
+    need(seen.get("version") == VERSION and not seen.get("pending") and not seen.get("restarting"),
+         "工作台尚未就绪，请核对版本和恢复记录")
+    return dict(port=port, version=VERSION, products=seen.get("products", {}),
+                verifier_ready=seen.get("verifier_ready"), project_venv=seen.get("project_venv"))
+
+
+def start_local(root):
+    """Start only the installed public server. A second call must identify the same service."""
+    import socket
+    need(os.name == "posix" and Path(__file__).resolve() == root / "工作台/voc_update.py"
+         and current(root), "请从已安装的 Mac 工作台启动")
+    port = startup_port()
+    d = state(root)
+    with lock(d, "startup", wait=15):
+        need(not status(root)["pending"], "请先恢复未完成的更新")
+        existing = running_instance(root, port)
+        if existing:
+            return dict(result="running", **existing)
+        with lock(d, "service"):
+            try:
+                with socket.socket() as sock:
+                    sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+                    sock.bind(("127.0.0.1", port))
+            except OSError as exc:
+                raise Stop("指定端口不可用，未启动或关闭其他服务") from exc
+        server = component(root, "工作台/serve.py")
+        log = safe(root / "工作台/serve.log")
+        need(not log.exists() or (log.is_file() and log.stat().st_nlink == 1), "请核对服务日志文件")
+        with log.open("ab") as out:
+            process = subprocess.Popen([sys.executable, "-B", str(server), "--port", str(port)],
+                                       cwd=root, stdin=subprocess.DEVNULL, stdout=out,
+                                       stderr=subprocess.STDOUT, start_new_session=True)
+        deadline = time.monotonic() + 15
+        while time.monotonic() < deadline:
+            need(process.poll() is None, "启动未完成，请检查工作台/serve.log")
+            ready = running_instance(root, port)
+            if ready:
+                return dict(result="started", **ready)
+            time.sleep(.15)
+        raise Stop("尚未确认启动，请检查工作台/serve.log 和原端口，勿重复启动")
+
+
+
 def active_apply(root, token, live):
     base = "http://127.0.0.1:" + str(int(live["port"]))
     client = urllib.request.build_opener(urllib.request.ProxyHandler({}))
@@ -700,7 +770,7 @@ def main():
             env = dict(os.environ, VOC_JOB_LOCKED="1")
             sys.exit(subprocess.call(["/bin/bash", str(root / "工作台/voc2"), *sys.argv[2:]], cwd=root, env=env))
     parser = argparse.ArgumentParser(description="VOC 官方更新工具")
-    parser.add_argument("action", choices=["connect", "check", "apply", "later", "rollback", "recover", "status"])
+    parser.add_argument("action", choices=["start", "connect", "check", "apply", "later", "rollback", "recover", "status"])
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--daily", action="store_true")
     parser.add_argument("--approve", default="")
@@ -714,6 +784,8 @@ def main():
     else:
         current(root)
     d = state(root)
+    if args.action == "start":
+        return start_local(root)
     if args.action == "connect":
         with lock(d,"service"), lock(d), lock(d,"job"):
             busy(root)
