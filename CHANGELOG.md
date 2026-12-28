@@ -4,6 +4,9 @@
 
 ## v0.4.2 · 2026-12-28
 
+- GitHub 匿名版本接口暂时不可用时，改查同一公开仓最新正式版的签名附件。签名、文件摘要及确认要求不变。
+- If GitHub's metadata service is unavailable, the updater verifies the signed manifest from the same repository's latest stable release.
+
 - Mac 无窗口启动会等待本机服务就绪，核对端口、工作台会话和版本。若端口已被其他服务占用，保留原服务并提示。支持补登记独立安装的看图复刻工具 1.1.1。
 - On macOS the launcher now checks readiness, port, session and version before reporting success. It leaves other services untouched. Existing standalone Screenshot to Skill 1.1.1 installations can also join.
 

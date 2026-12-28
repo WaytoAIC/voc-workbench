@@ -209,7 +209,15 @@ def asset(v, name, meta=None):
 
 
 def latest():
-    meta = json.loads(fetch(API + "/latest"))
+    try:
+        raw = fetch(API + "/latest")
+    except Stop:
+        # GitHub's anonymous metadata API has a shared quota. Only use the
+        # official stable asset, and authenticate its contents before use.
+        url = "https://github.com/" + REPO + "/releases/latest/download/" + INDEX
+        doc = verify(json.loads(fetch(url, True)))
+        return doc["version"], None
+    meta = json.loads(raw)
     tag = meta["tag_name"]
     need(not meta["draft"] and not meta["prerelease"] and tag.startswith("v"), "未找到正式版")
     version(tag[1:])

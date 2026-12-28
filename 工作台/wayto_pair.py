@@ -50,7 +50,17 @@ def asset(key,version,name,meta=None):
 
 
 def upstream(key):
-    meta=json.loads(fetch("https://api.github.com/repos/WaytoAIC/"+key+"/releases/latest"))
+    require(key in (VOC, SKILL), "未登记的正式版渠道")
+    try:
+        raw = u.fetch("https://api.github.com/repos/WaytoAIC/" + key + "/releases/latest")
+    except u.Stop:
+        name = u.INDEX if key == VOC else "skill-release.json"
+        url = "https://github.com/WaytoAIC/" + key + "/releases/latest/download/" + name
+        fallback = json.loads(fetch(url, True))
+        doc = u.verify(fallback) if key == VOC else signed_skill(fallback)
+        u.version(doc["version"])
+        return fallback
+    meta = json.loads(raw)
     tag=meta["tag_name"]
     require(tag.startswith("v") and not meta["draft"] and not meta["prerelease"],"未找到正式版")
     name=u.INDEX if key==VOC else "skill-release.json"

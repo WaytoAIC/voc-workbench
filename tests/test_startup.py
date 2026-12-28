@@ -12,6 +12,24 @@ import voc_update as u
 
 
 class Launch(unittest.TestCase):
+    @unittest.skipUnless(u.verifier_ready(), "signature verification requires cryptography")
+    def test_official_asset_on_unavailable_metadata(self):
+        signed = u.read(Path(__file__).resolve().parents[1] / u.INDEX)
+        raw = u.encode(signed)
+        with patch.object(u, "fetch", side_effect=[u.Stop("offline"), raw]) as requests:
+            self.assertEqual(u.latest(), (u.VERSION, None))
+            requests.assert_called_with("https://github.com/WaytoAIC/voc-workbench/releases/latest/download/voc-release.json", True)
+        if os.name == "posix":
+            import wayto_pair as w
+            with patch.object(u, "fetch", side_effect=[u.Stop("offline"), raw]):
+                self.assertEqual(w.upstream(w.VOC), signed)
+            with patch.object(u, "fetch", side_effect=[u.Stop("offline"), raw]), self.assertRaises(w.f.InvalidSignature):
+                w.upstream(w.SKILL)
+        signed["release"]["version"] = "42.0.0"
+        with patch.object(u, "fetch", side_effect=[u.Stop("offline"), u.encode(signed)]):
+            with self.assertRaisesRegex(u.Stop, "签名"):
+                u.latest()
+
     def test_port(self):
         for value in ("-1", "0", "65536", "word", "123\n", "127.0.0.1:123"):
             with patch.dict(os.environ, VOC2_PORT=value), self.assertRaises(u.Stop):
